@@ -350,3 +350,7 @@ Base ：北京、上海、深圳
 内推投递不受岗位投递次数限制
 
 DDL : 八月底
+
+## 哔哩哔哩
+
+[招聘信息](https://mp.weixin.qq.com/s/3f9u_ASolmCQGGgZ9mLiRw)
