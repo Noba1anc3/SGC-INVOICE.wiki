@@ -87,6 +87,14 @@ DDL：08.25
 
 [招聘信息](https://mp.weixin.qq.com/s/AYhmjmdpnNBu9fBf-3EOJA)
 
+## Microsoft
+
+[招聘信息](https://mp.weixin.qq.com/s/cJpEz0X6DBpfB12WlbOFRA)
+
+### 备注
+
+09.03之前投递，参加09.19的第一场笔试
+
 ## Intel (已投递)
 
 [官方网站](https://chinacampus.jobs.intel.cn/intel/home/index)
@@ -95,13 +103,9 @@ DDL：08.25
 
 [招聘信息](https://mp.weixin.qq.com/s/eHHwgnGcKG36C_q7ZBj-sA)
 
-## Microsoft
+## hulu (已投递）
 
-[招聘信息](https://mp.weixin.qq.com/s/cJpEz0X6DBpfB12WlbOFRA)
-
-### 备注
-
-09.03之前投递，参加09.19的第一场笔试
+[招聘信息](https://mp.weixin.qq.com/s/e119wLzsG8wFBH2jz0QNzw)
 
 # 国企
 
