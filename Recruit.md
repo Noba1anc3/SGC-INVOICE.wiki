@@ -239,13 +239,9 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/DzeMOFB8II-dnjGTD7MBpA)
 
-## 联想 (已投递)
+## 联想 (未投递)
 
 [招聘信息](https://mp.weixin.qq.com/s/8t0HGj1kN_VkjrFF0P8icg)
-
-### 备注
-
-DDL ：08.20
 
 # 08.23 - 08.25
 
