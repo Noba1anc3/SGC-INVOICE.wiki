@@ -10,12 +10,12 @@
     - 京东提前批 - HR面
 - 07.30
   - 投递
-    - 虎牙 - 机器学习算法工程师
-    - Bigo - 推荐算法工程师 & C++研发工程师
-    - 猿辅导 - 深度学习算法工程师
-    - 网易游戏 - 互娱 - AI算法工程师 & 游戏研发工程师
-    - 网易游戏 - 雷火 - 人工智能算法工程师（用户画像）
-    - **Shopee - 算法工程师**
+    - [虎牙 - 机器学习算法工程师](https://app.mokahr.com/campus_apply/huya/4112#/job/9ad9fec8-eb56-4c90-91db-1be6df6dbdfb)
+    - [Bigo - 推荐算法工程师 & C++研发工程师](https://campus.bigo.sg/campus_apply/bigo/1018/#/job/dd70750b-4462-4a28-b561-2eaf27b427dd)
+    - [猿辅导 - 深度学习算法工程师](https://app.mokahr.com/recommendation-apply/fenbi/1636?sharePageId=64524&recommenderId=279308#/job/c492da4e-7376-46f9-8652-7eafaa5e0fbb)
+    - [网易游戏 - 互娱 - AI算法工程师 & 游戏研发工程师](https://game.campus.163.com/position-detail/406)
+    - [网易游戏 - 雷火 - 人工智能算法工程师（用户画像）](https://campus.163.com/app/detail/index?id=1363&projectId=38)
+    - [**Shopee - 算法工程师**](https://app.mokahr.com/recommendation-apply/fenbi/1636?sharePageId=64524&recommenderId=279308#/job/c492da4e-7376-46f9-8652-7eafaa5e0fbb)
 - 07.31
   - 面试
     - 猿辅导 - 笔试
@@ -27,18 +27,18 @@
     - 字节提前批 - 跨部门交叉面
 - 08.05
   - 投递
-    - iQiyi - NLP算法工程师
+    - [iQiyi - NLP算法工程师](https://campus.iqiyi.com/campus_apply/iqiyi/36804#/job/425e3fdf-ef72-4339-b75f-91a47acf8165)
     - **中科院空天信息创新研究院**
 - 08.12
   - 投递
-    - DJI - 机器学习算法工程师
+    - [DJI - 机器学习算法工程师]()
   - 面试
     - **京东提前批 - 意向函**
     - **字节提前批 - 意向函**
 - 08.13
   - 投递
-    - 明略科技 - 算法工程师（搜索方向）
-    - Megvii - 研发工程师
+    - [明略科技 - 算法工程师（搜索方向）](https://mininglamp.zhiye.com/zpdetail/310482530)
+    - [Megvii - 研发工程师](https://app.mokahr.com/campus_apply/megviihr/38642#/job/f308ebb9-274c-4052-bb13-8ac14ca5456e)
     - 航天四院四部
     - 中国航天科技集团
     - 航天五院通信玉导航卫星总体部
