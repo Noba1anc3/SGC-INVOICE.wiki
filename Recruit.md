@@ -71,6 +71,7 @@
   - 投递
     - 顺丰科技 - 机器学习工程师
     - tubi - 机器学习工程师
+    - [hulu - Research Software Developer - Machine Learning](https://careers.hulu.com/job/beijing/research-software-developer-machine-learning-2022-campus-graduate/27593/12062912000)
     
 # 外企
 
