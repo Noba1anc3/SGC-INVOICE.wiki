@@ -72,6 +72,8 @@
     - [顺丰科技 - 机器学习工程师](https://campus.sf-express.com/#/postDetail/629)
     - [tubi - 机器学习工程师](https://mp.weixin.qq.com/s/eHHwgnGcKG36C_q7ZBj-sA)
     - [**hulu - Research Software Developer - Machine Learning**](https://careers.hulu.com/job/beijing/research-software-developer-machine-learning-2022-campus-graduate/27593/12062912000)
+  - 面试
+    - **顺丰 - 测评**
     
 # 外企
 
