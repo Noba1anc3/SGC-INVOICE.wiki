@@ -31,7 +31,7 @@
     - **中科院空天信息创新研究院**
 - 08.12
   - 投递
-    - [DJI - 机器学习算法工程师]()
+    - DJI - 机器学习算法工程师
   - 面试
     - **京东提前批 - 意向函**
     - **字节提前批 - 意向函**
@@ -49,28 +49,28 @@
     - 大疆提前批 - 笔试
 - 08.16
   - 投递
-    - 搜狐 - 推荐算法工程师
+    - [搜狐 - 推荐算法工程师](https://app.mokahr.com/campus_apply/sohu/5682#/job/f20c2027-1c0e-4bc3-92e0-790872eb69f6)
     - 知乎 - 算法工程师 & 算法架构工程师
     - 完美世界 - 机器学习算法工程师
-    - **intel - IT Flex-Software Engineer-SH & Algorithm Engineer & Machine Learning Engineer**
+    - [**intel - IT Flex-Software Engineer-SH & Algorithm Engineer & Machine Learning Engineer**](https://chinacampus.jobs.intel.cn/intel/user/delivery)
 - 08.17
   - 投递
-    - 网易 - 推荐算法工程师
-    - 微博 - 算法工程师
-    - 米哈游 - 图像算法工程师
+    - [网易 - 推荐算法工程师](https://campus.163.com/app/detail/index?id=1478&projectId=39)
+    - [微博 - 算法工程师](https://career.sina.com.cn/portal/myapply?gql=glluemeuser%3D%7B%7Bglluemeuser.id%7D%7D%26record_type__ns%3DInternal%20Transfer)
+    - [米哈游 - 图像算法工程师](https://join.mihoyo.com/campus_apply/mihoyo/7525/#/job/768a7729-6771-44b9-a289-1380b633ed10)
   - 面试
     - Bigo提前批 - 笔试
 - 08.18
   - 投递
-    - **阿里巴巴 - 算法工程师 - 机器学习**
+    - [**阿里巴巴 - 算法工程师 - 机器学习**](https://talent.alibaba.com/personal/login/?oauth_callback=https%3A%2F%2Ftalent.alibaba.com%2Fpersonal%2Fcampus-resume%3FpositionId%3D12691%26code%3D_pNKfoPGRaF8Z3DH7YyYMQ%253D%253D)
   - 面试
     - **中科院空天院苏州 - 电话面**
     - 明略科技 - 笔试
     - 虎牙直播 - 一面
 - 08.19
   - 投递
-    - 顺丰科技 - 机器学习工程师
-    - tubi - 机器学习工程师
+    - [顺丰科技 - 机器学习工程师](https://campus.sf-express.com/#/postDetail/629)
+    - [tubi - 机器学习工程师](https://mp.weixin.qq.com/s/eHHwgnGcKG36C_q7ZBj-sA)
     - [**hulu - Research Software Developer - Machine Learning**](https://careers.hulu.com/job/beijing/research-software-developer-machine-learning-2022-campus-graduate/27593/12062912000)
     
 # 外企
