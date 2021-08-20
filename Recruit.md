@@ -76,7 +76,8 @@
     - 顺丰 - 测评
 - 08.20
   - 投递
-    - [思科](https://2022.yingjiesheng.com/cisco/)
+    - [cisco - 机器学习软件工程师-苏州 & C/C++工程师-上海](https://2022.yingjiesheng.com/cisco/)
+    - [arm - Graduate - Software Engineer (AI)](https://app.mokahr.com/campus_apply/armchina/884#/job/2f7a71ed-e1fe-45a8-b745-99671fde7532)
   - 面试
     - 阿里巴巴 - 测评
 - 08.23
@@ -121,9 +122,11 @@ DDL：08.25
 
 [招聘信息](https://mp.weixin.qq.com/s/e119wLzsG8wFBH2jz0QNzw)
 
-## cisco 
+## cisco (已投递)
 
 [官方网站](https://2022.yingjiesheng.com/cisco/)
+
+## arm (已投递)
 
 # 国企
 
