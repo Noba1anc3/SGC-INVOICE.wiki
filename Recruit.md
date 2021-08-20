@@ -74,7 +74,17 @@
     - [**hulu - Research Software Developer - Machine Learning**](https://careers.hulu.com/job/beijing/research-software-developer-machine-learning-2022-campus-graduate/27593/12062912000)
   - 面试
     - 顺丰 - 测评
-    
+- 08.20
+  - 面试
+    - 阿里巴巴 - 测评
+- 08.23
+  - 面试
+    - 阿里巴巴 - 笔试
+- 08.24
+  - 面试
+    - 阿里巴巴 - 面试（20.00）
+
+
 # 外企
 
 ## Amazon
