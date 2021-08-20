@@ -75,6 +75,8 @@
   - 面试
     - 顺丰 - 测评
 - 08.20
+  - 投递
+    - [思科](https://2022.yingjiesheng.com/cisco/)
   - 面试
     - 阿里巴巴 - 测评
 - 08.23
@@ -118,6 +120,10 @@ DDL：08.25
 ## hulu (已投递）
 
 [招聘信息](https://mp.weixin.qq.com/s/e119wLzsG8wFBH2jz0QNzw)
+
+## cisco 
+
+[官方网站](https://2022.yingjiesheng.com/cisco/)
 
 # 国企
 
