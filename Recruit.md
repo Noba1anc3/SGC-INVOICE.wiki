@@ -78,6 +78,7 @@
   - 投递
     - [cisco - 机器学习软件工程师-苏州 & C/C++工程师-上海](https://2022.yingjiesheng.com/cisco/)
     - [arm - Graduate - Software Engineer (AI)](https://app.mokahr.com/campus_apply/armchina/884#/job/2f7a71ed-e1fe-45a8-b745-99671fde7532)
+    - [**amazon - Software Dev Engineer & Applied Scientist**](https://www.amazon.jobs/zh/jobs/1645046/software-dev-engineer-2021-2022-campus-hire-beijing)
   - 面试
     - 阿里巴巴 - 测评
 - 08.23
@@ -89,14 +90,6 @@
 
 
 # 外企
-
-## Amazon
-
-[招聘信息](https://mp.weixin.qq.com/s/nAIHE1OsWxKbFgoUQGznbg)
-
-### 备注
-
-DDL：08.25
 
 ## Thoughtworks
 
@@ -127,6 +120,10 @@ DDL：08.25
 [官方网站](https://2022.yingjiesheng.com/cisco/)
 
 ## arm (已投递)
+
+## Amazon (已投递)
+
+[招聘信息](https://mp.weixin.qq.com/s/nAIHE1OsWxKbFgoUQGznbg)
 
 # 国企
 
