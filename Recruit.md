@@ -126,7 +126,7 @@
 
 ## Amazon (已投递)
 
-[招聘信息](https://mp.weixin.qq.com/s/nAIHE1OsWxKbFgoUQGznbg)
+[招聘信息](https://mp.weixin.qq.com/s/c1eObJkl-lgjuz3TUHTnkQ)
 
 # 国企
 
