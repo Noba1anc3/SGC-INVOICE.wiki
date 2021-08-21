@@ -81,6 +81,11 @@
     - [**amazon - Software Dev Engineer & Applied Scientist**](https://www.amazon.jobs/zh/jobs/1645046/software-dev-engineer-2021-2022-campus-hire-beijing)
   - 面试
     - 阿里巴巴 - 测评
+- 08.21
+  - 投递
+    - [**PayPal - Data Scientist & Software Engineer**](https://www.nowcoder.com/careers/paypal/68590)
+  - 面试
+    - 网易云音乐 - 笔试
 - 08.23
   - 面试
     - 阿里巴巴 - 笔试
@@ -127,6 +132,10 @@
 ## Amazon (已投递)
 
 [招聘信息](https://mp.weixin.qq.com/s/c1eObJkl-lgjuz3TUHTnkQ)
+
+## PayPal (已投递)
+
+[招聘信息](https://mp.weixin.qq.com/s/XCg-9VGp-uE5AAzL10QxQA)
 
 # 国企
 
