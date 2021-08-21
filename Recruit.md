@@ -146,7 +146,7 @@
 
 [招聘信息](https://mp.weixin.qq.com/s/XCg-9VGp-uE5AAzL10QxQA)
 
-## Disney Hotplus (已投递)
+## Disney Hotstar (已投递)
 
 # 国企
 
