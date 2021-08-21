@@ -99,6 +99,14 @@
 
 # 外企
 
+## Shopee - 提前批 (笔试未通过)
+
+算法题290大佬都没过，本260不那么难过了(
+
+[招聘信息](https://mp.weixin.qq.com/s/qBj-GLAfvs6C7iejeh_bYA)
+
+## Shopee - 正式批
+
 ## Thoughtworks
 
 [招聘信息](https://mp.weixin.qq.com/s/AYhmjmdpnNBu9fBf-3EOJA)
@@ -139,7 +147,7 @@
 
 # 国企
 
-## 中科院空天信息创新研究院 (已投递)
+## 中科院空天信息创新研究院 (电话面结束)
 
 [招聘信息](https://mp.weixin.qq.com/s/j6fhZWyhbOzXSvxsCvHbHQ)
 
@@ -177,25 +185,13 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/lPy3KmESM6pWknlBwpN4vw)
 
-## SenseTime (未投递)
-
-[招聘信息](https://mp.weixin.qq.com/s/OQ7uxWnZ9U6DbRDSk9zcmQ)
-
-## 米哈游 (未投递)
-
-[招聘信息](https://mp.weixin.qq.com/s/YgJU61_KFIG6gjLgC5ENbw)
-
-## 虎牙 (一面完成)
+## 虎牙 (周四二面)
 
 [招聘信息](https://mp.weixin.qq.com/s/36NorBjxM4Wn0hbgNk6tCg)
 
 ## BIGO (笔试完成)
 
 [招聘信息](https://mp.weixin.qq.com/s/XMv53dSfxjVCt8ki3UI3sw)
-
-## 猿辅导 (没空笔试 咕咕咕)
-
-[招聘信息 - 官方](https://mp.weixin.qq.com/s/hwr-FAsW6t-88Prvje4GQw)
 
 ## 网易游戏 - 互娱 (已投递)
 
@@ -204,16 +200,6 @@ DDL ：09.22
 ## 网易游戏 - 雷火 (已投递)
 
 [招聘信息](https://mp.weixin.qq.com/s/XNoaqls2qfq5ixmxgNX8kg)
-
-## 用友 (未投递)
-
-[招聘信息](https://mp.weixin.qq.com/s/CYMX44klYNEnjN4PA0a4uw)
-
-## Shopee (笔试未通过)
-
-算法题290大佬都没过，本260不那么难过了(
-
-[招聘信息](https://mp.weixin.qq.com/s/qBj-GLAfvs6C7iejeh_bYA)
 
 ## iQiyi (已投递)
 
@@ -231,10 +217,6 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/JLfk-xYsl78VRIrhzkNVKA)
 
-## 京东正式批（不必参加）
-
-[招聘信息](https://mp.weixin.qq.com/s/CTGs_725B-DwQfwsWAORWQ)
-
 ## 知乎 (已投递)
 
 [招聘信息](https://mp.weixin.qq.com/s/e3N_cngujdm_9vEKIoXH3Q)
@@ -249,29 +231,17 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/SCCe88Vj8fmW71YuRGXcBg)
 
-## 米哈游 (已投递)
+## 米哈游 - 正式批 (已投递)
 
 [招聘信息](https://mp.weixin.qq.com/s/vtp4rBR2f-hX5F4RU_8WUg)
 
-## Agora声网 (未投递)
-
-[招聘信息](https://mp.weixin.qq.com/s/aTspFrnvnOJhBEW_mUX5_g)
-
-## 网易 (已投递)
+## 网易 (笔试完成)
 
 [招聘信息](https://mp.weixin.qq.com/s/GD8tN-vnaQlsK512zFDJaQ)
-
-## 网易有道 (未投递)
-
-[招聘信息](https://mp.weixin.qq.com/s/Ki0HqLxE8fH6gOVHCcag7g)
 
 ## 顺丰 (已投递)
 
 [招聘信息](https://mp.weixin.qq.com/s/DzeMOFB8II-dnjGTD7MBpA)
-
-## 联想 (未投递)
-
-[招聘信息](https://mp.weixin.qq.com/s/8t0HGj1kN_VkjrFF0P8icg)
 
 # 08.23 - 08.25
 
@@ -384,3 +354,37 @@ DDL : 八月底
 ## 哔哩哔哩
 
 [招聘信息](https://mp.weixin.qq.com/s/3f9u_ASolmCQGGgZ9mLiRw)
+
+# 未参加
+
+## SenseTime (未投递)
+
+[招聘信息](https://mp.weixin.qq.com/s/OQ7uxWnZ9U6DbRDSk9zcmQ)
+
+## 米哈游 - 提前批 (未投递)
+
+[招聘信息](https://mp.weixin.qq.com/s/YgJU61_KFIG6gjLgC5ENbw)
+
+## 猿辅导 (没空笔试 咕咕咕)
+
+[招聘信息 - 官方](https://mp.weixin.qq.com/s/hwr-FAsW6t-88Prvje4GQw)
+
+## 用友 (未投递)
+
+[招聘信息](https://mp.weixin.qq.com/s/CYMX44klYNEnjN4PA0a4uw)
+
+## 京东正式批（不必参加）
+
+[招聘信息](https://mp.weixin.qq.com/s/CTGs_725B-DwQfwsWAORWQ)
+
+## Agora声网 (未投递)
+
+[招聘信息](https://mp.weixin.qq.com/s/aTspFrnvnOJhBEW_mUX5_g)
+
+## 网易有道 (未投递)
+
+[招聘信息](https://mp.weixin.qq.com/s/Ki0HqLxE8fH6gOVHCcag7g)
+
+## 联想 (未投递)
+
+[招聘信息](https://mp.weixin.qq.com/s/8t0HGj1kN_VkjrFF0P8icg)
