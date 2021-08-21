@@ -84,6 +84,7 @@
 - 08.21
   - 投递
     - [**PayPal - Data Scientist & Software Engineer**](https://www.nowcoder.com/careers/paypal/68590)
+    - [**Disney Hotstar - Research Engineer in Recommendation**](https://jobs.lever.co/hotstar/1980763b-2708-4b10-a226-d0bae7237cd0)
   - 面试
     - 网易云音乐 - 笔试
 - 08.23
@@ -144,6 +145,8 @@
 ## PayPal (已投递)
 
 [招聘信息](https://mp.weixin.qq.com/s/XCg-9VGp-uE5AAzL10QxQA)
+
+## Disney Hotplus (已投递)
 
 # 国企
 
