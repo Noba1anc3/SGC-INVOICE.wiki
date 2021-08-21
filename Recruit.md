@@ -18,10 +18,10 @@
     - [**Shopee - 算法工程师**](https://app.mokahr.com/recommendation-apply/fenbi/1636?sharePageId=64524&recommenderId=279308#/job/c492da4e-7376-46f9-8652-7eafaa5e0fbb)
 - 07.31
   - 面试
-    - 猿辅导 - 笔试
+    - 猿辅导 - 笔试（未参加）
 - 08.02
   - 面试
-    - Shopee提前批 - 笔试
+    - Shopee提前批 - 笔试（未通过）
 - 08.03
   - 面试
     - 字节提前批 - 跨部门交叉面
