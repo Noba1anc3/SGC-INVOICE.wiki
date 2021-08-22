@@ -87,6 +87,9 @@
     - [**Disney Hotstar - Research Engineer in Recommendation**](https://jobs.lever.co/hotstar/1980763b-2708-4b10-a226-d0bae7237cd0)
   - 面试
     - 网易云音乐 - 笔试
+- 08.22
+  - 投递
+    - [花旗银行 - 花旗企业投资银行技术部 - 软件开发](https://m.nowcoder.com/careers/CSTC2021/68204/job/detail?headNav=www&jobId=62099)
 - 08.23
   - 面试
     - 阿里巴巴 - 笔试
@@ -147,6 +150,18 @@
 [招聘信息](https://mp.weixin.qq.com/s/XCg-9VGp-uE5AAzL10QxQA)
 
 ## Disney Hotstar (已投递)
+
+## 花旗金融 (已投递)
+
+[招聘信息](https://m.nowcoder.com/careers/CSTC2021/68204?headNav=www)
+
+## AMD
+
+[官方网站](http://2022.yingjiesheng.com/amd/welcome_about.html)
+
+## Apple
+
+[官方网站](https://www.apple.com/careers/cn/teams.html)
 
 # 国企
 
