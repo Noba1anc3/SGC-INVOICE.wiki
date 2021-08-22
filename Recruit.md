@@ -90,6 +90,7 @@
 - 08.22
   - 投递
     - [花旗银行 - 花旗企业投资银行技术部 - 软件开发](https://m.nowcoder.com/careers/CSTC2021/68204/job/detail?headNav=www&jobId=62099)
+    - [VMWare - Software Developer](https://vmware.wd1.myworkdayjobs.com/en-US/VMware/job/XMLNAME-2022-New-Grads---Software-Developer---beijing_R2117185)
 - 08.23
   - 面试
     - 阿里巴巴 - 笔试
@@ -139,7 +140,7 @@
 
 [官方网站](https://2022.yingjiesheng.com/cisco/)
 
-## arm (已投递)
+## ARM (已投递)
 
 ## Amazon (已投递)
 
@@ -152,6 +153,10 @@
 ## Disney Hotstar (已投递)
 
 ## 花旗金融 (已投递)
+
+[招聘信息](https://m.nowcoder.com/careers/CSTC2021/68204?headNav=www)
+
+## VMWare
 
 [招聘信息](https://m.nowcoder.com/careers/CSTC2021/68204?headNav=www)
 
