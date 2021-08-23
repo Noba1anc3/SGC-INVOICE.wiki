@@ -10,12 +10,12 @@
     - 京东提前批 - HR面
 - 07.30
   - 投递
-    - [虎牙 - 机器学习算法工程师](https://app.mokahr.com/campus_apply/huya/4112#/job/9ad9fec8-eb56-4c90-91db-1be6df6dbdfb)
-    - [Bigo - 推荐算法工程师 & C++研发工程师](https://campus.bigo.sg/campus_apply/bigo/1018/#/job/dd70750b-4462-4a28-b561-2eaf27b427dd)
-    - [猿辅导 - 深度学习算法工程师](https://app.mokahr.com/recommendation-apply/fenbi/1636?sharePageId=64524&recommenderId=279308#/job/c492da4e-7376-46f9-8652-7eafaa5e0fbb)
-    - [网易游戏 - 互娱 - AI算法工程师 & 游戏研发工程师](https://game.campus.163.com/position-detail/406)
-    - [网易游戏 - 雷火 - 人工智能算法工程师（用户画像）](https://campus.163.com/app/detail/index?id=1363&projectId=38)
-    - [**Shopee - 算法工程师**](https://app.mokahr.com/recommendation-apply/fenbi/1636?sharePageId=64524&recommenderId=279308#/job/c492da4e-7376-46f9-8652-7eafaa5e0fbb)
+    - [虎牙 - 机器学习算法工程师 - 待二面](https://app.mokahr.com/campus_apply/huya/4112#/job/9ad9fec8-eb56-4c90-91db-1be6df6dbdfb)
+    - [Bigo - 推荐算法工程师 & C++研发工程师 - 笔试完成](https://campus.bigo.sg/campus_apply/bigo/1018/#/job/dd70750b-4462-4a28-b561-2eaf27b427dd)
+    - [猿辅导 - 深度学习算法工程师 - 咕咕咕](https://app.mokahr.com/recommendation-apply/fenbi/1636?sharePageId=64524&recommenderId=279308#/job/c492da4e-7376-46f9-8652-7eafaa5e0fbb)
+    - [网易游戏 - 互娱 - AI算法工程师 & 游戏研发工程师 - 待筛选](https://game.campus.163.com/position-detail/406)
+    - [网易游戏 - 雷火 - 人工智能算法工程师（用户画像） - 待筛选](https://campus.163.com/app/detail/index?id=1363&projectId=38)
+    - [Shopee - 算法工程师 - 笔试未通过](https://app.mokahr.com/recommendation-apply/fenbi/1636?sharePageId=64524&recommenderId=279308#/job/c492da4e-7376-46f9-8652-7eafaa5e0fbb)
 - 07.31
   - 面试
     - 猿辅导 - 笔试（未参加）
@@ -27,18 +27,18 @@
     - 字节提前批 - 跨部门交叉面
 - 08.05
   - 投递
-    - [iQiyi - NLP算法工程师](https://campus.iqiyi.com/campus_apply/iqiyi/36804#/job/425e3fdf-ef72-4339-b75f-91a47acf8165)
+    - [iQiyi - NLP算法工程师 - 业务评估中](https://campus.iqiyi.com/campus_apply/iqiyi/36804#/job/425e3fdf-ef72-4339-b75f-91a47acf8165)
     - **中科院空天信息创新研究院**
 - 08.12
   - 投递
-    - DJI - 机器学习算法工程师
+    - DJI - 机器学习算法工程师 - 笔试完成
   - 面试
     - **京东提前批 - 意向函**
     - **字节提前批 - 意向函**
 - 08.13
   - 投递
-    - [明略科技 - 算法工程师（搜索方向）](https://mininglamp.zhiye.com/zpdetail/310482530)
-    - [Megvii - 研发工程师](https://app.mokahr.com/campus_apply/megviihr/38642#/job/f308ebb9-274c-4052-bb13-8ac14ca5456e)
+    - [明略科技 - 算法工程师（搜索方向） - 笔试完成](https://mininglamp.zhiye.com/zpdetail/310482530)
+    - [Megvii - 研发工程师 - 待业务复筛](https://app.mokahr.com/campus_apply/megviihr/38642#/job/f308ebb9-274c-4052-bb13-8ac14ca5456e)
     - 航天四院四部
     - 中国航天科技集团
     - 航天五院通信玉导航卫星总体部
@@ -49,20 +49,20 @@
     - 大疆提前批 - 笔试
 - 08.16
   - 投递
-    - [搜狐 - 推荐算法工程师](https://app.mokahr.com/campus_apply/sohu/5682#/job/f20c2027-1c0e-4bc3-92e0-790872eb69f6)
-    - 知乎 - 算法工程师 & 算法架构工程师
-    - 完美世界 - 机器学习算法工程师
+    - [搜狐 - 推荐算法工程师 - 待筛选](https://app.mokahr.com/campus_apply/sohu/5682#/job/f20c2027-1c0e-4bc3-92e0-790872eb69f6)
+    - 知乎 - 算法工程师 & 算法架构工程师 - 待筛选
+    - 完美世界 - 机器学习算法工程师 - 未知
     - [**intel - IT Flex-Software Engineer-SH & Algorithm Engineer & Machine Learning Engineer**](https://chinacampus.jobs.intel.cn/intel/user/delivery)
 - 08.17
   - 投递
-    - [网易 - 推荐算法工程师](https://campus.163.com/app/detail/index?id=1478&projectId=39)
-    - [微博 - 算法工程师](https://career.sina.com.cn/portal/myapply?gql=glluemeuser%3D%7B%7Bglluemeuser.id%7D%7D%26record_type__ns%3DInternal%20Transfer)
-    - [米哈游 - 图像算法工程师](https://join.mihoyo.com/campus_apply/mihoyo/7525/#/job/768a7729-6771-44b9-a289-1380b633ed10)
+    - [网易 - 推荐算法工程师 - 笔试完成](https://campus.163.com/app/detail/index?id=1478&projectId=39)
+    - [微博 - 算法工程师 - 未知](https://career.sina.com.cn/portal/myapply?gql=glluemeuser%3D%7B%7Bglluemeuser.id%7D%7D%26record_type__ns%3DInternal%20Transfer)
+    - [米哈游 - 图像算法工程师 - 待筛选](https://join.mihoyo.com/campus_apply/mihoyo/7525/#/job/768a7729-6771-44b9-a289-1380b633ed10)
   - 面试
     - Bigo提前批 - 笔试
 - 08.18
   - 投递
-    - [**阿里巴巴 - 算法工程师 - 机器学习**](https://talent.alibaba.com/personal/login/?oauth_callback=https%3A%2F%2Ftalent.alibaba.com%2Fpersonal%2Fcampus-resume%3FpositionId%3D12691%26code%3D_pNKfoPGRaF8Z3DH7YyYMQ%253D%253D)
+    - [**阿里巴巴 - 算法工程师 - 机器学习 - 待笔试**](https://talent.alibaba.com/personal/login/?oauth_callback=https%3A%2F%2Ftalent.alibaba.com%2Fpersonal%2Fcampus-resume%3FpositionId%3D12691%26code%3D_pNKfoPGRaF8Z3DH7YyYMQ%253D%253D)
   - 面试
     - **中科院空天院苏州 - 电话面**
     - 明略科技 - 笔试
@@ -77,7 +77,7 @@
 - 08.20
   - 投递
     - [cisco - 机器学习软件工程师-苏州 & C/C++工程师-上海](https://2022.yingjiesheng.com/cisco/)
-    - [arm - Graduate - Software Engineer (AI)](https://app.mokahr.com/campus_apply/armchina/884#/job/2f7a71ed-e1fe-45a8-b745-99671fde7532)
+    - [arm - Software Engineer (AI) - HM Reviewing](https://app.mokahr.com/campus_apply/armchina/884#/job/2f7a71ed-e1fe-45a8-b745-99671fde7532)
     - [**amazon - Software Dev Engineer & Applied Scientist**](https://www.amazon.jobs/zh/jobs/1645046/software-dev-engineer-2021-2022-campus-hire-beijing)
   - 面试
     - 阿里巴巴 - 测评
