@@ -95,6 +95,7 @@
   - 投递
     - [360 - 推荐算法工程师](https://app.mokahr.com/campus_apply/360campus/26419#/job/841f11f1-35e2-4e62-be4c-24af38073f4a)
     - [招银网络科技 - 软件开发工程师](https://cmbnt.cmbchina.com/pages/recruit/position_detail.html?id=7857D761698648EC84B9577ACE4D1245)
+    - [快手 - 推荐算法工程师](https://campus.kuaishou.cn/#/campus/job-info/1938)
   - 面试
     - 阿里巴巴 - 笔试
 - 08.24
@@ -277,6 +278,10 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/-4GeV993Z1eU4BK1lNdzYQ)
 
+## 快手 (已投递)
+
+[招聘信息](https://mp.weixin.qq.com/s/5ubWDcMfhScssBXyIS9TzA)
+
 # 08.23 - 08.25
 
 ## 腾讯
@@ -288,13 +293,6 @@ DDL ：09.22
 DDL : 08.23投
 赶第二批笔试
 
-## 快手
-
-[招聘信息](https://mp.weixin.qq.com/s/5ubWDcMfhScssBXyIS9TzA)
-
-### 备注
-
-DDL：08.23
 
 ## 度小满金融
 
