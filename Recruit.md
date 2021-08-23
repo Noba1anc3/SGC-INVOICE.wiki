@@ -92,6 +92,8 @@
     - [花旗银行 - 花旗企业投资银行技术部 - 软件开发](https://m.nowcoder.com/careers/CSTC2021/68204/job/detail?headNav=www&jobId=62099)
     - [VMWare - Software Developer](https://vmware.wd1.myworkdayjobs.com/en-US/VMware/job/XMLNAME-2022-New-Grads---Software-Developer---beijing_R2117185)
 - 08.23
+  - 投递
+    - [360 - 推荐算法工程师](https://app.mokahr.com/campus_apply/360campus/26419#/job/841f11f1-35e2-4e62-be4c-24af38073f4a)
   - 面试
     - 阿里巴巴 - 笔试
 - 08.24
@@ -266,6 +268,10 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/DzeMOFB8II-dnjGTD7MBpA)
 
+## 360 (已投递)
+
+[招聘信息](https://mp.weixin.qq.com/s/YMZ9l4edSknMwFDOvNNpXw)
+
 # 08.23 - 08.25
 
 ## 腾讯
@@ -277,14 +283,8 @@ DDL ：09.22
 DDL : 08.23投
 赶第二批笔试
 
-## 360
 
-[招聘信息](https://mp.weixin.qq.com/s/wMZZmpZ_PygScWSfs7OzVg)
-[招聘信息](https://mp.weixin.qq.com/s/YMZ9l4edSknMwFDOvNNpXw)
 
-### 备注
-
-DDL：08.23
 
 ## 招银网络科技
 
