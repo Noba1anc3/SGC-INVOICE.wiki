@@ -62,7 +62,7 @@
     - Bigo提前批 - 笔试
 - 08.18
   - 投递
-    - [**阿里巴巴 - 算法工程师 - 机器学习 - 一面完成**](https://talent.alibaba.com/campus-position/12691)
+    - [**阿里巴巴 - 阿里妈妈 - 广告产品技术事业部 - 算法工程师[机器学习] - 一面完成**](https://talent.alibaba.com/campus-position/12691)
   - 面试
     - **中科院空天院苏州 - 电话面**
     - 明略科技 - 笔试
