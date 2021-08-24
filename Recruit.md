@@ -18,10 +18,10 @@
     - [Shopee - 算法工程师 - 笔试未通过](https://app.mokahr.com/recommendation-apply/fenbi/1636?sharePageId=64524&recommenderId=279308#/job/c492da4e-7376-46f9-8652-7eafaa5e0fbb)
 - 07.31
   - 面试
-    - 猿辅导 - 笔试（未参加）
+    - 猿辅导 - 笔试
 - 08.02
   - 面试
-    - Shopee提前批 - 笔试（未通过）
+    - Shopee提前批 - 笔试
 - 08.03
   - 面试
     - 字节提前批 - 跨部门交叉面
@@ -77,7 +77,7 @@
 - 08.20
   - 投递
     - [cisco - 机器学习软件工程师-苏州 & C/C++工程师-上海](https://2022.yingjiesheng.com/cisco/)
-    - [arm - Software Engineer (AI) - HM Reviewing](https://app.mokahr.com/campus_apply/armchina/884#/job/2f7a71ed-e1fe-45a8-b745-99671fde7532)
+    - [arm - Software Engineer (AI) - 待笔试](https://app.mokahr.com/campus_apply/armchina/884#/job/2f7a71ed-e1fe-45a8-b745-99671fde7532)
     - [**amazon - Software Dev Engineer & Applied Scientist**](https://www.amazon.jobs/zh/jobs/1645046/software-dev-engineer-2021-2022-campus-hire-beijing)
   - 面试
     - 阿里巴巴 - 测评
