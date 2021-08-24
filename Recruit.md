@@ -100,7 +100,7 @@
     - 阿里巴巴 - 笔试
 - 08.24
   - 投递
-    - [Shopee - 搜索算法工程师](https://app.mokahr.com/campus_apply/shopee/2962#/job/fbc10848-979c-4471-8f04-ddc1d309332f)
+    - [**Shopee - 新加坡 - 搜索算法工程师 & 软件工程师：技术平台开发**](https://app.mokahr.com/campus_apply/shopee/2962#/job/fbc10848-979c-4471-8f04-ddc1d309332f)
   - 面试
     - 阿里巴巴 - 面试 (20:00)
 - 08.26
