@@ -99,6 +99,8 @@
   - 面试
     - 阿里巴巴 - 笔试
 - 08.24
+  - 投递
+    - [Shopee - 搜索算法工程师](https://app.mokahr.com/campus_apply/shopee/2962#/job/fbc10848-979c-4471-8f04-ddc1d309332f)
   - 面试
     - 阿里巴巴 - 面试 (20:00)
 - 08.26
@@ -117,7 +119,7 @@
 
 [招聘信息](https://mp.weixin.qq.com/s/qBj-GLAfvs6C7iejeh_bYA)
 
-## Shopee - 正式批
+## Shopee - 正式批 (已投递)
 
 ## Thoughtworks
 
