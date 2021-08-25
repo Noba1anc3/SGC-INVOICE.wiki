@@ -50,9 +50,9 @@
 - 08.16
   - 投递
     - [搜狐 - 推荐算法工程师 - 待筛选](https://app.mokahr.com/campus_apply/sohu/5682#/job/f20c2027-1c0e-4bc3-92e0-790872eb69f6)
-    - 知乎 - 算法工程师 & 算法架构工程师 - 待筛选
+    - 知乎 - 算法工程师 & 算法架构工程师 - 用人部门筛选中
     - 完美世界 - 机器学习算法工程师 - 未知
-    - [**intel - IT Flex-Software Engineer-SH & Algorithm Engineer & Machine Learning Engineer**](https://chinacampus.jobs.intel.cn/intel/user/delivery)
+    - [**intel - IT Flex-Software Engineer-SH & Algorithm Engineer & Machine Learning Engineer - 待笔试**](https://chinacampus.jobs.intel.cn/intel/user/delivery)
 - 08.17
   - 投递
     - [网易 - 推荐算法工程师 - 笔试完成](https://campus.163.com/app/detail/index?id=1478&projectId=39)
@@ -71,7 +71,7 @@
   - 投递
     - [顺丰科技 - 机器学习工程师](https://campus.sf-express.com/#/postDetail/629)
     - [tubi - 机器学习工程师](https://mp.weixin.qq.com/s/eHHwgnGcKG36C_q7ZBj-sA)
-    - [**hulu - Research Software Developer - Machine Learning**](https://careers.hulu.com/job/beijing/research-software-developer-machine-learning-2022-campus-graduate/27593/12062912000)
+    - [**hulu - Research Software Developer - Machine Learning - 待笔试**](https://careers.hulu.com/job/beijing/research-software-developer-machine-learning-2022-campus-graduate/27593/12062912000)
   - 面试
     - 顺丰 - 测评
 - 08.20
