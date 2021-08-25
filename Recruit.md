@@ -230,7 +230,7 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/lPy3KmESM6pWknlBwpN4vw)
 
-## 虎牙 (周四二面)
+## 虎牙 (待二面)
 
 [招聘信息](https://mp.weixin.qq.com/s/36NorBjxM4Wn0hbgNk6tCg)
 
@@ -246,7 +246,7 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/XNoaqls2qfq5ixmxgNX8kg)
 
-## iQiyi (已投递)
+## iQiyi (待面试)
 
 [招聘信息](https://mp.weixin.qq.com/s/r8OOT6fFwaaK6REddM8oRg)
 
@@ -300,17 +300,11 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/5ubWDcMfhScssBXyIS9TzA)
 
-# 08.23 - 08.25
-
-## 腾讯
+## 腾讯 (已投递)
 
 [招聘信息](https://mp.weixin.qq.com/s/tkI8xLmOXvmiG3qrQoocLA)
 
-### 备注
-
-DDL : 08.23投
-赶第二批笔试
-
+# 08.23 - 08.25
 
 ## 度小满金融
 
