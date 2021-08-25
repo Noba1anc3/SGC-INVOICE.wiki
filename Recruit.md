@@ -27,7 +27,7 @@
     - 字节提前批 - 跨部门交叉面
 - 08.05
   - 投递
-    - [iQiyi - NLP算法工程师 - 业务评估中](https://campus.iqiyi.com/campus_apply/iqiyi/36804#/job/425e3fdf-ef72-4339-b75f-91a47acf8165)
+    - [iQiyi - NLP算法工程师 - 待面试](https://campus.iqiyi.com/campus_apply/iqiyi/36804#/job/425e3fdf-ef72-4339-b75f-91a47acf8165)
     - **中科院空天信息创新研究院**
 - 08.12
   - 投递
@@ -78,7 +78,7 @@
   - 投递
     - [cisco - 机器学习软件工程师-苏州 & C/C++工程师-上海](https://2022.yingjiesheng.com/cisco/)
     - [arm - Software Engineer (AI) - 待笔试](https://app.mokahr.com/campus_apply/armchina/884#/job/2f7a71ed-e1fe-45a8-b745-99671fde7532)
-    - [**amazon - Software Dev Engineer & Applied Scientist**](https://www.amazon.jobs/zh/jobs/1645046/software-dev-engineer-2021-2022-campus-hire-beijing)
+    - [**amazon - Software Dev Engineer & Applied Scientist - 待笔试**](https://www.amazon.jobs/zh/jobs/1645046/software-dev-engineer-2021-2022-campus-hire-beijing)
   - 面试
     - 阿里巴巴 - 测评
 - 08.21
@@ -89,7 +89,7 @@
     - 网易云音乐 - 笔试
 - 08.22
   - 投递
-    - [花旗银行 - 花旗企业投资银行技术部 - 软件开发](https://m.nowcoder.com/careers/CSTC2021/68204/job/detail?headNav=www&jobId=62099)
+    - [花旗银行 - 花旗企业投资银行技术部 - 软件开发 - 待笔试](https://m.nowcoder.com/careers/CSTC2021/68204/job/detail?headNav=www&jobId=62099)
     - [VMWare - Software Developer](https://vmware.wd1.myworkdayjobs.com/en-US/VMware/job/XMLNAME-2022-New-Grads---Software-Developer---beijing_R2117185)
 - 08.23
   - 投递
@@ -108,6 +108,7 @@
     - [**腾讯 - WXG - 微信搜索团队 - 算法研究 - 机器学习**](https://join.qq.com/post_detail.html?pid=1&id=176&tid=2)
 - 08.26
   - 面试
+    - iQiyi - 一面 (11:00 - 12:00)
     - 虎牙直播 - 二面 (15:10)
     - hulu - 笔试 (19:00 - 21:00)
 - 08.28
