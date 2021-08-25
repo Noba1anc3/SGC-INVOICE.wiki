@@ -103,6 +103,9 @@
     - [**Shopee - 新加坡 - 搜索算法工程师 & 软件工程师：技术平台开发**](https://app.mokahr.com/campus_apply/shopee/2962#/job/fbc10848-979c-4471-8f04-ddc1d309332f)
   - 面试
     - 阿里巴巴 - 面试
+- 08.25
+  - 投递
+    - [**腾讯 - WXG - 微信搜索团队 - 算法研究 - 机器学习**](https://join.qq.com/post_detail.html?pid=1&id=176&tid=2)
 - 08.26
   - 面试
     - 虎牙直播 - 二面 (15:10)
