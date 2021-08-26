@@ -106,6 +106,7 @@
 - 08.25
   - 投递
     - [**腾讯 - WXG - 微信搜索团队 - 算法研究 - 机器学习**](https://join.qq.com/post_detail.html?pid=1&id=176&tid=2)
+    - [度小满金融 - 机器学习算法工程师 - 技术体系](https://campus.duxiaoman.com/campus_apply/duxiaoman/1482#/job/b38eb656-ec8b-4930-8dbd-11f0fdbcca97)
 - 08.26
   - 面试
     - iQiyi - 一面 (11:00 - 12:00)
