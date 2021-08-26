@@ -108,6 +108,8 @@
     - [**腾讯 - WXG - 微信搜索团队 - 算法研究 - 机器学习**](https://join.qq.com/post_detail.html?pid=1&id=176&tid=2)
     - [度小满金融 - 机器学习算法工程师 - 技术体系](https://campus.duxiaoman.com/campus_apply/duxiaoman/1482#/job/b38eb656-ec8b-4930-8dbd-11f0fdbcca97)
 - 08.26
+  - 投递
+    - [IBM - z/OS系统软件工程师 & 数据科学家](https://careersite.tupu360.com/ibmcampus/position/detail?positionId=611bb158601d461aaa1a5dce&recruitmentType=CAMPUSRECRUITMENT)
   - 面试
     - iQiyi - 一面
     - hulu - 笔试 (19:00 - 21:00)
@@ -182,6 +184,10 @@
 ## VMWare (已投递)
 
 [招聘信息](https://m.nowcoder.com/careers/CSTC2021/68204?headNav=www)
+
+## IBM (已投递)
+
+[官方网站](https://careersite.tupu360.com/ibmcampus/position/index?projectId=6112348908aea9641e83c6c6&recruitmentType=CAMPUSRECRUITMENT)
 
 ## AMD
 
