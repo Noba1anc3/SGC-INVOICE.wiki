@@ -231,7 +231,7 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/lPy3KmESM6pWknlBwpN4vw)
 
-## 虎牙 (待二面)
+## 虎牙 (二面完成)
 
 [招聘信息](https://mp.weixin.qq.com/s/36NorBjxM4Wn0hbgNk6tCg)
 
@@ -247,7 +247,7 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/XNoaqls2qfq5ixmxgNX8kg)
 
-## iQiyi (待面试)
+## iQiyi (一面完成)
 
 [招聘信息](https://mp.weixin.qq.com/s/r8OOT6fFwaaK6REddM8oRg)
 
@@ -305,15 +305,9 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/tkI8xLmOXvmiG3qrQoocLA)
 
-# 08.23 - 08.25
-
-## 度小满金融
+## 度小满金融 (已投递)
 
 [招聘信息](https://mp.weixin.qq.com/s/ZJHRIppPfnMJ7V--QdhUUg)
-
-### 备注
-
-DDL ：08.25
 
 ## 百度
 
@@ -322,7 +316,7 @@ DDL ：08.25
 
 ### 备注
 
-DDL ：08.25 （提前批） 09.02（正式）
+DDL ：09.02（正式）
 
 ## 美团 - 北斗
 
