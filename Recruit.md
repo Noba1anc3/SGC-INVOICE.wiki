@@ -10,7 +10,7 @@
     - 京东提前批 - HR面
 - 07.30
   - 投递
-    - [虎牙 - 机器学习算法工程师 - 待二面](https://app.mokahr.com/campus_apply/huya/4112#/job/9ad9fec8-eb56-4c90-91db-1be6df6dbdfb)
+    - [虎牙 - 机器学习算法工程师 - 二面完成](https://app.mokahr.com/campus_apply/huya/4112#/job/9ad9fec8-eb56-4c90-91db-1be6df6dbdfb)
     - [Bigo - 推荐算法工程师 & C++研发工程师 - 笔试完成](https://campus.bigo.sg/campus_apply/bigo/1018/#/job/dd70750b-4462-4a28-b561-2eaf27b427dd)
     - [猿辅导 - 深度学习算法工程师 - 咕咕咕](https://app.mokahr.com/recommendation-apply/fenbi/1636?sharePageId=64524&recommenderId=279308#/job/c492da4e-7376-46f9-8652-7eafaa5e0fbb)
     - [网易游戏 - 互娱 - AI算法工程师 & 游戏研发工程师 - 待筛选](https://game.campus.163.com/position-detail/406)
@@ -27,7 +27,7 @@
     - 字节提前批 - 跨部门交叉面
 - 08.05
   - 投递
-    - [iQiyi - NLP算法工程师 - 待面试](https://campus.iqiyi.com/campus_apply/iqiyi/36804#/job/425e3fdf-ef72-4339-b75f-91a47acf8165)
+    - [iQiyi - NLP算法工程师 - 一面完成](https://campus.iqiyi.com/campus_apply/iqiyi/36804#/job/425e3fdf-ef72-4339-b75f-91a47acf8165)
     - **中科院空天信息创新研究院**
 - 08.12
   - 投递
@@ -70,7 +70,7 @@
 - 08.19
   - 投递
     - [顺丰科技 - 机器学习工程师](https://campus.sf-express.com/#/postDetail/629)
-    - [tubi - 机器学习工程师](https://mp.weixin.qq.com/s/eHHwgnGcKG36C_q7ZBj-sA)
+    - [tubi - 机器学习工程师 - reviewing](https://mp.weixin.qq.com/s/eHHwgnGcKG36C_q7ZBj-sA)
     - [**hulu - Research Software Developer - Machine Learning - 待笔试**](https://careers.hulu.com/job/beijing/research-software-developer-machine-learning-2022-campus-graduate/27593/12062912000)
   - 面试
     - 顺丰 - 测评
@@ -109,7 +109,7 @@
     - [度小满金融 - 机器学习算法工程师 - 技术体系](https://campus.duxiaoman.com/campus_apply/duxiaoman/1482#/job/b38eb656-ec8b-4930-8dbd-11f0fdbcca97)
 - 08.26
   - 面试
-    - iQiyi - 一面 (11:00 - 12:00)
+    - iQiyi - 一面
     - 虎牙直播 - 二面 (15:10)
     - hulu - 笔试 (19:00 - 21:00)
 - 08.28
@@ -179,7 +179,7 @@
 
 [招聘信息](https://m.nowcoder.com/careers/CSTC2021/68204?headNav=www)
 
-## VMWare
+## VMWare (已投递)
 
 [招聘信息](https://m.nowcoder.com/careers/CSTC2021/68204?headNav=www)
 
