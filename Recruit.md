@@ -1,40 +1,86 @@
 # TimeLine
-- 07.22
+- 09.02
   - 面试
-    - 京东提前批 - 一面
-- 07.26
+    - intel - 笔试 (17:00 - 19:00)
+- 09.01
   - 面试
-    - 京东提前批 - 二面
-- 07.27
+    - 虎牙直播 - 二面 (15:10)
+    - arm - 笔试 (19:00)
+- 08.31
   - 面试
-    - 京东提前批 - HR面
-- 07.30
+    - 花旗企业投资银行技术部 - 笔试 (18:00 - 23:00)
+- 08.28
+  - 面试
+    - amazon - 笔试 (14:30 - 16:00)
+- 08.26
   - 投递
-    - [虎牙 - 机器学习算法工程师 - 下周二面](https://app.mokahr.com/campus_apply/huya/4112#/job/9ad9fec8-eb56-4c90-91db-1be6df6dbdfb)
-    - [Bigo - 推荐算法工程师 & C++研发工程师 - 笔试完成](https://campus.bigo.sg/campus_apply/bigo/1018/#/job/dd70750b-4462-4a28-b561-2eaf27b427dd)
-    - [猿辅导 - 深度学习算法工程师 - 咕咕咕](https://app.mokahr.com/recommendation-apply/fenbi/1636?sharePageId=64524&recommenderId=279308#/job/c492da4e-7376-46f9-8652-7eafaa5e0fbb)
-    - [网易游戏 - 互娱 - AI算法工程师 & 游戏研发工程师 - 待筛选](https://game.campus.163.com/position-detail/406)
-    - [网易游戏 - 雷火 - 人工智能算法工程师（用户画像） - 待筛选](https://campus.163.com/app/detail/index?id=1363&projectId=38)
-    - [Shopee - 算法工程师 - 笔试未通过](https://app.mokahr.com/recommendation-apply/fenbi/1636?sharePageId=64524&recommenderId=279308#/job/c492da4e-7376-46f9-8652-7eafaa5e0fbb)
-- 07.31
+    - [IBM - z/OS系统软件工程师 & 数据科学家](https://careersite.tupu360.com/ibmcampus/position/detail?positionId=611bb158601d461aaa1a5dce&recruitmentType=CAMPUSRECRUITMENT)
   - 面试
-    - 猿辅导 - 笔试
-- 08.02
-  - 面试
-    - Shopee提前批 - 笔试
-- 08.03
-  - 面试
-    - 字节提前批 - 跨部门交叉面
-- 08.05
+    - iQiyi - 一面
+    - hulu - 笔试 (19:00 - 21:00)
+- 08.25
   - 投递
-    - [iQiyi - NLP算法工程师 - 一面完成](https://campus.iqiyi.com/campus_apply/iqiyi/36804#/job/425e3fdf-ef72-4339-b75f-91a47acf8165)
-    - **中科院空天信息创新研究院**
-- 08.12
+    - [**腾讯 - WXG - 微信搜索团队 - 算法研究 - 机器学习**](https://join.qq.com/post_detail.html?pid=1&id=176&tid=2)
+    - [度小满金融 - 机器学习算法工程师 - 技术体系](https://campus.duxiaoman.com/campus_apply/duxiaoman/1482#/job/b38eb656-ec8b-4930-8dbd-11f0fdbcca97)
+- 08.24
   - 投递
-    - DJI - 机器学习算法工程师 - 笔试完成
-  - 意向函
-    - **京东提前批 - [零售 - 广告 - 算法工程]**
-    - **字节提前批 - [搜索推荐 - TikTok]**
+    - [**Shopee - 新加坡 - 搜索算法工程师 & 软件工程师：技术平台开发**](https://app.mokahr.com/campus_apply/shopee/2962#/job/fbc10848-979c-4471-8f04-ddc1d309332f)
+  - 面试
+    - 阿里巴巴 - 面试
+- 08.23
+  - 投递
+    - [360 - 推荐算法工程师](https://app.mokahr.com/campus_apply/360campus/26419#/job/841f11f1-35e2-4e62-be4c-24af38073f4a)
+    - [招银网络科技 - 软件开发工程师](https://cmbnt.cmbchina.com/pages/recruit/position_detail.html?id=7857D761698648EC84B9577ACE4D1245)
+    - [快手 - 推荐算法工程师](https://campus.kuaishou.cn/#/campus/job-info/1938)
+  - 面试
+    - 阿里巴巴 - 笔试
+- 08.22
+  - 投递
+    - [花旗银行 - 花旗企业投资银行技术部 - 软件开发 - 待笔试](https://m.nowcoder.com/careers/CSTC2021/68204/job/detail?headNav=www&jobId=62099)
+    - [VMWare - Software Developer](https://vmware.wd1.myworkdayjobs.com/en-US/VMware/job/XMLNAME-2022-New-Grads---Software-Developer---beijing_R2117185)
+- 08.21
+  - 投递
+    - [**PayPal - Data Scientist & Software Engineer**](https://www.nowcoder.com/careers/paypal/68590)
+    - [**Disney Hotstar - Research Engineer in Recommendation**](https://jobs.lever.co/hotstar/1980763b-2708-4b10-a226-d0bae7237cd0)
+  - 面试
+    - 网易云音乐 - 笔试
+- 08.20
+  - 投递
+    - [cisco - 机器学习软件工程师-苏州 & C/C++工程师-上海](https://2022.yingjiesheng.com/cisco/)
+    - [arm - Software Engineer (AI) - 待笔试](https://app.mokahr.com/campus_apply/armchina/884#/job/2f7a71ed-e1fe-45a8-b745-99671fde7532)
+    - [**amazon - Software Dev Engineer & Applied Scientist - 待笔试**](https://www.amazon.jobs/zh/jobs/1645046/software-dev-engineer-2021-2022-campus-hire-beijing)
+  - 面试
+    - 阿里巴巴 - 测评
+- 08.19
+  - 投递
+    - [顺丰科技 - 机器学习工程师](https://campus.sf-express.com/#/postDetail/629)
+    - [tubi - 机器学习工程师 - reviewing](https://mp.weixin.qq.com/s/eHHwgnGcKG36C_q7ZBj-sA)
+    - [**hulu - Research Software Developer - Machine Learning - 待笔试**](https://careers.hulu.com/job/beijing/research-software-developer-machine-learning-2022-campus-graduate/27593/12062912000)
+  - 面试
+    - 顺丰 - 测评
+- 08.18
+  - 投递
+    - [**阿里巴巴 - 阿里妈妈 - 广告产品技术事业部 - 算法工程师[机器学习] - 一面完成**](https://talent.alibaba.com/campus-position/12691)
+  - 面试
+    - **中科院空天院苏州 - 电话面**
+    - 明略科技 - 笔试
+    - 虎牙直播 - 一面
+- 08.17
+  - 投递
+    - [网易 - 推荐算法工程师 - 笔试完成](https://campus.163.com/app/detail/index?id=1478&projectId=39)
+    - [微博 - 算法工程师 - 未知](https://career.sina.com.cn/portal/myapply?gql=glluemeuser%3D%7B%7Bglluemeuser.id%7D%7D%26record_type__ns%3DInternal%20Transfer)
+    - [米哈游 - 图像算法工程师 - 待筛选](https://join.mihoyo.com/campus_apply/mihoyo/7525/#/job/768a7729-6771-44b9-a289-1380b633ed10)
+  - 面试
+    - Bigo提前批 - 笔试
+- 08.16
+  - 投递
+    - [搜狐 - 推荐算法工程师 - 待筛选](https://app.mokahr.com/campus_apply/sohu/5682#/job/f20c2027-1c0e-4bc3-92e0-790872eb69f6)
+    - 知乎 - 算法工程师 & 算法架构工程师 - 用人部门筛选中
+    - 完美世界 - 机器学习算法工程师 - 未知
+    - [**intel - IT Flex-Software Engineer-SH & Algorithm Engineer & Machine Learning Engineer - 待笔试**](https://chinacampus.jobs.intel.cn/intel/user/delivery)
+- 08.14
+  - 面试
+    - 大疆提前批 - 笔试
 - 08.13
   - 投递
     - [明略科技 - 算法工程师（搜索方向） - 笔试完成](https://mininglamp.zhiye.com/zpdetail/310482530)
@@ -44,88 +90,42 @@
     - 航天五院通信玉导航卫星总体部
   - 面试
     - 大疆提前批 - 在线测评
-- 08.14
-  - 面试
-    - 大疆提前批 - 笔试
-- 08.16
+- 08.12
   - 投递
-    - [搜狐 - 推荐算法工程师 - 待筛选](https://app.mokahr.com/campus_apply/sohu/5682#/job/f20c2027-1c0e-4bc3-92e0-790872eb69f6)
-    - 知乎 - 算法工程师 & 算法架构工程师 - 用人部门筛选中
-    - 完美世界 - 机器学习算法工程师 - 未知
-    - [**intel - IT Flex-Software Engineer-SH & Algorithm Engineer & Machine Learning Engineer - 待笔试**](https://chinacampus.jobs.intel.cn/intel/user/delivery)
-- 08.17
+    - DJI - 机器学习算法工程师 - 笔试完成
+  - 意向函
+    - **京东提前批 - [零售 - 广告 - 算法工程]**
+    - **字节提前批 - [搜索推荐 - TikTok]**
+- 08.05
   - 投递
-    - [网易 - 推荐算法工程师 - 笔试完成](https://campus.163.com/app/detail/index?id=1478&projectId=39)
-    - [微博 - 算法工程师 - 未知](https://career.sina.com.cn/portal/myapply?gql=glluemeuser%3D%7B%7Bglluemeuser.id%7D%7D%26record_type__ns%3DInternal%20Transfer)
-    - [米哈游 - 图像算法工程师 - 待筛选](https://join.mihoyo.com/campus_apply/mihoyo/7525/#/job/768a7729-6771-44b9-a289-1380b633ed10)
+    - [iQiyi - NLP算法工程师 - 一面完成](https://campus.iqiyi.com/campus_apply/iqiyi/36804#/job/425e3fdf-ef72-4339-b75f-91a47acf8165)
+    - **中科院空天信息创新研究院**
+- 08.03
   - 面试
-    - Bigo提前批 - 笔试
-- 08.18
+    - 字节提前批 - 跨部门交叉面
+- 08.02
+  - 面试
+    - Shopee提前批 - 笔试
+- 07.31
+  - 面试
+    - 猿辅导 - 笔试
+- 07.30
   - 投递
-    - [**阿里巴巴 - 阿里妈妈 - 广告产品技术事业部 - 算法工程师[机器学习] - 一面完成**](https://talent.alibaba.com/campus-position/12691)
+    - [虎牙 - 机器学习算法工程师 - 下周二面](https://app.mokahr.com/campus_apply/huya/4112#/job/9ad9fec8-eb56-4c90-91db-1be6df6dbdfb)
+    - [Bigo - 推荐算法工程师 & C++研发工程师 - 笔试完成](https://campus.bigo.sg/campus_apply/bigo/1018/#/job/dd70750b-4462-4a28-b561-2eaf27b427dd)
+    - [猿辅导 - 深度学习算法工程师 - 咕咕咕](https://app.mokahr.com/recommendation-apply/fenbi/1636?sharePageId=64524&recommenderId=279308#/job/c492da4e-7376-46f9-8652-7eafaa5e0fbb)
+    - [网易游戏 - 互娱 - AI算法工程师 & 游戏研发工程师 - 待筛选](https://game.campus.163.com/position-detail/406)
+    - [网易游戏 - 雷火 - 人工智能算法工程师（用户画像） - 待筛选](https://campus.163.com/app/detail/index?id=1363&projectId=38)
+    - [Shopee - 算法工程师 - 笔试未通过](https://app.mokahr.com/recommendation-apply/fenbi/1636?sharePageId=64524&recommenderId=279308#/job/c492da4e-7376-46f9-8652-7eafaa5e0fbb)
+- 07.27
   - 面试
-    - **中科院空天院苏州 - 电话面**
-    - 明略科技 - 笔试
-    - 虎牙直播 - 一面
-- 08.19
-  - 投递
-    - [顺丰科技 - 机器学习工程师](https://campus.sf-express.com/#/postDetail/629)
-    - [tubi - 机器学习工程师 - reviewing](https://mp.weixin.qq.com/s/eHHwgnGcKG36C_q7ZBj-sA)
-    - [**hulu - Research Software Developer - Machine Learning - 待笔试**](https://careers.hulu.com/job/beijing/research-software-developer-machine-learning-2022-campus-graduate/27593/12062912000)
+    - 京东提前批 - HR面
+- 07.26
   - 面试
-    - 顺丰 - 测评
-- 08.20
-  - 投递
-    - [cisco - 机器学习软件工程师-苏州 & C/C++工程师-上海](https://2022.yingjiesheng.com/cisco/)
-    - [arm - Software Engineer (AI) - 待笔试](https://app.mokahr.com/campus_apply/armchina/884#/job/2f7a71ed-e1fe-45a8-b745-99671fde7532)
-    - [**amazon - Software Dev Engineer & Applied Scientist - 待笔试**](https://www.amazon.jobs/zh/jobs/1645046/software-dev-engineer-2021-2022-campus-hire-beijing)
+    - 京东提前批 - 二面
+- 07.22
   - 面试
-    - 阿里巴巴 - 测评
-- 08.21
-  - 投递
-    - [**PayPal - Data Scientist & Software Engineer**](https://www.nowcoder.com/careers/paypal/68590)
-    - [**Disney Hotstar - Research Engineer in Recommendation**](https://jobs.lever.co/hotstar/1980763b-2708-4b10-a226-d0bae7237cd0)
-  - 面试
-    - 网易云音乐 - 笔试
-- 08.22
-  - 投递
-    - [花旗银行 - 花旗企业投资银行技术部 - 软件开发 - 待笔试](https://m.nowcoder.com/careers/CSTC2021/68204/job/detail?headNav=www&jobId=62099)
-    - [VMWare - Software Developer](https://vmware.wd1.myworkdayjobs.com/en-US/VMware/job/XMLNAME-2022-New-Grads---Software-Developer---beijing_R2117185)
-- 08.23
-  - 投递
-    - [360 - 推荐算法工程师](https://app.mokahr.com/campus_apply/360campus/26419#/job/841f11f1-35e2-4e62-be4c-24af38073f4a)
-    - [招银网络科技 - 软件开发工程师](https://cmbnt.cmbchina.com/pages/recruit/position_detail.html?id=7857D761698648EC84B9577ACE4D1245)
-    - [快手 - 推荐算法工程师](https://campus.kuaishou.cn/#/campus/job-info/1938)
-  - 面试
-    - 阿里巴巴 - 笔试
-- 08.24
-  - 投递
-    - [**Shopee - 新加坡 - 搜索算法工程师 & 软件工程师：技术平台开发**](https://app.mokahr.com/campus_apply/shopee/2962#/job/fbc10848-979c-4471-8f04-ddc1d309332f)
-  - 面试
-    - 阿里巴巴 - 面试
-- 08.25
-  - 投递
-    - [**腾讯 - WXG - 微信搜索团队 - 算法研究 - 机器学习**](https://join.qq.com/post_detail.html?pid=1&id=176&tid=2)
-    - [度小满金融 - 机器学习算法工程师 - 技术体系](https://campus.duxiaoman.com/campus_apply/duxiaoman/1482#/job/b38eb656-ec8b-4930-8dbd-11f0fdbcca97)
-- 08.26
-  - 投递
-    - [IBM - z/OS系统软件工程师 & 数据科学家](https://careersite.tupu360.com/ibmcampus/position/detail?positionId=611bb158601d461aaa1a5dce&recruitmentType=CAMPUSRECRUITMENT)
-  - 面试
-    - iQiyi - 一面
-    - hulu - 笔试 (19:00 - 21:00)
-- 08.28
-  - 面试
-    - amazon - 笔试 (14:30 - 16:00)
-- 08.31
-  - 面试
-    - 花旗企业投资银行技术部 - 笔试 (18:00 - 23:00)
-- 09.01
-  - 面试
-    - 虎牙直播 - 二面 (15:10)
-    - arm - 笔试 (19:00)
-- 09.02
-  - 面试
-    - intel - 笔试 (17:00 - 19:00)
+    - 京东提前批 - 一面
 
 # 外企
 
