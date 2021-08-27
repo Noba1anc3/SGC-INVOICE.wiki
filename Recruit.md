@@ -23,6 +23,7 @@
     - [**美团 - 北斗 - 到家事业群 - 外卖推荐机器学习算法工程师**](https://campus.meituan.com/beidou?jobId=3933)
     - [FreeWheel - Software Engineer/Machine Learning Engineer](http://jobs.freewheel.ourats.com/schoolreq)
     - [博乐科技 - 游戏开发工程师](https://www.nowcoder.com/careers/bolegame/68408?source=F19A11A3E868A702E234FB4630C042FA90C3E23802041A11FE43516F724EC477&type=neitui&ncsr=)
+    - [FunPlus - ]()
   - 面试
     - 中科院空天院苏州 - 二面 (15:20)
 - 08.26
@@ -343,6 +344,14 @@ DDL ：09.22
 [招聘信息](https://mp.weixin.qq.com/s/YSQWGBzr3CpNR-vbth29pQ)
 
 [招聘信息](https://mp.weixin.qq.com/s/RBW_L-pwmTspRgRKjhkrqg)
+
+## 博乐科技 (已投递)
+
+[招聘信息](https://mp.weixin.qq.com/s/mnGmeAxtmEwnuobhVK8Eww)
+
+## FunPlus (已投递)
+
+[招聘信息](https://mp.weixin.qq.com/s/W6GCYMESiLfrWiAy0t3V2Q)
 
 # 08.28 以后
 
