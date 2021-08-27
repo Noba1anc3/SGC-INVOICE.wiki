@@ -19,7 +19,7 @@
 - 08.30
   - 面试
     - 旷视 - 笔试 (19:00 - 21：00)
-    - 顺丰 - 笔试 (19:00 - 21：00)(放弃)
+    - 顺丰 - 笔试 (19:00 - 21：00) (放弃)
 - 08.29
   - 面试
     - 360 - 笔试 (15:00 - 17：00)
@@ -33,6 +33,7 @@
     - [FreeWheel - Software Engineer/Machine Learning Engineer](http://jobs.freewheel.ourats.com/schoolreq)
     - [博乐科技 - 游戏开发工程师 - 待笔试](https://www.nowcoder.com/careers/bolegame/68408?source=F19A11A3E868A702E234FB4630C042FA90C3E23802041A11FE43516F724EC477&type=neitui&ncsr=)
     - [FunPlus - 服务器开发工程师](https://app.mokahr.com/recommendation-apply/funplus01/24502?sharePageId=197695&recommenderId=787404#/job/889871f4-6142-400b-b28e-1405e7379b2f)
+    - [小红书 - 算法工程师 & 引擎开发工程师](https://job.xiaohongshu.com/jobs/3954/campus)
   - 面试
     - 中科院空天院苏州 - HR面
 - 08.26
@@ -258,6 +259,10 @@
 
 DDL ：09.22
 
+## 农行总行
+
+[官方网站](https://career.abchina.com/)
+
 # 民企
 
 ## 京东 (面试通过)
@@ -362,11 +367,11 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/W6GCYMESiLfrWiAy0t3V2Q)
 
-# 08.28 以后
-
-## 小红书
+## 小红书 (已投递)
 
 [招聘信息](https://mp.weixin.qq.com/s/1aYjDzrbJKxzmXdUNIH67A)
+
+# 08.28 以后
 
 ## 陌陌 & 探探
 
