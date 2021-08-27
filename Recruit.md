@@ -9,7 +9,7 @@
   - 面试
     - 虎牙直播 - 二面 (15:10)
     - arm - 笔试 (19:00)
-    - **Shopee - 笔试 (20:00 - 22:00)**
+    - **Shopee - 笔试 (20:00 - 22:00) [Re Arranging]**
 - 08.31
   - 面试
     - 网易 - 一面 (11:00)
@@ -157,7 +157,7 @@
 
 [招聘信息](https://mp.weixin.qq.com/s/qBj-GLAfvs6C7iejeh_bYA)
 
-## Shopee - 正式批 (已投递)
+## Shopee - 正式批 (待笔试)
 
 ## Thoughtworks
 
@@ -171,7 +171,7 @@
 
 09.03之前投递，参加09.19的第一场笔试
 
-## Intel (已投递)
+## Intel (待笔试)
 
 [官方网站](https://chinacampus.jobs.intel.cn/intel/home/index)
 
@@ -179,7 +179,7 @@
 
 [招聘信息](https://mp.weixin.qq.com/s/eHHwgnGcKG36C_q7ZBj-sA)
 
-## hulu (已投递）
+## hulu (已笔试）
 
 [招聘信息](https://mp.weixin.qq.com/s/e119wLzsG8wFBH2jz0QNzw)
 
@@ -187,9 +187,9 @@
 
 [官方网站](https://2022.yingjiesheng.com/cisco/)
 
-## ARM (已投递)
+## ARM (待笔试)
 
-## Amazon (已投递)
+## Amazon (待笔试)
 
 [招聘信息](https://mp.weixin.qq.com/s/c1eObJkl-lgjuz3TUHTnkQ)
 
@@ -199,7 +199,7 @@
 
 ## Disney Hotstar (已投递)
 
-## 花旗金融 (已投递)
+## 花旗金融 (待笔试)
 
 [招聘信息](https://m.nowcoder.com/careers/CSTC2021/68204?headNav=www)
 
@@ -317,7 +317,7 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/GD8tN-vnaQlsK512zFDJaQ)
 
-## 顺丰 (已投递)
+## 顺丰 (待笔试)
 
 [招聘信息](https://mp.weixin.qq.com/s/DzeMOFB8II-dnjGTD7MBpA)
 
@@ -353,7 +353,7 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/RBW_L-pwmTspRgRKjhkrqg)
 
-## 博乐科技 (已投递)
+## 博乐科技 (待笔试)
 
 [招聘信息](https://mp.weixin.qq.com/s/mnGmeAxtmEwnuobhVK8Eww)
 
