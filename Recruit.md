@@ -30,7 +30,7 @@
     - [**百度 - 提前批 - 搜索架构工程师**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
     - [**美团 - 北斗 - 到家事业群 - 外卖推荐机器学习算法工程师**](https://campus.meituan.com/beidou?jobId=3933)
     - [FreeWheel - Software Engineer/Machine Learning Engineer](http://jobs.freewheel.ourats.com/schoolreq)
-    - [博乐科技 - 游戏开发工程师](https://www.nowcoder.com/careers/bolegame/68408?source=F19A11A3E868A702E234FB4630C042FA90C3E23802041A11FE43516F724EC477&type=neitui&ncsr=)
+    - [博乐科技 - 游戏开发工程师 - 待笔试](https://www.nowcoder.com/careers/bolegame/68408?source=F19A11A3E868A702E234FB4630C042FA90C3E23802041A11FE43516F724EC477&type=neitui&ncsr=)
     - [FunPlus - 服务器开发工程师](https://app.mokahr.com/recommendation-apply/funplus01/24502?sharePageId=197695&recommenderId=787404#/job/889871f4-6142-400b-b28e-1405e7379b2f)
   - 面试
     - 中科院空天院苏州 - HR面
@@ -46,7 +46,7 @@
     - [度小满金融 - 机器学习算法工程师 - 技术体系](https://campus.duxiaoman.com/campus_apply/duxiaoman/1482#/job/b38eb656-ec8b-4930-8dbd-11f0fdbcca97)
 - 08.24
   - 投递
-    - [**Shopee - 新加坡 - 搜索算法工程师 & 软件工程师：技术平台开发**](https://app.mokahr.com/campus_apply/shopee/2962#/job/fbc10848-979c-4471-8f04-ddc1d309332f)
+    - [**Shopee - 新加坡 - 软件工程师：技术平台开发 - 待笔试**](https://app.mokahr.com/campus_apply/shopee/2962#/job/fbc10848-979c-4471-8f04-ddc1d309332f)
   - 面试
     - 阿里巴巴 - 面试
 - 08.23
@@ -75,9 +75,9 @@
     - 阿里巴巴 - 测评
 - 08.19
   - 投递
-    - [顺丰科技 - 机器学习工程师](https://campus.sf-express.com/#/postDetail/629)
+    - [顺丰科技 - 机器学习工程师 - 待笔试](https://campus.sf-express.com/#/postDetail/629)
     - [tubi - 机器学习工程师 - reviewing](https://mp.weixin.qq.com/s/eHHwgnGcKG36C_q7ZBj-sA)
-    - [**hulu - Research Software Developer - Machine Learning - 待笔试**](https://careers.hulu.com/job/beijing/research-software-developer-machine-learning-2022-campus-graduate/27593/12062912000)
+    - [**hulu - Research Software Developer - Machine Learning - 笔试完成**](https://careers.hulu.com/job/beijing/research-software-developer-machine-learning-2022-campus-graduate/27593/12062912000)
   - 面试
     - 顺丰 - 测评
 - 08.18
@@ -106,7 +106,7 @@
 - 08.13
   - 投递
     - [明略科技 - 算法工程师（搜索方向） - 笔试完成](https://mininglamp.zhiye.com/zpdetail/310482530)
-    - [Megvii - 研发工程师 - 待业务复筛](https://app.mokahr.com/campus_apply/megviihr/38642#/job/f308ebb9-274c-4052-bb13-8ac14ca5456e)
+    - [Megvii - 研发工程师 - 待笔试](https://app.mokahr.com/campus_apply/megviihr/38642#/job/f308ebb9-274c-4052-bb13-8ac14ca5456e)
     - 航天四院四部
     - 中国航天科技集团
     - 航天五院通信玉导航卫星总体部
@@ -121,7 +121,7 @@
 - 08.05
   - 投递
     - [iQiyi - NLP算法工程师 - 一面完成](https://campus.iqiyi.com/campus_apply/iqiyi/36804#/job/425e3fdf-ef72-4339-b75f-91a47acf8165)
-    - **中科院空天信息创新研究院**
+    - **中科院空天信息创新研究院 - 等待结果**
 - 08.03
   - 面试
     - 字节提前批 - 跨部门交叉面
