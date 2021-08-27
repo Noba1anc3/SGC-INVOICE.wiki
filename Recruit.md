@@ -16,7 +16,7 @@
 - 08.27
   - 投递
     - [百度 - 提前批 - 搜索架构工程师](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
-    - [美团 - 北斗 - 到家事业群 - 外卖推荐机器学习算法工程师]()
+    - [美团 - 北斗 - 到家事业群 - 外卖推荐机器学习算法工程师](https://campus.meituan.com/beidou?jobId=3933)
   - 面试
     - 中科院空天院苏州 - 二面 (15:20)
 - 08.26
