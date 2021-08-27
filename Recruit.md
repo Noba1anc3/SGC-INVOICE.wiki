@@ -15,6 +15,7 @@
     - 花旗企业投资银行技术部 - 笔试 (18:00 - 23:00)
     - [FreeWheel宣讲会](https://campus.liepin.com/live/) (18:30)
 - 08.29
+  - 面试
     - 360 - 笔试 (15:00)
 - 08.28
   - 面试
@@ -27,7 +28,7 @@
     - [博乐科技 - 游戏开发工程师](https://www.nowcoder.com/careers/bolegame/68408?source=F19A11A3E868A702E234FB4630C042FA90C3E23802041A11FE43516F724EC477&type=neitui&ncsr=)
     - [FunPlus - ]()
   - 面试
-    - 中科院空天院苏州 - 二面
+    - 中科院空天院苏州 - HR面
 - 08.26
   - 投递
     - [**IBM - z/OS系统软件工程师 & 数据科学家**](https://careersite.tupu360.com/ibmcampus/position/detail?positionId=611bb158601d461aaa1a5dce&recruitmentType=CAMPUSRECRUITMENT)
