@@ -15,7 +15,8 @@
     - amazon - 笔试 (14:30 - 16:00)
 - 08.27
   - 投递
-    - [百度 - 搜索架构工程师](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
+    - [百度 - 提前批 - 搜索架构工程师](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
+    - [美团 - 北斗 - ]()
   - 面试
     - 中科院空天院苏州 - 二面 (15:20)
 - 08.26
@@ -324,25 +325,14 @@ DDL ：09.22
 ## 百度
 
 [招聘信息](https://mp.weixin.qq.com/s/aCxWsscE9QVBBCIF-QG3-Q)
+
 [招聘信息](https://mp.weixin.qq.com/s/l4eBcVG93mLgeW0aayhOLw)
-
-### 备注
-
-DDL ：09.02（正式）
 
 ## 美团 - 北斗
 
 [招聘信息](https://mp.weixin.qq.com/s/YSQWGBzr3CpNR-vbth29pQ)
 
 [招聘信息](https://mp.weixin.qq.com/s/RBW_L-pwmTspRgRKjhkrqg)
-
-[官方网站](campus.meituan.com/beidou)
-
-### 备注
-
-DDL ：10月14日 （笔试08.22）
-
-如未通过北斗计划，将根据简历匹配度推荐至秋季招聘流程
 
 # 08.28 以后
 
