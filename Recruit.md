@@ -19,6 +19,7 @@
 - 08.30
   - 面试
     - 顺丰 - 笔试 (19:00 - 21：00)
+    - 旷视 - 笔试 (19:00 - 21：00)
 - 08.29
   - 面试
     - 360 - 笔试 (15:00 - 17：00)
@@ -39,7 +40,7 @@
     - [**IBM - z/OS系统软件工程师 & 数据科学家**](https://careersite.tupu360.com/ibmcampus/position/detail?positionId=611bb158601d461aaa1a5dce&recruitmentType=CAMPUSRECRUITMENT)
   - 面试
     - iQiyi - 一面
-    - hulu - 笔试 (19:00 - 21:00)
+    - hulu - 笔试
 - 08.25
   - 投递
     - [**腾讯 - WXG - 微信搜索团队 - 算法研究 - 机器学习**](https://join.qq.com/post_detail.html?pid=1&id=176&tid=2)
