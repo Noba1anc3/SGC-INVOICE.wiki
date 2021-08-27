@@ -1,7 +1,10 @@
 # Timeline
+- 09.09
+ - 面试
+    - 携程 - 笔试 (19:00) (尚在筛选)
 - 09.05
   - 面试
-    - FreeWheel - 笔试 (15:00)
+    - FreeWheel - 笔试 (15:00) (尚在筛选)
 - 09.02
   - 面试
     - **intel - 笔试** (17:00 - 19:00)
@@ -34,6 +37,7 @@
     - [博乐科技 - 游戏开发工程师 - 待笔试](https://www.nowcoder.com/careers/bolegame/68408?source=F19A11A3E868A702E234FB4630C042FA90C3E23802041A11FE43516F724EC477&type=neitui&ncsr=)
     - [FunPlus - 服务器开发工程师](https://app.mokahr.com/recommendation-apply/funplus01/24502?sharePageId=197695&recommenderId=787404#/job/889871f4-6142-400b-b28e-1405e7379b2f)
     - [小红书 - 算法工程师 & 引擎开发工程师](https://job.xiaohongshu.com/jobs/3954/campus)
+    - [携程 - ]()
   - 面试
     - 中科院空天院苏州 - HR面
 - 08.26
@@ -371,19 +375,15 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/1aYjDzrbJKxzmXdUNIH67A)
 
+## 携程
+
+[招聘信息](https://mp.weixin.qq.com/s/ynmGvgGR8v3Jak8CLqMGxQ)
+
 # 08.28 以后
 
 ## 陌陌 & 探探
 
 [招聘信息](https://mp.weixin.qq.com/s/GYHZurg6nI3qo2f63f51kA)
-
-### 备注
-
-DDL ：08.31
-
-## 携程
-
-[招聘信息](https://mp.weixin.qq.com/s/ynmGvgGR8v3Jak8CLqMGxQ)
 
 ### 备注
 
