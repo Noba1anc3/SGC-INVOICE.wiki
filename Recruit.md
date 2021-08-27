@@ -17,6 +17,7 @@
   - 投递
     - [**百度 - 提前批 - 搜索架构工程师**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
     - [**美团 - 北斗 - 到家事业群 - 外卖推荐机器学习算法工程师**](https://campus.meituan.com/beidou?jobId=3933)
+    - [FreeWheel - Software Engineer/Machine Learning Engineer](http://jobs.freewheel.ourats.com/schoolreq)
   - 面试
     - 中科院空天院苏州 - 二面 (15:20)
 - 08.26
@@ -195,6 +196,10 @@
 ## IBM (已投递)
 
 [官方网站](https://careersite.tupu360.com/ibmcampus/position/index?projectId=6112348908aea9641e83c6c6&recruitmentType=CAMPUSRECRUITMENT)
+
+## FreeWheel
+
+[招聘信息](https://mp.weixin.qq.com/s/bAg1y0k3NhWme0jFRULffw)
 
 ## AMD
 
