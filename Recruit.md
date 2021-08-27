@@ -1,7 +1,7 @@
 # Timeline
 - 09.02
   - 面试
-    - intel - 笔试 (17:00 - 19:00)
+    - **intel - 笔试** (17:00 - 19:00)
 - 09.01
   - 面试
     - 虎牙直播 - 二面 (15:10)
@@ -12,16 +12,16 @@
     - 花旗企业投资银行技术部 - 笔试 (18:00 - 23:00)
 - 08.28
   - 面试
-    - amazon - 笔试 (14:30 - 16:00)
+    - **amazon - 笔试** (14:30 - 16:00)
 - 08.27
   - 投递
-    - [百度 - 提前批 - 搜索架构工程师](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
-    - [美团 - 北斗 - 到家事业群 - 外卖推荐机器学习算法工程师](https://campus.meituan.com/beidou?jobId=3933)
+    - [**百度 - 提前批 - 搜索架构工程师**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
+    - [**美团 - 北斗 - 到家事业群 - 外卖推荐机器学习算法工程师**](https://campus.meituan.com/beidou?jobId=3933)
   - 面试
     - 中科院空天院苏州 - 二面 (15:20)
 - 08.26
   - 投递
-    - [IBM - z/OS系统软件工程师 & 数据科学家](https://careersite.tupu360.com/ibmcampus/position/detail?positionId=611bb158601d461aaa1a5dce&recruitmentType=CAMPUSRECRUITMENT)
+    - [**IBM - z/OS系统软件工程师 & 数据科学家**](https://careersite.tupu360.com/ibmcampus/position/detail?positionId=611bb158601d461aaa1a5dce&recruitmentType=CAMPUSRECRUITMENT)
   - 面试
     - iQiyi - 一面
     - hulu - 笔试 (19:00 - 21:00)
