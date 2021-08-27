@@ -14,6 +14,8 @@
     - 网易 - 一面 (11:00)
     - 花旗企业投资银行技术部 - 笔试 (18:00 - 23:00)
     - [FreeWheel宣讲会](https://campus.liepin.com/live/) (18:30)
+- 08.29
+    - 360 - 笔试 (15:00)
 - 08.28
   - 面试
     - **amazon - 笔试** (14:30 - 16:00)
@@ -25,7 +27,7 @@
     - [博乐科技 - 游戏开发工程师](https://www.nowcoder.com/careers/bolegame/68408?source=F19A11A3E868A702E234FB4630C042FA90C3E23802041A11FE43516F724EC477&type=neitui&ncsr=)
     - [FunPlus - ]()
   - 面试
-    - 中科院空天院苏州 - 二面 (15:20)
+    - 中科院空天院苏州 - 二面
 - 08.26
   - 投递
     - [**IBM - z/OS系统软件工程师 & 数据科学家**](https://careersite.tupu360.com/ibmcampus/position/detail?positionId=611bb158601d461aaa1a5dce&recruitmentType=CAMPUSRECRUITMENT)
@@ -203,7 +205,7 @@
 
 [官方网站](https://careersite.tupu360.com/ibmcampus/position/index?projectId=6112348908aea9641e83c6c6&recruitmentType=CAMPUSRECRUITMENT)
 
-## FreeWheel
+## FreeWheel (已投递)
 
 [招聘信息](https://mp.weixin.qq.com/s/bAg1y0k3NhWme0jFRULffw)
 
@@ -217,7 +219,7 @@
 
 # 国企
 
-## 中科院空天信息创新研究院 (待二面)
+## 中科院空天信息创新研究院 (HR面完成)
 
 [招聘信息](https://mp.weixin.qq.com/s/j6fhZWyhbOzXSvxsCvHbHQ)
 
@@ -313,7 +315,7 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/DzeMOFB8II-dnjGTD7MBpA)
 
-## 360 (已投递)
+## 360 (待笔试)
 
 [招聘信息](https://mp.weixin.qq.com/s/YMZ9l4edSknMwFDOvNNpXw)
 
