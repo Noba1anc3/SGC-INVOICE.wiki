@@ -74,7 +74,7 @@
     - 虎牙直播 - 一面
 - 08.17
   - 投递
-    - [网易 - 推荐算法工程师 - 笔试完成](https://campus.163.com/app/detail/index?id=1478&projectId=39)
+    - [网易 - 推荐算法工程师 - 待一面](https://campus.163.com/app/detail/index?id=1478&projectId=39)
     - [微博 - 算法工程师 - 未知](https://career.sina.com.cn/portal/myapply?gql=glluemeuser%3D%7B%7Bglluemeuser.id%7D%7D%26record_type__ns%3DInternal%20Transfer)
     - [米哈游 - 图像算法工程师 - 待筛选](https://join.mihoyo.com/campus_apply/mihoyo/7525/#/job/768a7729-6771-44b9-a289-1380b633ed10)
   - 面试
