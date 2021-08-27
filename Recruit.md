@@ -206,7 +206,7 @@
 
 # 国企
 
-## 中科院空天信息创新研究院 (电话面结束)
+## 中科院空天信息创新研究院 (待二面)
 
 [招聘信息](https://mp.weixin.qq.com/s/j6fhZWyhbOzXSvxsCvHbHQ)
 
@@ -244,7 +244,7 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/lPy3KmESM6pWknlBwpN4vw)
 
-## 虎牙 (二面完成)
+## 虎牙 (待二面)
 
 [招聘信息](https://mp.weixin.qq.com/s/36NorBjxM4Wn0hbgNk6tCg)
 
@@ -280,7 +280,7 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/e3N_cngujdm_9vEKIoXH3Q)
 
-## 搜狐 (已投递)
+## 搜狐 (未通过筛选)
 
 ## 完美世界 (已投递)
 
@@ -294,7 +294,7 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/vtp4rBR2f-hX5F4RU_8WUg)
 
-## 网易 (笔试完成)
+## 网易 (待一面)
 
 [招聘信息](https://mp.weixin.qq.com/s/GD8tN-vnaQlsK512zFDJaQ)
 
@@ -322,13 +322,13 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/ZJHRIppPfnMJ7V--QdhUUg)
 
-## 百度
+## 百度 (已投递)
 
 [招聘信息](https://mp.weixin.qq.com/s/aCxWsscE9QVBBCIF-QG3-Q)
 
 [招聘信息](https://mp.weixin.qq.com/s/l4eBcVG93mLgeW0aayhOLw)
 
-## 美团 - 北斗
+## 美团 - 北斗 (已投递)
 
 [招聘信息](https://mp.weixin.qq.com/s/YSQWGBzr3CpNR-vbth29pQ)
 
