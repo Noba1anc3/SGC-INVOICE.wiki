@@ -14,6 +14,8 @@
   - 面试
     - amazon - 笔试 (14:30 - 16:00)
 - 08.27
+  - 投递
+    - [百度 - 搜索架构工程师](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
   - 面试
     - 中科院空天院苏州 - 二面 (15:20)
 - 08.26
