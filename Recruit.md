@@ -22,6 +22,7 @@
     - [**百度 - 提前批 - 搜索架构工程师**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
     - [**美团 - 北斗 - 到家事业群 - 外卖推荐机器学习算法工程师**](https://campus.meituan.com/beidou?jobId=3933)
     - [FreeWheel - Software Engineer/Machine Learning Engineer](http://jobs.freewheel.ourats.com/schoolreq)
+    - [博乐科技 - 游戏开发工程师](https://www.nowcoder.com/careers/bolegame/68408?source=F19A11A3E868A702E234FB4630C042FA90C3E23802041A11FE43516F724EC477&type=neitui&ncsr=)
   - 面试
     - 中科院空天院苏州 - 二面 (15:20)
 - 08.26
