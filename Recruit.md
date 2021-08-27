@@ -71,7 +71,7 @@
     - [**PayPal - Data Scientist & Software Engineer**](https://www.nowcoder.com/careers/paypal/68590)
     - [**Disney Hotstar - Research Engineer in Recommendation**](https://jobs.lever.co/hotstar/1980763b-2708-4b10-a226-d0bae7237cd0)
   - 面试
-    - 网易云音乐 - 笔试
+    - 网易 - 笔试
 - 08.20
   - 投递
     - [cisco - 机器学习软件工程师-苏州 & C/C++工程师-上海](https://2022.yingjiesheng.com/cisco/)
@@ -95,7 +95,7 @@
     - 虎牙直播 - 一面
 - 08.17
   - 投递
-    - [网易 - 推荐算法工程师 - 待一面](https://campus.163.com/app/detail/index?id=1478&projectId=39)
+    - [网易 - 网易云音乐 - 推荐算法工程师 - 待一面](https://campus.163.com/app/detail/index?id=1478&projectId=39)
     - [微博 - 算法工程师 - 未知](https://career.sina.com.cn/portal/myapply?gql=glluemeuser%3D%7B%7Bglluemeuser.id%7D%7D%26record_type__ns%3DInternal%20Transfer)
     - [米哈游 - 图像算法工程师 - 待筛选](https://join.mihoyo.com/campus_apply/mihoyo/7525/#/job/768a7729-6771-44b9-a289-1380b633ed10)
   - 面试
