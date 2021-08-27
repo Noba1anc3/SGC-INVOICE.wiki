@@ -78,7 +78,7 @@
     - Bigo提前批 - 笔试
 - 08.16
   - 投递
-    - [搜狐 - 推荐算法工程师 - 待筛选](https://app.mokahr.com/campus_apply/sohu/5682#/job/f20c2027-1c0e-4bc3-92e0-790872eb69f6)
+    - [搜狐 - 推荐算法工程师 - 筛选未通过](https://app.mokahr.com/campus_apply/sohu/5682#/job/f20c2027-1c0e-4bc3-92e0-790872eb69f6)
     - 知乎 - 算法工程师 & 算法架构工程师 - 用人部门筛选中
     - 完美世界 - 机器学习算法工程师 - 未知
     - [**intel - IT Flex-Software Engineer-SH & Algorithm Engineer & Machine Learning Engineer - 待笔试**](https://chinacampus.jobs.intel.cn/intel/user/delivery)
