@@ -69,7 +69,7 @@
   - 投递
     - [**阿里巴巴 - 阿里妈妈 - 广告产品技术事业部 - 算法工程师[机器学习] - 一面完成**](https://talent.alibaba.com/campus-position/12691)
   - 面试
-    - **中科院空天院苏州 - 电话面**
+    - 中科院空天院苏州 - 电话面
     - 明略科技 - 笔试
     - 虎牙直播 - 一面
 - 08.17
@@ -83,7 +83,7 @@
   - 投递
     - [搜狐 - 推荐算法工程师 - 筛选未通过](https://app.mokahr.com/campus_apply/sohu/5682#/job/f20c2027-1c0e-4bc3-92e0-790872eb69f6)
     - 知乎 - 算法工程师 & 算法架构工程师 - 用人部门筛选中
-    - 完美世界 - 机器学习算法工程师 - 未知
+    - 完美世界 - 机器学习算法工程师
     - [**intel - IT Flex-Software Engineer-SH & Algorithm Engineer & Machine Learning Engineer - 待笔试**](https://chinacampus.jobs.intel.cn/intel/user/delivery)
 - 08.14
   - 面试
@@ -101,8 +101,8 @@
   - 投递
     - DJI - 机器学习算法工程师 - 笔试完成
   - 意向函
-    - **京东提前批 - [零售 - 广告 - 算法工程]**
-    - **字节提前批 - [搜索推荐 - TikTok]**
+    - **京东 - 提前批 - [零售 - 广告 - 算法工程]**
+    - **字节跳动 - 提前批 - [搜索推荐 - TikTok]**
 - 08.05
   - 投递
     - [iQiyi - NLP算法工程师 - 一面完成](https://campus.iqiyi.com/campus_apply/iqiyi/36804#/job/425e3fdf-ef72-4339-b75f-91a47acf8165)
