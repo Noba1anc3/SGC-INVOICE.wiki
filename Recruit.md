@@ -30,7 +30,7 @@
   - 投递
     - [bilibili - 搜索推荐算法工程师 & 主站技术算法开发工程师](https://jobs.bilibili.com/campus/positions/4555)
   - 面试
-    - **amazon - 笔试** (14:30 - 16:00)
+    - **amazon - 笔试**
 - 08.27
   - 投递
     - [**百度 - 提前批 - 搜索架构工程师**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
