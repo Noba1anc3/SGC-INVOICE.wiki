@@ -377,9 +377,13 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/1aYjDzrbJKxzmXdUNIH67A)
 
-## 携程
+## 携程 (已投递)
 
 [招聘信息](https://mp.weixin.qq.com/s/ynmGvgGR8v3Jak8CLqMGxQ)
+
+## 哔哩哔哩 (已投递)
+
+[招聘信息](https://mp.weixin.qq.com/s/3f9u_ASolmCQGGgZ9mLiRw)
 
 # 08.28 以后
 
@@ -409,10 +413,6 @@ Base ：北京、上海、深圳
 内推投递不受岗位投递次数限制
 
 DDL : 八月底
-
-## 哔哩哔哩
-
-[招聘信息](https://mp.weixin.qq.com/s/3f9u_ASolmCQGGgZ9mLiRw)
 
 # 未参加
 
