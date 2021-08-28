@@ -29,6 +29,7 @@
 - 08.28
   - 投递
     - [bilibili - 搜索推荐算法工程师 & 主站技术算法开发工程师](https://jobs.bilibili.com/campus/positions/4555)
+    - [Zoom - C++服务端开发工程师 - 杭州](https://www.nowcoder.com/careers/zoom/66520)
   - 面试
     - **amazon - 笔试**
 - 08.27
