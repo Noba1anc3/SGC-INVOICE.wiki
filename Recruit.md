@@ -160,18 +160,6 @@
 
 # 外企
 
-## Shopee - 提前批 (笔试未通过)
-
-算法题290大佬都没过，本260不那么难过了(
-
-[招聘信息](https://mp.weixin.qq.com/s/qBj-GLAfvs6C7iejeh_bYA)
-
-## Shopee - 正式批 (待笔试)
-
-## Thoughtworks
-
-[招聘信息](https://mp.weixin.qq.com/s/AYhmjmdpnNBu9fBf-3EOJA)
-
 ## Microsoft
 
 [招聘信息](https://mp.weixin.qq.com/s/cJpEz0X6DBpfB12WlbOFRA)
@@ -179,6 +167,14 @@
 ### 备注
 
 09.03之前投递，参加09.19的第一场笔试
+
+## Shopee - 提前批 (笔试未通过)
+
+算法题290大佬都没过，本260不那么难过了(
+
+[招聘信息](https://mp.weixin.qq.com/s/qBj-GLAfvs6C7iejeh_bYA)
+
+## Shopee - 正式批 (待笔试)
 
 ## Intel (待笔试)
 
