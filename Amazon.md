@@ -41,7 +41,7 @@
 
 亚马逊云科技上海人工智能实验室招募机器学习领域的应用科学家（Applied Scientist）。欢迎有激情、才华 、创新力的人才加入。
 
-上海AI实验室率先研究和开发了世界领先的深度图学习库Deep Graph Library（https://www.dgl.ai/），结合了深度学习和图结构表示的优势。这一新兴研究方向将影响许多重要应用领域，是推动人工智能前沿研究的新动力。
+上海AI实验室率先研究和开发了世界领先的深度图学习库[Deep Graph Library](https://www.dgl.ai/)，结合了深度学习和图结构表示的优势。这一新兴研究方向将影响许多重要应用领域，是推动人工智能前沿研究的新动力。
 
 作为人工智能研究实验室的新成员，您将加入一个在机器学习和系统研究方面拥有多元化的专业知识和充满活力的团队，并与全球范围內的AWS机器学习团队，以及其他世界级科学家和工程师合作。
 
@@ -72,14 +72,18 @@
 > Write an algorithm to help Martin find the number of terrorists who are going to attack the army base.
 >
 > Input
+>
 > text
 > name
 >
 > Output
+>
 > print an integer representing the number of terrorists who are going to attack the army base.
 >
 > Note
+>
 > The name matching is case insensitive.
+>
 > Overlapping instances of the name may appear in the text.
 
 #### Solution
@@ -98,17 +102,20 @@ while ((begin = S.find(P, begin + 1)) != string::npos){
 
 #### Question
 
-> Random game is being played in teams by N kids, each with strength Xi .The kids stand in a line with the first kid position 1, the second at 2, and so on. A person draws M card
-> randomly from a box, each card containing a pair of numbers that represents the position of kids belonging to the same team. For example, if a card contains [1, 4] and another contains [4,3], then the kids at positions [1, 4, 3] belongs to the same team. The kids whose positions do not come up on any of the cards participate as one-person teams
+> Random game is being played in teams by N kids, each with strength Xi .The kids stand in a line with the first kid position 1, the second at 2, and so on. A person draws M card randomly from a box, each card containing a pair of numbers that represents the position of kids belonging to the same team. For example, if a card contains [1, 4] and another contains [4,3], then the kids at positions [1, 4, 3] belongs to the same team. The kids whose positions do not come up on any of the cards participate as one-person teams
 >
 > Each team's power is determined by the strengths of the kids on the team. The team with the highest power wins. Design an algorithm that outputs the power of the winning team
 
 > Input
+>
 > The first ine of the input consists of two space separated integers N and M representing the number of times and the number of times the cards are drawn, respectively.
+>
 > The next M lines consist of two space-separated integers, representing the positions of the students that make a pair.
+>
 > The last line consists of N space-separated integers, representing the kids strength.
 >
 > Output
+>
 > Print an integer representing the power of the wining team.
 
 ```
@@ -219,10 +226,13 @@ int main(){
 > Write an algorithm to help Richard determine the number of days he would require to reach the stage at which he would have no more plants to uproot.
 
 > Input
+>
 > The first line of the input consists of an integer N, representing the number of plants in the garden.
+>
 > The second line consists of N space-separated integers - height1, height2, ... heightN representing the height of each plant
 >
 > Output
+>
 > Print an integer representing the number of days after which no plant is uprooted.
 
 ```
@@ -304,3 +314,4 @@ int main(){
     return 0;
 }
 ```
+
