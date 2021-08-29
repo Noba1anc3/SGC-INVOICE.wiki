@@ -37,8 +37,6 @@
 
 亚马逊致力于打造多元化和包容性的工作场所。亚马逊是一家机会均等的雇主，不因种族、国籍、性别、性别身份、性取向、残疾、年龄或其他受法律保护的身份而歧视。如有残疾人士需要口译员或任何现场支持，请通知我们的团队。
 
-
-
 ## Applied Scientist
 
 亚马逊云科技上海人工智能实验室招募机器学习领域的应用科学家（Applied Scientist）。欢迎有激情、才华 、创新力的人才加入。
@@ -68,27 +66,23 @@
 
 #### Question
 
-```
-Martin is a commander in the army .An undercover agent shares some secret information with him. The secret information consists of a text and the name of a terrorist. With the given information, Martin needs to find the number of terrorists who are going to attack the army base. The agent gave Martin a hint   that the number of terrorists is the number of times the terrorist's name occurs in the text.
-
- 
-Write an algorithm to help Martin find the number of terrorists who are going to attack the army base.
-
-Input
-text
-name
-
-Output
-print an integer representing the number of terrorists who are going to attack the army base.
-
-Note
-The name matching is case insensitive.
-Overlapping instances of the name may appear in the text.
-```
+> Martin is a commander in the army .An undercover agent shares some secret information with him. The secret information consists of a text and the name of a terrorist. With the given information, Martin needs to find the number of terrorists who are going to attack the army base. The agent gave Martin a hint   that the number of terrorists is the number of times the terrorist's name occurs in the text.
+>
+>
+> Write an algorithm to help Martin find the number of terrorists who are going to attack the army base.
+>
+> Input
+> text
+> name
+>
+> Output
+> print an integer representing the number of terrorists who are going to attack the army base.
+>
+> Note
+> The name matching is case insensitive.
+> Overlapping instances of the name may appear in the text.
 
 #### Solution
-
-##### Brute Force
 
 ```c++
 string S, P;
@@ -100,26 +94,24 @@ while ((begin = S.find(P, begin + 1)) != string::npos){
 }
 ```
 
-- 
-
 ### 第二题
 
 #### Question
 
+> Random game is being played in teams by N kids, each with strength Xi .The kids stand in a line with the first kid position 1, the second at 2, and so on. A person draws M card
+> randomly from a box, each card containing a pair of numbers that represents the position of kids belonging to the same team. For example, if a card contains [1, 4] and another contains [4,3], then the kids at positions [1, 4, 3] belongs to the same team. The kids whose positions do not come up on any of the cards participate as one-person teams
+>
+> Each team's power is determined by the strengths of the kids on the team. The team with the highest power wins. Design an algorithm that outputs the power of the winning team
+
+> Input
+> The first ine of the input consists of two space separated integers N and M representing the number of times and the number of times the cards are drawn, respectively.
+> The next M lines consist of two space-separated integers, representing the positions of the students that make a pair.
+> The last line consists of N space-separated integers, representing the kids strength.
+>
+> Output
+> Print an integer representing the power of the wining team.
+
 ```
-Random game is being played in teams by N kids, each with strength Xi .The kids stand in a line with the first kid position 1, the second at 2, and so on. A person draws M card
-randomly from a box, each card containing a pair of numbers that represents the position of kids belonging to the same team. For example, if a card contains [1, 4] and another contains [4,3], then the kids at positions [1, 4, 3] belongs to the same team. The kids whose positions do not come up on any of the cards participate as one-person teams
-
-Each team's power is determined by the strengths of the kids on the team. The team with the highest power wins. Design an algorithm that outputs the power of the winning team
-
-Input
-The first ine of the input consists of two space separated integers N and M representing the number of times and the number of times the cards are drawn, respectively.
-The next M lines consist of two space-separated integers, representing the positions of the staudents that make a pair.
-The last line consists of N space-separated integers, representing the kids strength.
-
-Output
-Print an integer representing the power of the wining team.
-
 Example
 
 Input:
@@ -222,18 +214,18 @@ int main(){
 
 #### Question
 
+> Richard manages garden that contains plants aligned a straight path. Each day, he comes and moves from left to right to identify and mark the plants whose heights greater than the plant to their left. After he completes his walk, he uproots all the marked plants. He repeats this process every day until he finds no more plants to uproot. He wishes to determine the number of days he would require to reach the stage at which he would have no more plants to uproot.
+>
+> Write an algorithm to help Richard determine the number of days he would require to reach the stage at which he would have no more plants to uproot.
+
+> Input
+> The first line of the input consists of an integer N, representing the number of plants in the garden.
+> The second line consists of N space-separated integers - height1, height2, ... heightN representing the height of each plant
+>
+> Output
+> Print an integer representing the number of days after which no plant is uprooted.
+
 ```
-Richard manages garden that contains plants aligned a straight path. Each day, he comes and moves from left to right to identify and mark the plants whose heights greater than the plant to their left. After he completes his walk, he uproots all the marked plants. He repeats this process every day until he finds no more plants to uproot. He wishes to determine the number of days he would require to reach the stage at which he would have no more plants to uproot.
-
-Write an algorithm to help Richard determine the number of days he would require to reach the stage at which he would have no more plants to uproot.
-
-Input
-The first line of the input consists of an integer N, representing the number of plants in the garden.
-The second line consists of N space-separated integers - height1, height2, ... heightN representing the height of each plant
-
-Output
-Print an integer representing the number of days after which no plant is uprooted.
-
 Example
 Input
 4
@@ -266,7 +258,9 @@ private:
     vector<int> heights;
 
 public:
-    UprootDays(int N, vector<int> heights) : N(N), heights(heights){};
+    UprootDays(int N, vector<int> heights) : 
+    	N(N), heights(heights){};
+    
     void _cal_valid_head(){
         for (int i = 0; i < N - 1; i++){
             if (heights[i] < heights[i+1]){
@@ -310,4 +304,3 @@ int main(){
     return 0;
 }
 ```
-
