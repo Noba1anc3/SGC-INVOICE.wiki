@@ -292,11 +292,11 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/XNoaqls2qfq5ixmxgNX8kg)
 
-## iQiyi (一面完成)
+## 爱奇艺 (一面完成)
 
 [招聘信息](https://mp.weixin.qq.com/s/r8OOT6fFwaaK6REddM8oRg)
 
-## DJI (笔试完成)
+## 大疆 (笔试完成)
 
 [招聘信息](https://mp.weixin.qq.com/s/8oo3_XLY3rZuhJqaDG0WRw)
 
@@ -304,7 +304,7 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/gxM5ojahdyonAKcEf36wuA)
 
-## Megvii (已投递)
+## 旷视 (待笔试)
 
 [招聘信息](https://mp.weixin.qq.com/s/JLfk-xYsl78VRIrhzkNVKA)
 
@@ -322,7 +322,7 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/SCCe88Vj8fmW71YuRGXcBg)
 
-## 米哈游 - 正式批 (已投递)
+## 米哈游 (已投递)
 
 [招聘信息](https://mp.weixin.qq.com/s/vtp4rBR2f-hX5F4RU_8WUg)
 
