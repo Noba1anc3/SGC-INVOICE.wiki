@@ -154,7 +154,9 @@ private:
     vector<pair<int, int>> links;
 
 public:
-    UnionFindSet(int N, vector<int> strengths, vector<pair<int, int>> links) : N(N), strengths(strengths), links(links){};
+    UnionFindSet(int N, vector<int> strengths, vector<pair<int, int>> links) : 
+    	N(N), strengths(strengths), links(links){};
+    
     void createSet(){
         parent.resize(N);
         height.resize(N);
