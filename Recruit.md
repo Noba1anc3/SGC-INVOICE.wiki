@@ -25,6 +25,7 @@
     - 顺丰 - 笔试 (19:00 - 21：00) (放弃)
 - 08.29
   - 投递
+    - [TME - 软件开发 - 后台开发](https://join.tencentmusic.com/campus/post-details?id=11707)
     - [Garena - 游戏服务器开发工程师](https://app.mokahr.com/campus_apply/garena/38200#/job/ec769904-6034-4230-b392-9583a5097433)
   - 面试
     - 360 - 笔试 (15:00 - 17：00)
