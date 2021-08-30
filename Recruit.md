@@ -16,7 +16,8 @@
 - 08.31
   - 面试
     - 网易 - 一面 (11:00)
-    - 博乐科技 - 笔试 (19:00 - 21:00)
+    - amazon - 笔试补测 (19:30)
+    - 博乐科技 - 笔试 (19:00 - 21:00) (放弃)
     - 花旗企业投资银行技术部 - 笔试 (21:00 - 23:00)
     - [FreeWheel宣讲会](https://campus.liepin.com/live/) (18:30)
 - 08.30
@@ -28,7 +29,7 @@
     - [TME - 软件开发 - 后台开发](https://join.tencentmusic.com/campus/post-details?id=11707)
     - [Garena - 游戏服务器开发工程师](https://app.mokahr.com/campus_apply/garena/38200#/job/ec769904-6034-4230-b392-9583a5097433)
   - 面试
-    - 360 - 笔试 (15:00 - 17：00)
+    - 360 - 笔试
 - 08.28
   - 投递
     - [bilibili - 搜索推荐算法工程师 & 主站技术算法开发工程师](https://jobs.bilibili.com/campus/positions/4555)
