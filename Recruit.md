@@ -234,6 +234,8 @@
 
 [招聘信息](https://mp.weixin.qq.com/s/bAg1y0k3NhWme0jFRULffw)
 
+## EA (已投递)
+
 ## AMD
 
 [官方网站](http://2022.yingjiesheng.com/amd/welcome_about.html)
@@ -396,34 +398,11 @@ DDL ：09.22
 
 [招聘信息](https://mp.weixin.qq.com/s/3f9u_ASolmCQGGgZ9mLiRw)
 
-# 08.28 以后
-
-## 陌陌 & 探探
-
-[招聘信息](https://mp.weixin.qq.com/s/GYHZurg6nI3qo2f63f51kA)
-
-### 备注
-
-DDL ：08.31
-
-## 小米
+## 小米 (已投递)
 
 [招聘信息](https://mp.weixin.qq.com/s/xvNXeBKINI5agkRk46WBCw)
 [招聘信息](https://mp.weixin.qq.com/s/RvMkSYihE9Nf8Z6li_I1xQ)
-
-### 备注
-
 [小米星](https://mp.weixin.qq.com/s/sDZr_8ZMUyWvmHjjOI4omw)
-
-Base ：北京、上海、深圳
-
-秋招岗位于7月中旬发布
-
-秋招最多投递两个岗位，提前批两次机会用完后，无法投递其他秋招岗位
-
-内推投递不受岗位投递次数限制
-
-DDL : 八月底
 
 # 未参加
 
