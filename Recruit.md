@@ -25,8 +25,8 @@
     - bilibili - 一面 (14:00)
     - [FreeWheel宣讲会](https://campus.liepin.com/live/) (18:30)
     - **amazon - 笔试补测 (19:00)**
-    - 博乐科技 - 笔试 (19:00 - 21:00) (延至下场)
-    - 花旗企业投资银行技术部 - 笔试 (21:00 - 23:00)
+    - 博乐科技 - 笔试 (延至下场)
+    - 花旗金融信息服务 - 笔试 (21:00 - 23:00)
 - 08.30
   - 投递
     - [EA - 游戏开发工程师 - 上海](https://nowpick.nowcoder.com/w/company-project?projectId=19&recruitType=1)
