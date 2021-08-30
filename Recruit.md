@@ -30,6 +30,7 @@
     - [**小米 - 未来星 - 推荐算法研究员 - 互联网业务**](https://app.mokahr.com/campus_apply/xiaomi/286#/job/4a776fe9-9ff5-4a2f-ba36-cef3ecbdf688)
     - [**小米 - 提前批 - 搜索与推荐算法工程师 & 多模态算法工程师**](https://app.mokahr.com/campus_apply/xiaomi/286#/job/a6835e13-87a2-4c79-9996-7858cdd48214)
   - 面试
+    - 小米 - 在线测评
     - 旷视 - 笔试 (19:00 - 21：00)
     - 顺丰 - 笔试 (19:00 - 21：00) (放弃)
 - 08.29
