@@ -268,7 +268,7 @@ Output
 首先遍历高度列表，找到第一个上升区间(height[i] < height[i+1])，其原因在于
 - 第一个上升区间之前的所有下降区间均为无效区间，无法影响结果
 - 如果出现了上升区间，意味着最少需要一天处理高出来的这棵植物，天数+1
-- 得到第一阶段的最低点
+- 得到当前的最低点，也就是比较高度时的基准线
 
 而后，遍历所有下降区间（上升区间的右端点一定会在第一天就被被解决，下降区间的右端点可能需要新的一天，可能无法处理）
 - 对下降区间的右端点高于当前最低点的情况，需要额外的一天去处理
@@ -277,12 +277,12 @@ Output
 ```c++
 class UprootDays{
 private:
-    int day = 0, head = -1, curLow, N;
+    int day = 0, head = 0, curLow = INT_MAX, N;
     vector<int> heights;
 
 public:
     UprootDays(int N, vector<int> heights) : 
-    	N(N), heights(heights){};
+    	N(N), heights(heights) {};
     
     void _cal_valid_head(){
         for (int i = 0; i < N - 1; i++){
