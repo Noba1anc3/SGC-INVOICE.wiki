@@ -11,8 +11,8 @@
     - FreeWheel - 笔试 (15:00) (尚在筛选)
 - 09.02
   - 面试
-    - [amazon - 校友 & HR宣讲会](https://applauncher.gotowebinar.com/#notStarted/8661101998381933584/en_US)
     - **intel - 笔试** (17:00 - 19:00)
+    - [amazon - 校友 & HR宣讲会 (19:00 - 20:30)](https://applauncher.gotowebinar.com/#notStarted/8661101998381933584/en_US)
 - 09.01
   - 面试
     - 华为 - 宣讲会 (15:00 - 17:00)
