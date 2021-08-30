@@ -25,7 +25,7 @@
     - bilibili - 一面 (14:00)
     - [FreeWheel 宣讲会](https://campus.liepin.com/live/) (18:30)
     - **amazon - 笔试补测 (19:00)**
-    - Bole Games - 笔试 (延至下场)
+    - Bole Games - 笔试 (19:00 - 21:00) (延至下场)
     - Citigroup Services and Technology - 笔试 (21:00 - 23:00)
 - 08.30
   - 投递
