@@ -26,6 +26,8 @@
     - 花旗企业投资银行技术部 - 笔试 (21:00 - 23:00)
     - [FreeWheel宣讲会](https://campus.liepin.com/live/) (18:30)
 - 08.30
+  - 投递
+    - [小米 - 未来星 - 推荐算法研究员 - 互联网业务](https://app.mokahr.com/campus_apply/xiaomi/286#/job/4a776fe9-9ff5-4a2f-ba36-cef3ecbdf688)
   - 面试
     - 旷视 - 笔试 (19:00 - 21：00)
     - 顺丰 - 笔试 (19:00 - 21：00) (放弃)
