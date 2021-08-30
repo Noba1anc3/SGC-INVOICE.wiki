@@ -20,7 +20,7 @@
 - 08.31
   - 面试
     - 网易 - 一面 (11:00)
-    - amazon - 笔试补测 (19:00)
+    - **amazon - 笔试补测 (19:00)**
     - 博乐科技 - 笔试 (19:00 - 21:00) (延至下场)
     - 花旗企业投资银行技术部 - 笔试 (21:00 - 23:00)
     - [FreeWheel宣讲会](https://campus.liepin.com/live/) (18:30)
@@ -39,7 +39,7 @@
     - [bilibili - 搜索推荐算法工程师 & 主站技术算法开发工程师](https://jobs.bilibili.com/campus/positions/4555)
     - [Zoom - C++服务端开发工程师 - 杭州](https://www.nowcoder.com/careers/zoom/66520)
   - 面试
-    - **amazon - 笔试**
+    - amazon - 笔试
 - 08.27
   - 投递
     - [**百度 - 提前批 - 搜索架构工程师**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
