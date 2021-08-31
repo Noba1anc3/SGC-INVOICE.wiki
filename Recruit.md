@@ -30,7 +30,7 @@
     - 网易 [杭州] - 一面 (11:00)
     - Bilibili [上海] - 一面 (14:00)
     - [FreeWheel 宣讲会](https://campus.liepin.com/live/) (18:30)
-    - **amazon [北京] - 笔试补测 (19:00)**
+    - **Amazon [北京] - 笔试补测 (19:00)**
     - Bole Games [北京] - 笔试 (19:00 - 21:00) (延至09.02)
     - Citigroup Services and Technology [上海] - 笔试 (21:00 - 23:00)
 - 08.30
