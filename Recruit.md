@@ -10,7 +10,7 @@
     - 携程 - 笔试 (19:00) (尚在筛选)
 - 09.08
   - 面试
-    - 小米 - 笔试 (19:00 - 20:30)
+    - **小米 - 笔试 (19:00 - 20:30)**
 - 09.05
   - 面试
     - FreeWheel - 笔试 (15:00) (尚在筛选)
@@ -31,7 +31,7 @@
     - **Shopee [新加坡] - 笔试 (20:00 - 22:00)**
 - 08.31
   - 投递
-    - [SmartNews - Software Engineer, Dynamic Ads (Shanghai)](https://apply.workable.com/smartnews/j/F3FD4E9FBD/)
+    - [**SmartNews - Software Engineer, Dynamic Ads (Shanghai)**](https://apply.workable.com/smartnews/j/F3FD4E9FBD/)
   - 面试
     - 携程 [上海] - 测评
     - 网易 [杭州] - 一面 (11:00)
