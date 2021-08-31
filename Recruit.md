@@ -34,8 +34,8 @@
 - 08.30
   - 投递
     - [EA - 游戏开发工程师 - 上海](https://nowpick.nowcoder.com/w/company-project?projectId=19&recruitType=1)
-    - [**小米 - 未来星 - 推荐算法研究员 - 互联网业务**](https://app.mokahr.com/campus_apply/xiaomi/286#/job/4a776fe9-9ff5-4a2f-ba36-cef3ecbdf688)
-    - [**小米 - 提前批 - 搜索与推荐算法工程师 & 多模态算法工程师**](https://app.mokahr.com/campus_apply/xiaomi/286#/job/a6835e13-87a2-4c79-9996-7858cdd48214)
+    - [**小米 - 未来星 - 推荐算法研究员 - 互联网业务 (待笔试)**](https://app.mokahr.com/campus_apply/xiaomi/286#/job/4a776fe9-9ff5-4a2f-ba36-cef3ecbdf688)
+    - [**小米 - 提前批 - 搜索与推荐算法工程师 & 多模态算法工程师 (待笔试)**](https://app.mokahr.com/campus_apply/xiaomi/286#/job/a6835e13-87a2-4c79-9996-7858cdd48214)
   - 面试
     - 小米 - 在线测评
     - 旷视 - 笔试 (19:00 - 21：00)
@@ -48,10 +48,10 @@
     - 360 - 笔试
 - 08.28
   - 投递
-    - [bilibili - 搜索推荐算法工程师 & 主站技术算法开发工程师](https://jobs.bilibili.com/campus/positions/4555)
+    - [Bilibili - 搜索推荐算法工程师 & 主站技术算法开发工程师 - 待一面](https://jobs.bilibili.com/campus/positions/4555)
     - [Zoom - C++服务端开发工程师 - 杭州](https://www.nowcoder.com/careers/zoom/66520)
   - 面试
-    - amazon - 笔试
+    - Amazon - 笔试
 - 08.27
   - 投递
     - [**百度 - 提前批 - 搜索架构工程师**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
@@ -60,7 +60,7 @@
     - [博乐科技 - 游戏开发工程师 - 待笔试](https://www.nowcoder.com/careers/bolegame/68408?source=F19A11A3E868A702E234FB4630C042FA90C3E23802041A11FE43516F724EC477&type=neitui&ncsr=)
     - [FunPlus - 服务器开发工程师](https://app.mokahr.com/recommendation-apply/funplus01/24502?sharePageId=197695&recommenderId=787404#/job/889871f4-6142-400b-b28e-1405e7379b2f)
     - [小红书 - 算法工程师 & 引擎开发工程师](https://job.xiaohongshu.com/jobs/3954/campus)
-    - [携程 - 提前批 - 算法工程师 - 搜索推荐方向](https://campus.ctrip.com/#/job/dac2bbed-f001-4735-82b7-9e84507fc852)
+    - [携程 - 提前批 - 算法工程师 - 搜索推荐方向 - 待笔试](https://campus.ctrip.com/#/job/dac2bbed-f001-4735-82b7-9e84507fc852)
   - 面试
     - 中科院空天院苏州 - HR面
 - 08.26
