@@ -16,7 +16,7 @@
   - 面试
     - **intel - 笔试** (17:00 - 19:00)
     - [amazon - 校友 & HR宣讲会 (19:00 - 20:30)](https://applauncher.gotowebinar.com/#notStarted/8661101998381933584/en_US)
-    - [Bole Games - 笔试] (19:00 - 21:00)
+    - Bole Games - 笔试 (19:00 - 21:00)
 - 09.01
   - 面试
     - Bilibili [上海] - 二面 (14:00 - 15:00)
@@ -31,7 +31,7 @@
     - Bilibili [上海] - 一面 (14:00)
     - [FreeWheel 宣讲会](https://campus.liepin.com/live/) (18:30)
     - **amazon [北京] - 笔试补测 (19:00)**
-    - Bole Games [北京] - 笔试 (19:00 - 21:00) (延至下场)
+    - Bole Games [北京] - 笔试 (19:00 - 21:00) (延至09.02)
     - Citigroup Services and Technology [上海] - 笔试 (21:00 - 23:00)
 - 08.30
   - 投递
