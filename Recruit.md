@@ -30,6 +30,8 @@
     - ARM [上海] - 笔试 (19:00) (Rescheduling)
     - **Shopee [新加坡] - 笔试 (20:00 - 22:00)**
 - 08.31
+  - 投递
+    - [SmartNews - Software Engineer, Dynamic Ads (Shanghai)](https://apply.workable.com/smartnews/j/F3FD4E9FBD/)
   - 面试
     - 携程 [上海] - 测评
     - 网易 [杭州] - 一面 (11:00)
