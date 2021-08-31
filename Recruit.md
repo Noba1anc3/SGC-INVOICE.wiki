@@ -16,21 +16,23 @@
   - 面试
     - **intel - 笔试** (17:00 - 19:00)
     - [amazon - 校友 & HR宣讲会 (19:00 - 20:30)](https://applauncher.gotowebinar.com/#notStarted/8661101998381933584/en_US)
+    - [Bole Games - 笔试] (19:00 - 21:00)
 - 09.01
   - 面试
-    - 华为 - 宣讲会 (15:00 - 17:00)
-    - 虎牙直播 - 二面 (15:10)
-    - ARM - 笔试 (19:00) (Rescheduling)
-    - **Shopee - 笔试 (20:00 - 22:00)**
+    - Bilibili [上海] - 二面 (14:00 - 15:00)
+    - 虎牙直播 [广州] - 二面 (15:10)
+    - 华为 [杭州] - 宣讲会 (15:00 - 17:00)
+    - ARM [上海] - 笔试 (19:00) (Rescheduling)
+    - **Shopee [新加坡] - 笔试 (20:00 - 22:00)**
 - 08.31
   - 面试
-    - 携程 - 测评
-    - 网易 - 一面 (11:00)
-    - Bilibili - 一面 (14:00)
+    - 携程 [上海]- 测评
+    - 网易 [杭州] - 一面 (11:00)
+    - Bilibili [上海] - 一面 (14:00)
     - [FreeWheel 宣讲会](https://campus.liepin.com/live/) (18:30)
-    - **amazon - 笔试补测 (19:00)**
-    - Bole Games - 笔试 (19:00 - 21:00) (延至下场)
-    - Citigroup Services and Technology - 笔试 (21:00 - 23:00)
+    - **amazon [北京] - 笔试补测 (19:00)**
+    - Bole Games [北京] - 笔试 (19:00 - 21:00) (延至下场)
+    - Citigroup Services and Technology [上海] - 笔试 (21:00 - 23:00)
 - 08.30
   - 投递
     - [EA - 游戏开发工程师 - 上海](https://nowpick.nowcoder.com/w/company-project?projectId=19&recruitType=1)
