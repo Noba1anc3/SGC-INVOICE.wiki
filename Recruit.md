@@ -9,6 +9,7 @@
     - 携程 - 笔试 (19:00) (尚在筛选)
 - 09.08
   - 面试
+    - Bilibili - 三面 (14:00)
     - **小米 - 笔试 (19:00 - 20:30)**
 - 09.05
   - 面试
@@ -18,17 +19,18 @@
     - 度小满金融 - 面试 (拒绝)
 - 09.02
   - 面试
+    - 快手 - 一面 (17:00) (拒绝)
     - **intel - 笔试** (17:00 - 19:00)
     - [amazon - 校友 & HR宣讲会 (19:00 - 20:30)](https://applauncher.gotowebinar.com/#notStarted/8661101998381933584/en_US)
-    - Bole Games - 笔试 (19:00 - 21:00)
-    - 快手 - 一面 (20:00)
+    - Bole Games - 笔试 (19:00 - 21:00) (延后)
+    - 百度 - 一面 (20:00)
 - 09.01
   - 投递
     - [**Apple - Operations & Supply Chain - Software Development Engineer [Shanghai]**](https://jobs.apple.com/zh-cn/details/200254523/software-development-engineer)
   - 面试
     - 虎牙直播 - 二面
     - 华为 - 宣讲会
-    - Bilibili - 二面 (18:00 - 19:00)
+    - Bilibili - 二面
     - ARM - 笔试 (19:00) (Rescheduling)
     - **Shopee - 笔试 (20:00 - 22:00)**
 - 08.31
