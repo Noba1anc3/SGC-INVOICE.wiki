@@ -67,13 +67,13 @@
     - Amazon - 笔试
 - 08.27
   - 投递
-    - [**百度 - 提前批 - 搜索架构工程师**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
+    - [**百度 - 提前批 - 搜索架构工程师 - 待一面**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
     - [**美团 - 北斗 - 到家事业群 - 外卖推荐机器学习算法工程师**](https://campus.meituan.com/beidou?jobId=3933)
-    - [FreeWheel - Software Engineer/Machine Learning Engineer](http://jobs.freewheel.ourats.com/schoolreq)
+    - [FreeWheel - Software Engineer/Machine Learning Engineer - 待笔试](http://jobs.freewheel.ourats.com/schoolreq)
     - [博乐科技 - 游戏开发工程师 - 待笔试](https://www.nowcoder.com/careers/bolegame/68408?source=F19A11A3E868A702E234FB4630C042FA90C3E23802041A11FE43516F724EC477&type=neitui&ncsr=)
     - [FunPlus - 服务器开发工程师](https://app.mokahr.com/recommendation-apply/funplus01/24502?sharePageId=197695&recommenderId=787404#/job/889871f4-6142-400b-b28e-1405e7379b2f)
     - [小红书 - 算法工程师 & 引擎开发工程师](https://job.xiaohongshu.com/jobs/3954/campus)
-    - [携程 - 提前批 - 算法工程师 - 搜索推荐方向 - 待笔试](https://campus.ctrip.com/#/job/dac2bbed-f001-4735-82b7-9e84507fc852)
+    - [携程 - 提前批 - 算法工程师 - 搜索推荐方向](https://campus.ctrip.com/#/job/dac2bbed-f001-4735-82b7-9e84507fc852)
   - 面试
     - 中科院空天院苏州 - HR面
 - 08.26
@@ -95,7 +95,7 @@
   - 投递
     - [360 - 推荐算法工程师 - 笔试完成](https://app.mokahr.com/campus_apply/360campus/26419#/job/841f11f1-35e2-4e62-be4c-24af38073f4a)
     - [招银网络科技 - 软件开发工程师](https://cmbnt.cmbchina.com/pages/recruit/position_detail.html?id=7857D761698648EC84B9577ACE4D1245)
-    - [快手 - 推荐算法工程师](https://campus.kuaishou.cn/#/campus/job-info/1938)
+    - [快手 - 推荐算法工程师 - 待一面](https://campus.kuaishou.cn/#/campus/job-info/1938)
   - 面试
     - 阿里巴巴 - 笔试
 - 08.22
@@ -111,8 +111,8 @@
 - 08.20
   - 投递
     - [cisco - 机器学习软件工程师-苏州 & C/C++工程师-上海](https://2022.yingjiesheng.com/cisco/)
-    - [arm - Software Engineer (AI) - 笔试调整](https://app.mokahr.com/campus_apply/armchina/884#/job/2f7a71ed-e1fe-45a8-b745-99671fde7532)
-    - [**amazon - Software Dev Engineer - 笔试完成**](https://www.amazon.jobs/zh/jobs/1645046/software-dev-engineer-2021-2022-campus-hire-beijing)
+    - [ARM - Software Engineer (AI) - 笔试调整](https://app.mokahr.com/campus_apply/armchina/884#/job/2f7a71ed-e1fe-45a8-b745-99671fde7532)
+    - [**Amazon - Software Dev Engineer - 笔试完成**](https://www.amazon.jobs/zh/jobs/1645046/software-dev-engineer-2021-2022-campus-hire-beijing)
   - 面试
     - 阿里巴巴 - 测评
 - 08.19
