@@ -21,6 +21,7 @@
     - **intel - 笔试** (17:00 - 19:00)
     - [amazon - 校友 & HR宣讲会 (19:00 - 20:30)](https://applauncher.gotowebinar.com/#notStarted/8661101998381933584/en_US)
     - Bole Games - 笔试 (19:00 - 21:00)
+    - 快手 - 一面 (20:00)
 - 09.01
   - 投递
     - [**Apple - Operations & Supply Chain - Software Development Engineer [Shanghai]**](https://jobs.apple.com/zh-cn/details/200254523/software-development-engineer)
