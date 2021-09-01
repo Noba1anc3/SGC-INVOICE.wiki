@@ -23,6 +23,8 @@
     - [amazon - 校友 & HR宣讲会 (19:00 - 20:30)](https://applauncher.gotowebinar.com/#notStarted/8661101998381933584/en_US)
     - Bole Games - 笔试 (19:00 - 21:00)
 - 09.01
+  - 投递
+    - [**Apple - Corporate - Software Development Engineer [Shanghai]**](https://jobs.apple.com/zh-cn/details/200254523/software-development-engineer)
   - 面试
     - Bilibili - 二面 (14:00 - 15:00)
     - 虎牙直播 - 二面 (15:10)
