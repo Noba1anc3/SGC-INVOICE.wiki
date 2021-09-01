@@ -43,8 +43,8 @@
 - 08.30
   - 投递
     - [EA - 游戏开发工程师 - 上海](https://nowpick.nowcoder.com/w/company-project?projectId=19&recruitType=1)
-    - [**小米 - 未来星 - 推荐算法研究员 - 互联网业务 (待笔试)**](https://app.mokahr.com/campus_apply/xiaomi/286#/job/4a776fe9-9ff5-4a2f-ba36-cef3ecbdf688)
-    - [**小米 - 提前批 - 搜索与推荐算法工程师 & 多模态算法工程师 (待笔试)**](https://app.mokahr.com/campus_apply/xiaomi/286#/job/a6835e13-87a2-4c79-9996-7858cdd48214)
+    - [**小米 - 未来星 - 推荐算法研究员 - 互联网业务 - 待笔试**](https://app.mokahr.com/campus_apply/xiaomi/286#/job/4a776fe9-9ff5-4a2f-ba36-cef3ecbdf688)
+    - [**小米 - 提前批 - 搜索与推荐算法工程师 & 多模态算法工程师 - 待笔试**](https://app.mokahr.com/campus_apply/xiaomi/286#/job/a6835e13-87a2-4c79-9996-7858cdd48214)
   - 面试
     - 小米 - 在线测评
     - 旷视 - 笔试
@@ -57,7 +57,7 @@
     - 360 - 笔试
 - 08.28
   - 投递
-    - [Bilibili - 搜索推荐算法工程师 & 主站技术算法开发工程师 - 待一面](https://jobs.bilibili.com/campus/positions/4555)
+    - [Bilibili - 搜索推荐算法工程师 & 主站技术算法开发工程师 - 二面完成](https://jobs.bilibili.com/campus/positions/4555)
     - [Zoom - C++服务端开发工程师 - 杭州](https://www.nowcoder.com/careers/zoom/66520)
   - 面试
     - Amazon - 笔试
@@ -89,14 +89,14 @@
     - 阿里巴巴 - 面试
 - 08.23
   - 投递
-    - [360 - 推荐算法工程师](https://app.mokahr.com/campus_apply/360campus/26419#/job/841f11f1-35e2-4e62-be4c-24af38073f4a)
+    - [360 - 推荐算法工程师 - 笔试完成](https://app.mokahr.com/campus_apply/360campus/26419#/job/841f11f1-35e2-4e62-be4c-24af38073f4a)
     - [招银网络科技 - 软件开发工程师](https://cmbnt.cmbchina.com/pages/recruit/position_detail.html?id=7857D761698648EC84B9577ACE4D1245)
     - [快手 - 推荐算法工程师](https://campus.kuaishou.cn/#/campus/job-info/1938)
   - 面试
     - 阿里巴巴 - 笔试
 - 08.22
   - 投递
-    - [花旗银行 - 花旗企业投资银行技术部 - 软件开发 - 待笔试](https://m.nowcoder.com/careers/CSTC2021/68204/job/detail?headNav=www&jobId=62099)
+    - [花旗银行 - 花旗企业投资银行技术部 - 软件开发 - 放弃笔试](https://m.nowcoder.com/careers/CSTC2021/68204/job/detail?headNav=www&jobId=62099)
     - [VMWare - Software Developer](https://vmware.wd1.myworkdayjobs.com/en-US/VMware/job/XMLNAME-2022-New-Grads---Software-Developer---beijing_R2117185)
 - 08.21
   - 投递
@@ -107,15 +107,15 @@
 - 08.20
   - 投递
     - [cisco - 机器学习软件工程师-苏州 & C/C++工程师-上海](https://2022.yingjiesheng.com/cisco/)
-    - [arm - Software Engineer (AI) - 待笔试](https://app.mokahr.com/campus_apply/armchina/884#/job/2f7a71ed-e1fe-45a8-b745-99671fde7532)
-    - [**amazon - Software Dev Engineer - 待二次笔试**](https://www.amazon.jobs/zh/jobs/1645046/software-dev-engineer-2021-2022-campus-hire-beijing)
+    - [arm - Software Engineer (AI) - 笔试调整](https://app.mokahr.com/campus_apply/armchina/884#/job/2f7a71ed-e1fe-45a8-b745-99671fde7532)
+    - [**amazon - Software Dev Engineer - 笔试完成**](https://www.amazon.jobs/zh/jobs/1645046/software-dev-engineer-2021-2022-campus-hire-beijing)
   - 面试
     - 阿里巴巴 - 测评
 - 08.19
   - 投递
     - [顺丰科技 - 机器学习工程师 - 放弃笔试](https://campus.sf-express.com/#/postDetail/629)
     - [tubi - 机器学习工程师 - reviewing](https://mp.weixin.qq.com/s/eHHwgnGcKG36C_q7ZBj-sA)
-    - [**hulu - Research Software Developer - Machine Learning - 笔试完成**](https://careers.hulu.com/job/beijing/research-software-developer-machine-learning-2022-campus-graduate/27593/12062912000)
+    - [**hulu - Research Software Developer - Machine Learning - 笔试未通过**](https://careers.hulu.com/job/beijing/research-software-developer-machine-learning-2022-campus-graduate/27593/12062912000)
   - 面试
     - 顺丰 - 测评
 - 08.18
@@ -127,7 +127,7 @@
     - 虎牙直播 - 一面
 - 08.17
   - 投递
-    - [网易 - 网易云音乐 - 推荐算法工程师 - 待一面](https://campus.163.com/app/detail/index?id=1478&projectId=39)
+    - [网易 - 网易云音乐 - 推荐算法工程师 - 一面完成](https://campus.163.com/app/detail/index?id=1478&projectId=39)
     - [微博 - 算法工程师 - 未知](https://career.sina.com.cn/portal/myapply?gql=glluemeuser%3D%7B%7Bglluemeuser.id%7D%7D%26record_type__ns%3DInternal%20Transfer)
     - [米哈游 - 图像算法工程师 - 待筛选](https://join.mihoyo.com/campus_apply/mihoyo/7525/#/job/768a7729-6771-44b9-a289-1380b633ed10)
   - 面试
@@ -144,7 +144,7 @@
 - 08.13
   - 投递
     - [明略科技 - 算法工程师（搜索方向） - 笔试完成](https://mininglamp.zhiye.com/zpdetail/310482530)
-    - [旷视科技 - 研发工程师 - 待笔试](https://app.mokahr.com/campus_apply/megviihr/38642#/job/f308ebb9-274c-4052-bb13-8ac14ca5456e)
+    - [旷视科技 - 研发工程师 - 笔试完成](https://app.mokahr.com/campus_apply/megviihr/38642#/job/f308ebb9-274c-4052-bb13-8ac14ca5456e)
     - 航天四院四部
     - 中国航天科技集团
     - 航天五院通信玉导航卫星总体部
@@ -171,7 +171,7 @@
     - 猿辅导 - 笔试
 - 07.30
   - 投递
-    - [虎牙 - 机器学习算法工程师 - 周三二面](https://app.mokahr.com/campus_apply/huya/4112#/job/9ad9fec8-eb56-4c90-91db-1be6df6dbdfb)
+    - [虎牙 - 机器学习算法工程师 - 二面完成](https://app.mokahr.com/campus_apply/huya/4112#/job/9ad9fec8-eb56-4c90-91db-1be6df6dbdfb)
     - [Bigo - 推荐算法工程师 & C++研发工程师 - 笔试完成](https://campus.bigo.sg/campus_apply/bigo/1018/#/job/dd70750b-4462-4a28-b561-2eaf27b427dd)
     - [猿辅导 - 深度学习算法工程师 - 咕咕咕](https://app.mokahr.com/recommendation-apply/fenbi/1636?sharePageId=64524&recommenderId=279308#/job/c492da4e-7376-46f9-8652-7eafaa5e0fbb)
     - [网易游戏 - 互娱 - AI算法工程师 & 游戏研发工程师 - 待筛选](https://game.campus.163.com/position-detail/406)
