@@ -31,7 +31,7 @@
     - 虎牙直播 - 二面
     - 华为 - 宣讲会
     - Bilibili - 二面
-    - ARM - 笔试 (19:00) (Rescheduling)
+    - ARM - 笔试 (Rescheduling)
     - **Shopee - 笔试 (20:00 - 22:00)**
 - 08.31
   - 投递
