@@ -24,7 +24,7 @@
     - Bole Games - 笔试 (19:00 - 21:00)
 - 09.01
   - 投递
-    - [**Apple - Corporate - Software Development Engineer [Shanghai]**](https://jobs.apple.com/zh-cn/details/200254523/software-development-engineer)
+    - [**Apple - Operations & Supply Chain - Software Development Engineer [Shanghai]**](https://jobs.apple.com/zh-cn/details/200254523/software-development-engineer)
   - 面试
     - Bilibili - 二面 (14:00 - 15:00)
     - 虎牙直播 - 二面 (15:10)
@@ -40,7 +40,6 @@
     - Bilibili - 一面
     - [FreeWheel 宣讲会](https://campus.liepin.com/live/)
     - Amazon - 笔试补测
-    - Bole Games - 笔试 (延至09.02)
     - Citigroup Services and Technology - 笔试
 - 08.30
   - 投递
