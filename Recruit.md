@@ -1,7 +1,6 @@
 # 快 投 啊
 - 华为
 - 农行
-- smartnews
 - tencent
 
 # Timeline
