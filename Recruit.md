@@ -26,8 +26,8 @@
   - 投递
     - [**Apple - Operations & Supply Chain - Software Development Engineer [Shanghai]**](https://jobs.apple.com/zh-cn/details/200254523/software-development-engineer)
   - 面试
-    - 虎牙直播 - 二面 (15:10)
-    - 华为 - 宣讲会 (15:00 - 17:00)
+    - 虎牙直播 - 二面
+    - 华为 - 宣讲会
     - Bilibili - 二面 (18:00 - 19:00)
     - ARM - 笔试 (19:00) (Rescheduling)
     - **Shopee - 笔试 (20:00 - 22:00)**
