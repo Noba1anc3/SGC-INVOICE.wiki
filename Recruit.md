@@ -37,7 +37,7 @@
     - 网易 - 一面
     - Bilibili - 一面
     - [FreeWheel 宣讲会](https://campus.liepin.com/live/)
-    - **Amazon - 笔试补测**
+    - Amazon - 笔试补测
     - Bole Games - 笔试 (延至09.02)
     - Citigroup Services and Technology - 笔试
 - 08.30
