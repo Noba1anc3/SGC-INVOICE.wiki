@@ -24,22 +24,22 @@
     - Bole Games - 笔试 (19:00 - 21:00)
 - 09.01
   - 面试
-    - Bilibili [上海] - 二面 (14:00 - 15:00)
-    - 虎牙直播 [广州] - 二面 (15:10)
-    - 华为 [杭州] - 宣讲会 (15:00 - 17:00)
-    - ARM [上海] - 笔试 (19:00) (Rescheduling)
-    - **Shopee [新加坡] - 笔试 (20:00 - 22:00)**
+    - Bilibili - 二面 (14:00 - 15:00)
+    - 虎牙直播 - 二面 (15:10)
+    - 华为 - 宣讲会 (15:00 - 17:00)
+    - ARM - 笔试 (19:00) (Rescheduling)
+    - **Shopee - 笔试 (20:00 - 22:00)**
 - 08.31
   - 投递
     - [**SmartNews - Software Engineer, Dynamic Ads (Shanghai)**](https://apply.workable.com/smartnews/j/F3FD4E9FBD/)
   - 面试
-    - 携程 [上海] - 测评
-    - 网易 [杭州] - 一面 (11:00)
-    - Bilibili [上海] - 一面 (14:00)
-    - [FreeWheel 宣讲会](https://campus.liepin.com/live/) (18:30)
-    - **Amazon [北京] - 笔试补测 (19:00)**
-    - Bole Games [北京] - 笔试 (19:00 - 21:00) (延至09.02)
-    - Citigroup Services and Technology [上海] - 笔试 (21:00 - 23:00)
+    - 携程 - 测评
+    - 网易 - 一面
+    - Bilibili - 一面
+    - [FreeWheel 宣讲会](https://campus.liepin.com/live/)
+    - **Amazon - 笔试补测**
+    - Bole Games - 笔试 (延至09.02)
+    - Citigroup Services and Technology - 笔试
 - 08.30
   - 投递
     - [EA - 游戏开发工程师 - 上海](https://nowpick.nowcoder.com/w/company-project?projectId=19&recruitType=1)
