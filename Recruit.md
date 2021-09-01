@@ -32,7 +32,7 @@
     - 华为 - 宣讲会
     - Bilibili - 二面
     - ARM - 笔试 (Rescheduling)
-    - **Shopee - 笔试 (20:00 - 22:00)**
+    - Shopee - 笔试
 - 08.31
   - 投递
     - [**SmartNews - Software Engineer, Dynamic Ads (Shanghai)**](https://apply.workable.com/smartnews/j/F3FD4E9FBD/)
@@ -60,7 +60,7 @@
     - 360 - 笔试
 - 08.28
   - 投递
-    - [Bilibili - 搜索推荐算法工程师 & 主站技术算法开发工程师 - 二面完成](https://jobs.bilibili.com/campus/positions/4555)
+    - [Bilibili - 搜索推荐算法工程师 & 主站技术算法开发工程师 - 待三面](https://jobs.bilibili.com/campus/positions/4555)
     - [Zoom - C++服务端开发工程师 - 杭州](https://www.nowcoder.com/careers/zoom/66520)
   - 面试
     - Amazon - 笔试
@@ -87,7 +87,7 @@
     - [度小满金融 - 机器学习算法工程师 - 技术体系](https://campus.duxiaoman.com/campus_apply/duxiaoman/1482#/job/b38eb656-ec8b-4930-8dbd-11f0fdbcca97)
 - 08.24
   - 投递
-    - [**Shopee - 新加坡 - 软件工程师：技术平台开发 - 待笔试**](https://app.mokahr.com/campus_apply/shopee/2962#/job/fbc10848-979c-4471-8f04-ddc1d309332f)
+    - [**Shopee - 新加坡 - 软件工程师：技术平台开发 - 笔试完成**](https://app.mokahr.com/campus_apply/shopee/2962#/job/fbc10848-979c-4471-8f04-ddc1d309332f)
   - 面试
     - 阿里巴巴 - 面试
 - 08.23
