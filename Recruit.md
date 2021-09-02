@@ -1,7 +1,6 @@
 # 快 投 啊
 - 华为
 - 工行
-- 农行
 - tencent
 
 # Timeline
