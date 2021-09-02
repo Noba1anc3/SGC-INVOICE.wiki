@@ -77,8 +77,8 @@
     - Amazon - 笔试
 - 08.27
   - 投递
-    - [**百度 - 提前批 - 搜索架构工程师 - 待一面**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
-    - [**美团 - 北斗 - 到家事业群 - 外卖推荐机器学习算法工程师**](https://campus.meituan.com/beidou?jobId=3933)
+    - [**百度 - 提前批 - 搜索架构工程师 - 一面完成**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
+    - [**美团 - 北斗 - 到家事业群 - 外卖推荐机器学习算法工程师 - 移出北斗呜呜呜**](https://campus.meituan.com/beidou?jobId=3933)
     - [FreeWheel - Software Engineer/Machine Learning Engineer - 待笔试](http://jobs.freewheel.ourats.com/schoolreq)
     - [博乐科技 - 游戏开发工程师 - 待笔试](https://www.nowcoder.com/careers/bolegame/68408?source=F19A11A3E868A702E234FB4630C042FA90C3E23802041A11FE43516F724EC477&type=neitui&ncsr=)
     - [FunPlus - 服务器开发工程师](https://app.mokahr.com/recommendation-apply/funplus01/24502?sharePageId=197695&recommenderId=787404#/job/889871f4-6142-400b-b28e-1405e7379b2f)
