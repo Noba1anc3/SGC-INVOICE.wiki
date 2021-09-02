@@ -125,7 +125,7 @@
   - 投递
     - [顺丰科技 - 机器学习工程师 - 放弃笔试](https://campus.sf-express.com/#/postDetail/629)
     - [tubi - 机器学习工程师 - reviewing](https://mp.weixin.qq.com/s/eHHwgnGcKG36C_q7ZBj-sA)
-    - [**hulu - Research Software Developer - Machine Learning - 笔试未通过**](https://careers.hulu.com/job/beijing/research-software-developer-machine-learning-2022-campus-graduate/27593/12062912000)
+    - [**[Done] hulu - Research Software Developer - Machine Learning - 笔试未通过**](https://careers.hulu.com/job/beijing/research-software-developer-machine-learning-2022-campus-graduate/27593/12062912000)
   - 面试
     - 顺丰 - 测评
 - 08.18
@@ -183,10 +183,10 @@
   - 投递
     - [虎牙 - 机器学习算法工程师 - 二面完成](https://app.mokahr.com/campus_apply/huya/4112#/job/9ad9fec8-eb56-4c90-91db-1be6df6dbdfb)
     - [Bigo - 推荐算法工程师 & C++研发工程师 - 笔试完成](https://campus.bigo.sg/campus_apply/bigo/1018/#/job/dd70750b-4462-4a28-b561-2eaf27b427dd)
-    - [猿辅导 - 深度学习算法工程师 - 咕咕咕](https://app.mokahr.com/recommendation-apply/fenbi/1636?sharePageId=64524&recommenderId=279308#/job/c492da4e-7376-46f9-8652-7eafaa5e0fbb)
+    - [[Done] 猿辅导 - 深度学习算法工程师 - 咕咕咕](https://app.mokahr.com/recommendation-apply/fenbi/1636?sharePageId=64524&recommenderId=279308#/job/c492da4e-7376-46f9-8652-7eafaa5e0fbb)
     - [网易游戏 - 互娱 - AI算法工程师 & 游戏研发工程师 - 待筛选](https://game.campus.163.com/position-detail/406)
     - [网易游戏 - 雷火 - 人工智能算法工程师（用户画像） - 待筛选](https://campus.163.com/app/detail/index?id=1363&projectId=38)
-    - [Shopee - 提前批 - 算法工程师 - 笔试未通过](https://app.mokahr.com/recommendation-apply/fenbi/1636?sharePageId=64524&recommenderId=279308#/job/c492da4e-7376-46f9-8652-7eafaa5e0fbb)
+    - [[Done] Shopee - 提前批 - 算法工程师 - 笔试未通过](https://app.mokahr.com/recommendation-apply/fenbi/1636?sharePageId=64524&recommenderId=279308#/job/c492da4e-7376-46f9-8652-7eafaa5e0fbb)
 - 07.27
   - 面试
     - 京东提前批 - HR面
