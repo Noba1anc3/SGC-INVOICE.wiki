@@ -20,12 +20,14 @@
 - 09.05
   - 面试
     - **FreeWheel - 笔试 (15:00 - 17:00)**
+    - **腾讯 - 笔试 (20:00 - 22:00) (Rescheduling)**
 - 09.04
   - 面试
     - 度小满金融 - 面试 (拒绝)
 - 09.02
   - 投递
     - **中国农业银行总行 - 总行管理本部 - 菁穗培训生 - 金融科技岗 & 数据分析岗**
+    - **[Microsoft - STCA - Software Engineer (1127931)](https://careers.microsoft.com/students/us/en/applyprofile?jobSeqNo=1127931)**
   - 面试
     - **intel - 笔试 (17:00 - 19:00)**
     - [amazon - 校友 & HR宣讲会 (19:00 - 20:30)](https://applauncher.gotowebinar.com/#notStarted/8661101998381933584/en_US)
