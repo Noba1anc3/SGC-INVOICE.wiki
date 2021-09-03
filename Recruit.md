@@ -27,6 +27,10 @@
 - 09.04
   - 面试
     - 度小满金融 - 面试 (拒绝)
+    - 小红书 - 笔试 (10:00 - 12:00) (放弃)
+- 09.03
+  - 面试
+    - 百度 - 三面
 - 09.02
   - 投递
     - **中国农业银行总行 - 总行管理本部 - 菁穗培训生 - 金融科技岗 & 数据分析岗**
@@ -35,6 +39,7 @@
     - intel - 笔试
     - [amazon - 校友 & HR宣讲会](https://applauncher.gotowebinar.com/#notStarted/8661101998381933584/en_US)
     - 百度 - 一面
+    - 百度 - 二面
 - 09.01
   - 投递
     - [**Apple - Operations & Supply Chain - Software Development Engineer [Shanghai]**](https://jobs.apple.com/zh-cn/details/200254523/software-development-engineer)
