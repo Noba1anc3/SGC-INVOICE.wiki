@@ -42,7 +42,7 @@
 - 09.05
   - 面试
     - FreeWheel - 笔试
-    - 腾讯 - 笔试 (Rescheduling)
+    - 腾讯 - 笔试 (放弃)
 - 09.04
   - 面试
     - 度小满金融 - 面试 (拒绝)
@@ -52,7 +52,7 @@
     - 百度 - 三面
 - 09.02
   - 投递
-    - **中国农业银行总行 - 总行管理本部 - 菁穗培训生 - 金融科技岗 & 数据分析岗**
+    - [**中国农业银行总行 - 总行管理本部 - 菁穗培训生 - 金融科技岗 & 数据分析岗**](https://career.abchina.com/build/index.html#/MySubmit)
     - **[Microsoft - STCA - Software Engineer (1127931)](https://careers.microsoft.com/students/us/en/applyprofile?jobSeqNo=1127931)**
   - 面试
     - intel - 笔试
@@ -86,7 +86,6 @@
   - 面试
     - 小米 - 在线测评
     - 旷视 - 笔试
-    - 顺丰 - 笔试 (放弃)
 - 08.29
   - 投递
     - [TME - 软件开发 - 后台开发](https://join.tencentmusic.com/campus/post-details?id=11707)
@@ -104,7 +103,7 @@
     - [**百度 - 提前批 - 搜索架构工程师 - 三面完成**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
     - [**美团 - 北斗 - 到家事业群 - 外卖推荐机器学习算法工程师 - 待一面**](https://campus.meituan.com/beidou?jobId=3933)
     - [FreeWheel - Software Engineer/Machine Learning Engineer - 笔试完成](http://jobs.freewheel.ourats.com/schoolreq)
-    - [博乐科技 - 游戏开发工程师 - 待笔试](https://www.nowcoder.com/careers/bolegame/68408?source=F19A11A3E868A702E234FB4630C042FA90C3E23802041A11FE43516F724EC477&type=neitui&ncsr=)
+    - [博乐科技 - 游戏开发工程师 - 笔试完成](https://www.nowcoder.com/careers/bolegame/68408?source=F19A11A3E868A702E234FB4630C042FA90C3E23802041A11FE43516F724EC477&type=neitui&ncsr=)
     - [FunPlus - 服务器开发工程师](https://app.mokahr.com/recommendation-apply/funplus01/24502?sharePageId=197695&recommenderId=787404#/job/889871f4-6142-400b-b28e-1405e7379b2f)
     - [小红书 - 算法工程师 & 引擎开发工程师 - 放弃笔试](https://job.xiaohongshu.com/jobs/3954/campus)
     - [携程 - 提前批 - 算法工程师 - 搜索推荐方向](https://campus.ctrip.com/#/job/dac2bbed-f001-4735-82b7-9e84507fc852)
