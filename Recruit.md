@@ -27,8 +27,8 @@
     - [**华为 - <通用软件开发工程师 - 中央软件院 & 云BU> & <推荐搜索AI工程师 - 消费者云服务部 & 消费者软件部>**](https://career.huawei.com/reccampportal/portal5/campus-recruitment-detail.html?jobId=176044)
   - 面试
     - 完美世界 - 一面
-    - ARM - 笔试 (17:00 - 18:30)
-    - Bole Games - 笔试 (19:00 - 21:00)
+    - ARM - 笔试
+    - Bole Games - 笔试
 - 09.06
   - 面试
     - 微软宣讲会
