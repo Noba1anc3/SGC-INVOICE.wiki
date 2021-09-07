@@ -31,7 +31,6 @@
   - 面试
     - **FreeWheel - 笔试**
     - **腾讯 - 笔试 (20:00 - 22:00) (Rescheduling)**
-    - Bole Games - 笔试 (19:00 - 21:00) (Rescheduling)
 - 09.04 (度假)
   - 面试
     - 度小满金融 - 面试 (拒绝)
