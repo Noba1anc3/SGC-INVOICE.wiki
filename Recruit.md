@@ -110,7 +110,7 @@
     - [度小满金融 - 机器学习算法工程师 - 技术体系](https://campus.duxiaoman.com/campus_apply/duxiaoman/1482#/job/b38eb656-ec8b-4930-8dbd-11f0fdbcca97)
 - 08.24
   - 投递
-    - [**Shopee - 新加坡 - 软件工程师：技术平台开发 - 笔试完成**](https://app.mokahr.com/campus_apply/shopee/2962#/job/fbc10848-979c-4471-8f04-ddc1d309332f)
+    - [**[Done] Shopee - 新加坡 - 软件工程师：技术平台开发 - 笔试未通过**](https://app.mokahr.com/campus_apply/shopee/2962#/job/fbc10848-979c-4471-8f04-ddc1d309332f)
   - 面试
     - 阿里巴巴 - 面试
 - 08.23
@@ -153,7 +153,7 @@
     - 虎牙直播 - 一面
 - 08.17
   - 投递
-    - [[Done] 网易 - 网易云音乐 - 推荐算法工程师 - 未通过](https://campus.163.com/app/detail/index?id=1478&projectId=39)
+    - [[Done] 网易 - 网易云音乐 - 推荐算法工程师 - 一面未通过](https://campus.163.com/app/detail/index?id=1478&projectId=39)
     - [微博 - 算法工程师 - 未知](https://career.sina.com.cn/portal/myapply?gql=glluemeuser%3D%7B%7Bglluemeuser.id%7D%7D%26record_type__ns%3DInternal%20Transfer)
     - [米哈游 - 图像算法工程师 - 待筛选](https://join.mihoyo.com/campus_apply/mihoyo/7525/#/job/768a7729-6771-44b9-a289-1380b633ed10)
   - 面试
