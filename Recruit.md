@@ -30,6 +30,8 @@
   - 面试
     - 爱奇艺 - 二面 (14:00)
 - 09.09
+  - 投递
+    - [莉莉丝游戏 - 游戏服务器开发工程师 & 算法工程师（平台）](https://app.mokahr.com/campus_apply/lilith/7803?sourceToken=a85826aa436380141d6859d51c6ae903#/job/e6091410-fd89-4012-a3a9-7461780477a2)
   - 面试
     - [**Cisco - iOS开发 (10:00) (电话) (准备C++ & 计算机网络)**](https://2022.yingjiesheng.com/cisco/)
     - 快手 - 一面 (18:00)
