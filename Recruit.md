@@ -32,6 +32,10 @@
     - 携程 - 笔试 (19:00) (尚在筛选)
 - 09.08
   - 投递
+    - [中国电信 - 全渠道运营中心 - 算法工程师]()
+    - [中国电信 - 云网运营部 - 智能云网业务运营中心 - 系统研发工程师（上海）](http://campus.51job.com/chinatelecom2022/page/details.html?jobid=134452600&coid=6610376&htmlNum=2&bmNum=0)
+    - [中国电信北京公司 - 企业信息化部 - IT开发与运维](http://campus.51job.com/bjdx2022/san.html)
+    - [中国电信上海公司 - 软件开发工程师](http://campus.51job.com/chinatelecom2022/page/details.html?jobid=134452051&coid=6698224&htmlNum=2&bmNum=0)
     - [**中国邮政储蓄银行 - 总行本部 - 普惠金融科技U+人才**](https://psbc2022.zhaopin.com/cl.html?comid=1230687)
     - **中国邮政储蓄银行 - 总行信息科技条线 - 信息科技管理部 - 信息技术类**
   - 面试
