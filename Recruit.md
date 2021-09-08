@@ -37,8 +37,8 @@
       - [中国电信北京公司 - 企业信息化部 - IT开发与运维](http://campus.51job.com/bjdx2022/san.html)
       - [中国电信上海公司 - 软件开发工程师](http://campus.51job.com/chinatelecom2022/page/details.html?jobid=134452051&coid=6698224&htmlNum=2&bmNum=0)
     - **中国邮政储蓄银行**
-    - [总行本部 - 普惠金融科技U+人才](https://psbc2022.zhaopin.com/cl.html?comid=1230687)
-    - 总行信息科技条线 - 信息科技管理部 - 信息技术类
+      - [总行本部 - 普惠金融科技U+人才](https://psbc2022.zhaopin.com/cl.html?comid=1230687)
+      - 总行信息科技条线 - 信息科技管理部 - 信息技术类
   - 面试
     - 虎牙直播 - 三面 (10:20)
     - Bilibili - 三面 (14:00)
