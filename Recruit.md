@@ -31,7 +31,7 @@
     - 爱奇艺 - 二面 (14:00)
 - 09.09
   - 面试
-    - [Cisco - iOS开发 (10:00) (电话)](https://2022.yingjiesheng.com/cisco/)
+    - [**Cisco - iOS开发 (10:00) (电话) (准备C++)**](https://2022.yingjiesheng.com/cisco/)
     - 快手 - 一面 (18:00)
     - 携程 - 笔试 (19:00) (尚在筛选)
 - 09.08
