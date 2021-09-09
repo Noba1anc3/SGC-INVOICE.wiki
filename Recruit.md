@@ -10,6 +10,8 @@
 
 # 快 投 啊
 - 工行
+- [sony - MLRE & AI Application Engineer](https://www.nowcoder.com/careers/SonyInfo/74376)
+- [Qualcomm - 嵌入式 & 机器学习](https://nowpick.nowcoder.com/w/company-project?dockSourceProjectId=73191&recruitType=1)
 
 # Timeline
 - 10.15
