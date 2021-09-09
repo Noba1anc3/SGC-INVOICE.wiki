@@ -35,7 +35,7 @@
     - [莉莉丝游戏 - 游戏服务器开发工程师 & 算法工程师（平台）](https://app.mokahr.com/campus_apply/lilith/7803?sourceToken=a85826aa436380141d6859d51c6ae903#/job/e6091410-fd89-4012-a3a9-7461780477a2)
     - [得物 - 算法策略 & 算法工程师](https://campus.dewu.com/campus_apply/thedu/37483/#/job/92c07066-298a-4be4-a198-9094476757c5)
   - 面试
-    - [**Cisco - iOS开发 (10:00) (电话) (准备C++ & 计算机网络)**](https://2022.yingjiesheng.com/cisco/)
+    - [CISCO - iOS开发 - 电话面](https://2022.yingjiesheng.com/cisco/)
     - 快手 - 一面 (18:00)
     - 携程 - 笔试 (19:00 - 21:00)
 - 09.08
