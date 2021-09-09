@@ -50,6 +50,9 @@
       - [C++后台开发工程师](https://app.mokahr.com/campus_apply/douyu/7623?sourceToken=3f3ae1f161411cab4bf8523e7a631ebb#/job/ca0ea202-60f5-4d3c-9f0b-a385ac8bac63)
       - [算法工程师 (推荐/搜索/NLP)](https://app.mokahr.com/campus_apply/douyu/7623?sourceToken=3f3ae1f161411cab4bf8523e7a631ebb#/job/1068af6e-8920-4974-a2de-b0779d289b2a)
     - [中国航空无线电电子研究所 - 算法软件开发工程师 (上海)](http://campus.51job.com/sds2022/index3.html)
+    - 中船重工711所 - 自动化工程事业部
+      - [软件开发工程师](https://csic.zhiye.com/zpdetail/560471692)
+      - [算法工程师](https://csic.zhiye.com/zpdetail/560471694)
   - 面试
     - CISCO - iOS开发 - 电话面
     - 快手 - 一面 (18:00)
