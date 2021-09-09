@@ -35,7 +35,7 @@
     - [莉莉丝游戏 - 游戏服务器开发工程师 & 算法工程师（平台）](https://app.mokahr.com/campus_apply/lilith/7803?sourceToken=a85826aa436380141d6859d51c6ae903#/job/e6091410-fd89-4012-a3a9-7461780477a2)
     - [得物 - 算法策略 & 算法工程师](https://campus.dewu.com/campus_apply/thedu/37483/#/job/92c07066-298a-4be4-a198-9094476757c5)
   - 面试
-    - [CISCO - iOS开发 - 电话面](https://2022.yingjiesheng.com/cisco/)
+    - CISCO - iOS开发 - 电话面
     - 快手 - 一面 (18:00)
     - 携程 - 笔试 (19:00 - 21:00)
 - 09.08
@@ -172,7 +172,7 @@
     - 网易 - 笔试
 - 08.20
   - 投递
-    - [cisco - 机器学习软件工程师-苏州 & C/C++工程师-上海 - 待一面](https://2022.yingjiesheng.com/cisco/)
+    - [cisco - 机器学习软件工程师-苏州 & C/C++工程师-上海 - 一面完成](https://2022.yingjiesheng.com/cisco/)
     - [ARM - Software Engineer (AI) - 笔试完成](https://app.mokahr.com/campus_apply/armchina/884#/job/2f7a71ed-e1fe-45a8-b745-99671fde7532)
     - [**Amazon - Software Dev Engineer - 笔试完成**](https://www.amazon.jobs/zh/jobs/1645046/software-dev-engineer-2021-2022-campus-hire-beijing)
   - 面试
