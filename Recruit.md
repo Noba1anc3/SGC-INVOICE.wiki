@@ -32,7 +32,9 @@
     - 网易互娱 - 笔试 (17:00 - 19:30)
 - 09.09
   - 投递
-    - [莉莉丝游戏 - 游戏服务器开发工程师 & 算法工程师（平台）](https://app.mokahr.com/campus_apply/lilith/7803?sourceToken=a85826aa436380141d6859d51c6ae903#/job/e6091410-fd89-4012-a3a9-7461780477a2)
+    - 莉莉丝游戏
+      - [游戏服务器开发工程师](https://app.mokahr.com/campus_apply/lilith/7803?sourceToken=a85826aa436380141d6859d51c6ae903#/job/e6091410-fd89-4012-a3a9-7461780477a2)
+      - [算法工程师（平台）]()
     - [得物 - 算法策略 & 算法工程师](https://campus.dewu.com/campus_apply/thedu/37483/#/job/92c07066-298a-4be4-a198-9094476757c5)
     - [中国船舶七〇二所](https://mp.weixin.qq.com/s/PG2m0cq1UwhuQqqptFHDHA)
     - [中国商飞](http://zhaopin.comac.cc/)
@@ -40,7 +42,9 @@
       - 上海飞机制造有限公司 - 5G工业创新中心 - 科研技术岗
       - 上海飞机制造有限公司 - 5G工业创新中心 - 研发岗
       - 北京民用飞机技术研究中心 - 人工智能中心 - 人工智能工程师
-    - [斗鱼直播 - C++后台开发工程师 & 算法工程师 (推荐/搜索/NLP)](https://app.mokahr.com/campus_apply/douyu/7623?sourceToken=3f3ae1f161411cab4bf8523e7a631ebb#/job/ca0ea202-60f5-4d3c-9f0b-a385ac8bac63)
+    - 斗鱼直播
+      - [C++后台开发工程师](https://app.mokahr.com/campus_apply/douyu/7623?sourceToken=3f3ae1f161411cab4bf8523e7a631ebb#/job/ca0ea202-60f5-4d3c-9f0b-a385ac8bac63)
+      - [算法工程师 (推荐/搜索/NLP)](https://app.mokahr.com/campus_apply/douyu/7623?sourceToken=3f3ae1f161411cab4bf8523e7a631ebb#/job/1068af6e-8920-4974-a2de-b0779d289b2a)
   - 面试
     - CISCO - iOS开发 - 电话面
     - 快手 - 一面 (18:00)
