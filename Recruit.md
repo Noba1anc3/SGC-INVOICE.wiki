@@ -55,8 +55,8 @@
       - [算法工程师](https://csic.zhiye.com/zpdetail/560471694)
   - 面试
     - CISCO - iOS开发 - 电话面
-    - 快手 - 一面 (18:00)
-    - 携程 - 笔试 (19:00 - 21:00)
+    - 快手 - 一面
+    - 携程 - 笔试
 - 09.08
   - 投递
     - **中国电信**
@@ -142,7 +142,7 @@
     - 360 - 笔试
 - 08.28
   - 投递
-    - [Bilibili - 搜索推荐算法工程师 & 主站技术算法开发工程师 - 三面完成](https://jobs.bilibili.com/campus/positions/4555)
+    - [[Done] Bilibili - 搜索推荐算法工程师 & 主站技术算法开发工程师 - 三面未通过](https://jobs.bilibili.com/campus/positions/4555)
     - [Zoom - C++服务端开发工程师 - 杭州](https://www.nowcoder.com/careers/zoom/66520)
   - 面试
     - Amazon - 笔试
