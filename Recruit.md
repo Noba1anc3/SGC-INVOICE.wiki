@@ -99,7 +99,7 @@
 - 09.07
   - 投递
     - **中物院北京九所**
-    - **华为**
+    - **华为 - 待笔试**
       - [通用软件开发工程师 - 中央软件院 & 云BU](https://career.huawei.com/reccampportal/portal5/campus-recruitment-detail.html?jobId=176044)
       - 推荐搜索AI工程师 - 消费者云服务部 & 消费者软件部
   - 面试
@@ -124,7 +124,7 @@
 - 09.02
   - 投递
     - [**中国农业银行总行 - 总行管理本部 - 菁穗培训生 - 金融科技岗 & 数据分析岗**](https://career.abchina.com/build/index.html#/MySubmit)
-    - **[Microsoft - STCA - Software Engineer (1127931)](https://careers.microsoft.com/students/us/en/applyprofile?jobSeqNo=1127931)**
+    - [**Microsoft - STCA - Software Engineer (1127931) - 待笔试**](https://careers.microsoft.com/students/us/en/applyprofile?jobSeqNo=1127931)
   - 面试
     - intel - 笔试
     - [amazon - 校友 & HR宣讲会](https://applauncher.gotowebinar.com/#notStarted/8661101998381933584/en_US)
@@ -172,13 +172,13 @@
     - Amazon - 笔试
 - 08.27
   - 投递
-    - [**百度 - 提前批 - 搜索架构工程师 - 三面完成**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
+    - [**百度 - 提前批 - 搜索架构工程师 - HR面完成**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
     - [**美团 - 北斗 - 到家事业群 - 外卖推荐机器学习算法工程师 - 待一面**](https://campus.meituan.com/beidou?jobId=3933)
     - [FreeWheel - Software Engineer/Machine Learning Engineer - 笔试完成](http://jobs.freewheel.ourats.com/schoolreq)
-    - [博乐科技 - 游戏开发工程师 - 笔试完成](https://www.nowcoder.com/careers/bolegame/68408?source=F19A11A3E868A702E234FB4630C042FA90C3E23802041A11FE43516F724EC477&type=neitui&ncsr=)
+    - [博乐科技 - 游戏开发工程师 - 待一面](https://www.nowcoder.com/careers/bolegame/68408?source=F19A11A3E868A702E234FB4630C042FA90C3E23802041A11FE43516F724EC477&type=neitui&ncsr=)
     - [FunPlus - 服务器开发工程师](https://app.mokahr.com/recommendation-apply/funplus01/24502?sharePageId=197695&recommenderId=787404#/job/889871f4-6142-400b-b28e-1405e7379b2f)
     - [小红书 - 算法工程师 & 引擎开发工程师 - 放弃笔试](https://job.xiaohongshu.com/jobs/3954/campus)
-    - [携程 - 提前批 - 算法工程师 - 搜索推荐方向](https://campus.ctrip.com/#/job/dac2bbed-f001-4735-82b7-9e84507fc852)
+    - [携程 - 提前批 - 算法工程师 - 搜索推荐方向 - 笔试完成](https://campus.ctrip.com/#/job/dac2bbed-f001-4735-82b7-9e84507fc852)
   - 面试
     - 中科院空天院苏州 - HR面
 - 08.26
@@ -190,7 +190,7 @@
 - 08.25
   - 投递
     - [**腾讯 - WXG - 微信搜索团队 - 算法研究 - 机器学习 - 待笔试**](https://join.qq.com/post_detail.html?pid=1&id=176&tid=2)
-    - [度小满金融 - 机器学习算法工程师 - 技术体系 - 待一面](https://campus.duxiaoman.com/campus_apply/duxiaoman/1482#/job/b38eb656-ec8b-4930-8dbd-11f0fdbcca97)
+    - [度小满金融 - 机器学习算法工程师 - 技术体系 - 一面完成](https://campus.duxiaoman.com/campus_apply/duxiaoman/1482#/job/b38eb656-ec8b-4930-8dbd-11f0fdbcca97)
 - 08.24
   - 投递
     - [**[Done] Shopee - 新加坡 - 软件工程师：技术平台开发 - 笔试未通过**](https://app.mokahr.com/campus_apply/shopee/2962#/job/fbc10848-979c-4471-8f04-ddc1d309332f)
@@ -198,15 +198,15 @@
     - 阿里巴巴 - 面试
 - 08.23
   - 投递
-    - [360 - 推荐算法工程师 - 一面完成](https://app.mokahr.com/campus_apply/360campus/26419#/job/841f11f1-35e2-4e62-be4c-24af38073f4a)
-    - [招银网络科技 - 软件开发工程师](https://cmbnt.cmbchina.com/pages/recruit/position_detail.html?id=7857D761698648EC84B9577ACE4D1245)
-    - [快手 - 推荐算法工程师 - 待一面](https://campus.kuaishou.cn/#/campus/job-info/1938)
+    - [360 - 推荐算法工程师 - 待二面](https://app.mokahr.com/campus_apply/360campus/26419#/job/841f11f1-35e2-4e62-be4c-24af38073f4a)
+    - [招银网络科技 - 软件开发工程师 - 待性格测试](https://cmbnt.cmbchina.com/pages/recruit/position_detail.html?id=7857D761698648EC84B9577ACE4D1245)
+    - [快手 - 推荐算法工程师 - 一面完成](https://campus.kuaishou.cn/#/campus/job-info/1938)
   - 面试
     - 阿里巴巴 - 笔试
 - 08.22
   - 投递
     - [花旗银行 - 花旗企业投资银行技术部 - 软件开发 - 放弃笔试](https://m.nowcoder.com/careers/CSTC2021/68204/job/detail?headNav=www&jobId=62099)
-    - [VMWare - Software Developer](https://vmware.wd1.myworkdayjobs.com/en-US/VMware/job/XMLNAME-2022-New-Grads---Software-Developer---beijing_R2117185)
+    - [VMWare - Software Developer - Under Review](https://vmware.wd1.myworkdayjobs.com/en-US/VMware/job/XMLNAME-2022-New-Grads---Software-Developer---beijing_R2117185)
 - 08.21
   - 投递
     - [**PayPal - Data Scientist & Software Engineer**](https://www.nowcoder.com/careers/paypal/68590)
