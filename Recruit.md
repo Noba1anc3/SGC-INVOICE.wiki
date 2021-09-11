@@ -133,6 +133,7 @@
 - 09.01
   - 投递
     - [**Apple - Operations & Supply Chain - Software Development Engineer [Shanghai]**](https://jobs.apple.com/zh-cn/details/200254523/software-development-engineer)
+    - [**蚂蚁集团 - 支付宝事业线 - 支付宝技术部 - 商家与开放技术部 - 待一面**](https://talent.alibaba.com/campus-position/12691)
   - 面试
     - 虎牙直播 - 二面
     - 华为 - 宣讲会
@@ -214,7 +215,7 @@
     - 网易 - 笔试
 - 08.20
   - 投递
-    - [cisco - 机器学习软件工程师-苏州 & C/C++工程师-上海 - 一面完成](https://2022.yingjiesheng.com/cisco/)
+    - [CISCO - 机器学习软件工程师-苏州 & C/C++工程师-上海 - 一面完成](https://2022.yingjiesheng.com/cisco/)
     - [ARM - Software Engineer (AI) - 笔试完成](https://app.mokahr.com/campus_apply/armchina/884#/job/2f7a71ed-e1fe-45a8-b745-99671fde7532)
     - [**Amazon - Software Dev Engineer - 笔试完成**](https://www.amazon.jobs/zh/jobs/1645046/software-dev-engineer-2021-2022-campus-hire-beijing)
   - 面试
@@ -228,7 +229,7 @@
     - 顺丰 - 测评
 - 08.18
   - 投递
-    - [**阿里巴巴 - 阿里妈妈 - 广告产品技术事业部 - 算法工程师[机器学习] - 一面完成**](https://talent.alibaba.com/campus-position/12691)
+    - [**[Done] 阿里巴巴 - 阿里妈妈 - 广告产品技术事业部 - 算法工程师[机器学习] - 一面未通过**](https://talent.alibaba.com/campus-position/12691)
   - 面试
     - 中科院空天院苏州 - 电话面
     - 明略科技 - 笔试
@@ -236,7 +237,7 @@
 - 08.17
   - 投递
     - [[Done] 网易 - 网易云音乐 - 推荐算法工程师 - 一面未通过](https://campus.163.com/app/detail/index?id=1478&projectId=39)
-    - [微博 - 算法工程师 - 未知](https://career.sina.com.cn/portal/myapply?gql=glluemeuser%3D%7B%7Bglluemeuser.id%7D%7D%26record_type__ns%3DInternal%20Transfer)
+    - [微博 - 算法工程师 - 筛选中 linkedin登录](https://career.sina.com.cn/portal/myapply?gql=glluemeuser%3D%7B%7Bglluemeuser.id%7D%7D%26record_type__ns%3DInternal%20Transfer)
     - [米哈游 - 图像算法工程师 - 待筛选](https://join.mihoyo.com/campus_apply/mihoyo/7525/#/job/768a7729-6771-44b9-a289-1380b633ed10)
   - 面试
     - Bigo提前批 - 笔试
@@ -252,7 +253,7 @@
 - 08.13
   - 投递
     - [明略科技 - 算法工程师（搜索方向） - 笔试完成](https://mininglamp.zhiye.com/zpdetail/310482530)
-    - [旷视科技 - 研发工程师 - 笔试完成](https://app.mokahr.com/campus_apply/megviihr/38642#/job/f308ebb9-274c-4052-bb13-8ac14ca5456e)
+    - [[Done] 旷视科技 - 研发工程师 - 笔试未通过](https://app.mokahr.com/campus_apply/megviihr/38642#/job/f308ebb9-274c-4052-bb13-8ac14ca5456e)
     - 航天四院四部
     - 中国航天科技集团
     - 航天五院通信玉导航卫星总体部
@@ -266,7 +267,7 @@
     - **字节跳动 - 提前批 - [搜索推荐 - TikTok]**
 - 08.05
   - 投递
-    - [爱奇艺 - NLP算法工程师 - 待二面](https://campus.iqiyi.com/campus_apply/iqiyi/36804#/job/425e3fdf-ef72-4339-b75f-91a47acf8165)
+    - [爱奇艺 - NLP算法工程师 - 二面完成](https://campus.iqiyi.com/campus_apply/iqiyi/36804#/job/425e3fdf-ef72-4339-b75f-91a47acf8165)
     - **中科院空天信息创新研究院 - 等待结果**
 - 08.03
   - 面试
@@ -279,10 +280,10 @@
     - 猿辅导 - 笔试
 - 07.30
   - 投递
-    - [虎牙 - 机器学习算法工程师 - 三面完成](https://app.mokahr.com/campus_apply/huya/4112#/job/9ad9fec8-eb56-4c90-91db-1be6df6dbdfb)
+    - [虎牙 - 机器学习算法工程师 - 待HR面](https://app.mokahr.com/campus_apply/huya/4112#/job/9ad9fec8-eb56-4c90-91db-1be6df6dbdfb)
     - [Bigo - 推荐算法工程师 & C++研发工程师 - 笔试完成](https://campus.bigo.sg/campus_apply/bigo/1018/#/job/dd70750b-4462-4a28-b561-2eaf27b427dd)
     - [[Done] 猿辅导 - 深度学习算法工程师 - 咕咕咕](https://app.mokahr.com/recommendation-apply/fenbi/1636?sharePageId=64524&recommenderId=279308#/job/c492da4e-7376-46f9-8652-7eafaa5e0fbb)
-    - [网易游戏 - 互娱 - AI算法工程师 & 游戏研发工程师 - 待筛选](https://game.campus.163.com/position-detail/406)
+    - [网易游戏 - 互娱 - AI算法工程师 & 游戏研发工程师 - 笔试完成](https://game.campus.163.com/position-detail/406)
     - [网易游戏 - 雷火 - 人工智能算法工程师（用户画像） - 待筛选](https://campus.163.com/app/detail/index?id=1363&projectId=38)
     - [[Done] Shopee - 提前批 - 算法工程师 - 笔试未通过](https://app.mokahr.com/recommendation-apply/fenbi/1636?sharePageId=64524&recommenderId=279308#/job/c492da4e-7376-46f9-8652-7eafaa5e0fbb)
 - 07.27
