@@ -19,3 +19,9 @@
 ## Slide Window
 
 [ **网易互娱 - 笔试** - LC.1004 - 将K个0变成1，可以得到的最长连续1个数](https://github.com/Noba1anc3/Leetcode/blob/master/1004%20Max%20Consecutive%20Ones%20III.md)
+
+## Linked-List
+
+## Tree
+
+[ **度小满金融 - 一面** - LC.236 - 最近公共祖先](https://github.com/Noba1anc3/Leetcode/blob/master/236%20Lowest%20Common%20Ancestor%20of%20a%20Binary%20Tree.md)
