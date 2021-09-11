@@ -1,9 +1,14 @@
 # Data Structure
 
+## String
+
+- [**爱奇艺 - 一面** - 数字转为字符串](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/%E7%88%B1%E5%A5%87%E8%89%BA-%EF%BC%88%E4%BA%8C%E9%9D%A2%E5%AE%8C%E6%88%90%EF%BC%89)
+
 ## Linked-List
 
 ## Tree
 
+- [**爱奇艺 - 一面** - LC.110 - 判断一棵树是否为平衡二叉树](https://github.com/Noba1anc3/Leetcode/blob/master/110%20Balanced%20Binary%20Tree.md)
 - [ **度小满金融 - 一面** - LC.236 - 最近公共祖先](https://github.com/Noba1anc3/Leetcode/blob/master/236%20Lowest%20Common%20Ancestor%20of%20a%20Binary%20Tree.md)
 
 ## Graph
@@ -18,12 +23,12 @@
 
 ## Backtrack
 
-- [ **Bole Games - 笔试** - LC.051 - N皇后](https://github.com/Noba1anc3/Leetcode/blob/master/051%20N-Queens.md)
+- [ **Bole Games - 笔试** - LC.51 - N皇后](https://github.com/Noba1anc3/Leetcode/blob/master/051%20N-Queens.md)
 - [ **网易互娱 - 笔试** - 飞机隔位选座](https://github.com/Noba1anc3/Leetcode/blob/master/Choose%20Seat%20on%20Plane.md)
 
 ## Half-Search
 
-- [**爱奇艺 - 一面** - LC.004 - 求两个有序数组的中位数](https://github.com/Noba1anc3/Leetcode/blob/master/004%20Median%20of%20Two%20Sorted%20Arrays.md)
+- [**爱奇艺 - 一面** - LC.4 - 求两个有序数组的中位数](https://github.com/Noba1anc3/Leetcode/blob/master/004%20Median%20of%20Two%20Sorted%20Arrays.md)
 - [ **网易互娱 - 笔试** - 求两个有序数组第K小的数](https://github.com/Noba1anc3/Leetcode/blob/master/Find%20Kth%20Min%20Num%20in%20Two%20Asending%20Num%20Lists.md)
 
 ## Double Pointer
@@ -34,7 +39,7 @@
 
 ### Head-Tail
 
-- [**爱奇艺 - 一面** - LC.015 - 三数之和](https://github.com/Noba1anc3/Leetcode/blob/master/014%20Longest%20Common%20Prefix.md)
+- [**爱奇艺 - 一面** - LC.15 - 三数之和](https://github.com/Noba1anc3/Leetcode/blob/master/014%20Longest%20Common%20Prefix.md)
 - [ **Bole Games - 笔试** - LC.1099 - 小于K的两数之和最大值](https://github.com/Noba1anc3/Leetcode/blob/master/1099.%20Two%20Sum%20Less%20Than%20K.md)
 - [ **网易互娱 - 笔试** - 判断能否通过添加两字符的字符串使其成为回文串](https://github.com/Noba1anc3/Leetcode/blob/master/Convert%202%20palindromic%20by%20add%202-char%20string.md)
 
@@ -44,4 +49,4 @@
 
 ## Greedy
 
-- [**爱奇艺 - 一面** - LC.014 - 字符串数组中的最长公共前缀](https://github.com/Noba1anc3/Leetcode/blob/master/014%20Longest%20Common%20Prefix.md)
+- [**爱奇艺 - 一面** - LC.14 - 字符串数组中的最长公共前缀](https://github.com/Noba1anc3/Leetcode/blob/master/014%20Longest%20Common%20Prefix.md)
