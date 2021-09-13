@@ -193,3 +193,72 @@ public:
 };
 ```
 
+### 一面
+
+#### 代码能力
+
+- 求数组第二小的数
+
+  - 容量为2的最大堆
+  - 基于单侧快速排序
+  - 维护两个变量记录最小和第二小的数
+    - 如果新来的数大于第二小的数，不处理
+    - 如果新来的数介于最小和第二小的数之间，更新第二小的数
+    - 如果新来的数小于等于最小的数，最小的数赋值第二小的数，当前数赋值最小的数
+
+- 求字符串的最大子序列
+
+  ```
+  规则：
+  ab < b
+  ab < ac
+  ab < abc
+  ```
+
+  ```c++
+  string findMaxSubstring(string s){
+      string substring = "";
+      int i = 0, curIdx = -1;
+      char curMax = s[0];
+      
+      while (true){
+          int tmpIdx = curIdx;
+          i = curIdx + 1;
+          curMax = char(int('a') - 1);
+          while(i < s.size()){
+              if (s[i] > curMax){
+                  curIdx = i;
+                  curMax = s[i];
+              }
+              i++;
+          }
+          if (curIdx == tmpIdx) break;
+          substring += curMax;
+          i = curIdx + 1;
+          while(i < s.size()){
+              if (s[i] == curMax){
+                  substring += curMax;
+                  curIdx = i;
+              }
+              i++;
+          }
+      }
+      return substring;
+  }
+  ```
+
+#### 提问环节
+
+- 怎么学习coco2dx
+  - 游戏引擎
+  - 官网 demo
+  - 能了解到游戏是怎么运作起来的
+  - 用lua
+
+- 部门在做什么工作
+  - 老虎机
+  - 有很多活动，新人做功能（商店购买，给用户做活动）
+  - 慢慢独立做一些复杂的功能
+  - 以后去学引擎，修改引擎，
+  - 学习sdk的接入去，了解平台相关 android & ios（java，oc）  coco2dx，unity3d跨平台
+
