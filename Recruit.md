@@ -51,7 +51,9 @@
 - 09.10
   - 投递
     - [中电太极 - 软件开发工程师](https://cetctj.zhiye.com/zpdetail/510500187)
-    - [航天科工第三研究院 - 体系对抗与智能信息系统总体部 - 算法与系统建模工程师 & 人工智能工程师](https://mp.weixin.qq.com/s/WSAOemcXhS8fd6EekQx7rQ)
+    - [航天科工第三研究院 - 体系对抗与智能信息系统总体部](https://mp.weixin.qq.com/s/WSAOemcXhS8fd6EekQx7rQ)
+      - 算法与系统建模工程师
+      - 人工智能工程师
     - [**中国联通**](https://mp.weixin.qq.com/s/FwgX_V1WO8aEygN36IKgeA)
       - [中国联通北京市分公司 - 管理培训生](https://xiaoyuan.zhaopin.com/job/CC000822795J00101207443)
       - [中国联通上海市分公司 - 人工智能研发工程师](https://xiaoyuan.zhaopin.com/job/CC000822795J00101207413)
@@ -171,7 +173,9 @@
     - 360 - 笔试
 - 08.28
   - 投递
-    - [[Done] Bilibili - 搜索推荐算法工程师 & 主站技术算法开发工程师 - 三面未通过](https://jobs.bilibili.com/campus/positions/4555)
+    - Bilibili
+      - [[Done] 搜索推荐算法工程师 - 三面未通过](https://jobs.bilibili.com/campus/positions/4555)
+      - 主站技术算法开发工程师
     - [Zoom - C++服务端开发工程师 - 杭州](https://www.nowcoder.com/careers/zoom/66520)
   - 面试
     - Amazon - 笔试
