@@ -140,7 +140,6 @@
 - 09.01
   - 投递
     - [**Apple - Operations & Supply Chain - Software Development Engineer [Shanghai]**](https://jobs.apple.com/zh-cn/details/200254523/software-development-engineer)
-    - [**蚂蚁集团 - 支付宝事业线 - 支付宝技术部 - 商家与开放技术部 - 待一面**](https://talent.alibaba.com/campus-position/12691)
   - 面试
     - 虎牙直播 - 二面
     - 华为 - 宣讲会
@@ -238,9 +237,9 @@
     - 顺丰 - 测评
 - 08.18
   - 投递
-    - [**阿里巴巴 - 算法工程师[机器学习]**](https://talent.alibaba.com/campus-position/12691)
-      - 阿里妈妈 - 广告产品技术事业部 - 一面未通过
-      - 蚂蚁集团 - 支付宝事业线 - 支付宝技术部 - 商家与开放技术部
+    - [**阿里巴巴 - 算法工程师 - 机器学习**](https://talent.alibaba.com/campus-position/12691)
+      - [Done] 阿里妈妈 - 广告产品技术事业部 - 一面未通过
+      - 蚂蚁集团 - 支付宝事业线 - 支付宝技术部 - 商家与开放技术部 - 待一面
 
   - 面试
     - 中科院空天院苏州 - 电话面
