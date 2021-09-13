@@ -1,3 +1,5 @@
+# Machine Learning
+
 ## XGBoost
 
 ### 参数
@@ -13,3 +15,38 @@
 - **lambda**: L2正则化参数
 - **alpha**: L1正则化参数
 - **scale_pos_weight**: 解决样本不均衡，加速算法收敛
+
+# Deep Learning
+
+## Un-balanced Pos-Neg Sample
+
+- 数据集
+  - 扩大数据集
+  - 数据集重采样
+    - 小类数据过采样
+      - 随机重复抽取样本
+      - 可能过拟合
+      - SMOTE通过插值的方式加入近邻数据点
+    - 大类数据欠采样
+      - 随机选择较少样本
+      - 可能欠拟合
+- 机器学习
+  - 决策树在不均衡数据上的表现不错
+  - 对小类错分进行加权惩罚
+    - 类似过采样
+    - penalized-SVM
+    - penalized-LDA
+  - 大类压缩为小类
+  - 二分类 to 多分类
+- 深度学习
+  - OHEM
+    - Online Hard Example Mining
+    - 根据输入样本的损失筛选出hard example
+    - 将原来的一个ROI Network扩充为两个ROI Network，这两个ROI Network共享参数
+    - 其中前面一个ROI Network只有前向操作，主要用于计算损失
+    - 后面一个ROI Network包括前向和后向操作，以hard example作为输入，计算损失并回传梯度
+  - Focal Loss
+    - One Stage目标检测中正负样本失衡问题
+    - 衰减easy example的loss
+    - OHEM只取3:1的负样本去计算loss，之外的负样本权重置零
+    - focal loss取了所有负样本，根据难度给了不同的权重
