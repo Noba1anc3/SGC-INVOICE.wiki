@@ -56,3 +56,7 @@
 ## Greedy
 
 - [**爱奇艺 - 一面** - LC.14 - 字符串数组中的最长公共前缀](https://github.com/Noba1anc3/Leetcode/blob/master/014%20Longest%20Common%20Prefix.md)
+
+## Dynamic Programming
+
+- [**Bilibili - 二面** - 数组的最大和连续子序列](https://github.com/Noba1anc3/Leetcode/blob/master/053%20Maximum%20Contiguous%20Subarray.md)
