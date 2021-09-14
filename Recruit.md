@@ -11,6 +11,7 @@
 # 快 投 啊
 - 工行
 - 建行
+- [中国农业发展银行](http://xyz.51job.com/external/Others/JobsSelect2.aspx?JobID=f1aea636-b580-44de-81d4-1b950cff0a51&CtmID=bc396cdf-b5f4-405a-b3b9-996782248fc1&JobSelectType=1&prd=campus.51job.com&prp=&cd=xyz.51job.com&cp=&ruid=&backurl=)
 - [中国石油（貌似只能全日制）](https://zhaopin.cnpc.com.cn/web/recruitInfolist.html)
 - [中国人民保险（貌似只能全日制）](https://picc.zhiye.com/qa)
 - [北京城建设计发展集团（貌似只能全日制）](https://bjucd.com/plus/list.php?tid=2271)
