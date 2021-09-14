@@ -78,6 +78,8 @@
 
 ![](https://upload-images.jianshu.io/upload_images/1371984-b6b91db419fc88d8.PNG?imageMogr2/auto-orient/strip|imageView2/2/w/526/format/webp)
 
+泰勒展开：
+
 ![](https://upload-images.jianshu.io/upload_images/1371984-9fb62751565affe8.PNG?imageMogr2/auto-orient/strip|imageView2/2/w/655/format/webp)
 
 ![](https://upload-images.jianshu.io/upload_images/1371984-d8e0bc00374b8053.PNG?imageMogr2/auto-orient/strip|imageView2/2/w/254/format/webp)
