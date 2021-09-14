@@ -40,6 +40,7 @@
 
 ## Half-Search
 
+- [**360 - 二面** - LC.4 - 求两个有序数组的中位数](https://github.com/Noba1anc3/Leetcode/blob/master/004%20Median%20of%20Two%20Sorted%20Arrays.md)
 - [**爱奇艺 - 一面** - LC.4 - 求两个有序数组的中位数](https://github.com/Noba1anc3/Leetcode/blob/master/004%20Median%20of%20Two%20Sorted%20Arrays.md)
 - [**网易互娱 - 笔试** - 求两个有序数组第K小的数](https://github.com/Noba1anc3/Leetcode/blob/master/Find%20Kth%20Min%20Num%20in%20Two%20Asending%20Num%20Lists.md)
 - [**Bilibili - 一面** - LC.215 - 有重复元素数组的第K大的数](https://github.com/Noba1anc3/Leetcode/blob/master/215%20Kth%20Largest%20Element%20in%20an%20Array.md)
