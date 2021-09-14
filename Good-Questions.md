@@ -14,6 +14,10 @@
 
 ![](https://www.zhihu.com/equation?tex=%5Cfrac+%7B%5Cpartial+L_%7Bcee%7D%7D%7B%5Cpartial+w%7D+%3D+%28-%5Cfrac+%7By%7D%7Ba%7D+%2B+%5Cfrac+%7B1-y%7D%7B1-a%7D%29+%2A+%5Csigma%5E%7B%27%7D%28z%29%2A+x)
 
+![](https://www.zhihu.com/equation?tex=%5Csigma%5E%7B%27%7D%28z%29+%3D+%5Csigma%28z%29+%2A+%281+-+%5Csigma%28z%29%29+%3D+a+%2A+%281-a%29)
+
+![](https://www.zhihu.com/equation?tex=%5Cfrac+%7B%5Cpartial+L_%7Bcee%7D%7D%7B%5Cpartial+w%7D+%3D+%28ay-y%2Ba-ay%29%2Ax+%3D+%28a-y%29%2Ax)
+
 ## Similarity Calculation
 
 - 欧几里得距离 Euclidean Distance 
