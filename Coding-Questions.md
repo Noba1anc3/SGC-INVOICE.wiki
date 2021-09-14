@@ -1,5 +1,9 @@
 # Data Structure
 
+## Math
+
+- [**去哪网 - 笔试** - 求利用数组中数字能组成的最大的能被3整除的数](https://github.com/Noba1anc3/Leetcode/blob/master/Max%20Num%20Divide%20by%203.md)
+
 ## Hash
 
 - [**虎牙直播 - 一面** - LC.706 - 实现一个哈希表](https://github.com/Noba1anc3/Leetcode/blob/master/706%20Design%20HashMap.md)
