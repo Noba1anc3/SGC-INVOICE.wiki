@@ -102,9 +102,39 @@
 
 ## Gradient Vanishing & Gradient Exploding
 
+梯度爆炸和梯度消失问题都是因为网络太深，网络权值更新不稳定造成的，本质上是因为梯度反向传播中的连乘效应。
+
+### Gradient Vanishing
+
+产生的原因有：一是在**深层网络**中，二是采用了**不合适的损失函数**，比如sigmoid。当梯度消失发生时，接近于输出层的隐藏层由于其梯度相对正常，所以权值更新时也就相对正常，但是当越靠近输入层时，由于梯度消失现象，会导致靠近输入层的隐藏层权值更新缓慢或者更新停滞。这就导致在训练时，只等价于**后面几层的浅层网络的学习**。
+
 ![](https://www.zhihu.com/equation?tex=%5Cbegin%7Balign%7D%0A%26%5Cfrac%7B%5Cpartial+C%7D%7B%5Cpartial+b_1%7D%3D%5Cfrac%7B%5Cpartial+C%7D%7B%5Cpartial+y_4%7D%5Cfrac%7B%5Cpartial+y_4%7D%7B%5Cpartial+z_4%7D%5Cfrac%7B%5Cpartial+z_4%7D%7B%5Cpartial+x_4%7D%5Cfrac%7B%5Cpartial+x_4%7D%7B%5Cpartial+z_3%7D%5Cfrac%7B%5Cpartial+z_3%7D%7B%5Cpartial+x_3%7D%5Cfrac%7B%5Cpartial+x_3%7D%7B%5Cpartial+z_2%7D%5Cfrac%7B%5Cpartial+z_2%7D%7B%5Cpartial+x_2%7D%5Cfrac%7B%5Cpartial+x_2%7D%7B%5Cpartial+z_1%7D%5Cfrac%7B%5Cpartial+z_1%7D%7B%5Cpartial+b_1%7D%5C%5C%0A%26%3D%5Cfrac%7B%5Cpartial+C%7D%7B%5Cpartial+y_4%7D%5Csigma%27%5Cleft%28z_4%5Cright%29w_4%5Csigma%27%5Cleft%28z_3%5Cright%29w_3%5Csigma%27%5Cleft%28z_2%5Cright%29w_2%5Csigma%27%5Cleft%28z_1%5Cright%29%0A%5Cend%7Balign%7D)
 
 ![](https://www.zhihu.com/equation?tex=%5Csigma%27%5Cleft%28x%5Cright%29)的最大值为1/4, 初始化的网络权值通常都小于1。因此，![](https://www.zhihu.com/equation?tex=%7C%5Csigma%27%5Cleft%28z%5Cright%29w%7C%5Cleq%5Cfrac%7B1%7D%7B4%7D)
+
+对于上面的链式求导，层数越多，求导结果越小，因而导致梯度消失的情况出现。
+
+### Gradient Exploding
+
+出现在**深层网络**和**权值初始化值太大**的情况下,误差的梯度可在更新中累积相乘。如果网络层之间的梯度值大于 1.0，那么重复相乘会导致梯度呈指数级增长，梯度变的非常大，然后导致网络权重的大幅更新，并因此使网络变得不稳定。
+
+### Solution
+
+- Pretraining + Fine-tuning
+
+Hinton为了解决梯度的问题，提出采取无监督逐层训练方法，其基本思想是每次训练一层隐节点，训练时将上一层隐节点的输出作为输入，而本层隐节点的输出作为下一层隐节点的输入，此过程就是逐层“预训练”（pre-training）；在预训练完成后，再对整个网络进行“微调”（fine-tunning）。此思想相当于是先寻找局部最优，然后整合起来寻找全局最优，此方法有一定的好处，但是目前应用的不是很多了。
+
+- Gradient Clipping (Exploding)
+
+- Regularization (Exploding)
+
+- ReLU (Exploding & Vanishing)
+
+- Batch Normalization (Exploding & Vanishing)
+
+- Shortcut (Vanishing)
+
+- Gate Machenism in LSTM (Vanishing)
 
 ## Un-balanced Pos-Neg Sample
 
