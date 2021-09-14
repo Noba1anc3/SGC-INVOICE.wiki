@@ -1,5 +1,13 @@
 # Machine Learning
 
+## Cross Entropy
+
+![](https://www.zhihu.com/equation?tex=z%28x%29+%3D+w%2Ax+%2B+b)
+![](https://www.zhihu.com/equation?tex=a%28z%29+%3D+%5Csigma%28z%29+%3D+%5Cfrac%7B1%7D%7B1%2Be%5E%7B-z%7D%7D)
+![](https://www.zhihu.com/equation?tex=L_%7Bmse%7D+%3D+%5Cfrac%7B1%7D%7B2%7D%28a+-+y%29%5E2)
+![](https://www.zhihu.com/equation?tex=L_%7Bcee%7D+%3D+-%28y%2Aln%28a%29+%2B+%281-y%29%2Aln%281-a%29%29)
+![](https://www.zhihu.com/equation?tex=%5Cfrac+%7B%5Cpartial+L_%7Bmse%7D%7D%7B%5Cpartial+w%7D+%3D+%5Cfrac+%7B%5Cpartial+L%7D%7B%5Cpartial+a%7D+%2A+%5Cfrac+%7B%5Cpartial+a%7D%7B%5Cpartial+z%7D+%2A+%5Cfrac+%7B%5Cpartial+z%7D%7B%5Cpartial+w%7D+%3D+%28a-y%29+%2A+%5Csigma%5E%7B%27%7D%28z%29%2A+x)
+![](https://www.zhihu.com/equation?tex=%5Cfrac+%7B%5Cpartial+L_%7Bcee%7D%7D%7B%5Cpartial+w%7D+%3D+%28-%5Cfrac+%7By%7D%7Ba%7D+%2B+%5Cfrac+%7B1-y%7D%7B1-a%7D%29+%2A+%5Csigma%5E%7B%27%7D%28z%29%2A+x)
 ## Similarity Calculation
 
 - 欧几里得距离 Euclidean Distance 
