@@ -2,6 +2,8 @@
 
 ## Cross Entropy
 
+### Why Classification uses CE Loss
+
 ![](https://www.zhihu.com/equation?tex=z%28x%29+%3D+w%2Ax+%2B+b)
 
 ![](https://www.zhihu.com/equation?tex=a%28z%29+%3D+%5Csigma%28z%29+%3D+%5Cfrac%7B1%7D%7B1%2Be%5E%7B-z%7D%7D)
