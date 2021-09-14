@@ -35,6 +35,10 @@
     - Bole Games - 二面 (18:00)
     - Bigo - 笔试 (20:00 - 22:00)
 - 09.14
+  - 投递
+    - [拼多多](https://mp.weixin.qq.com/s/AasZ8Qe0fGGVuJzSH-M_vA)
+      - [算法工程师](https://careers.pinduoduo.com/campus/grad/detail?positionId=5b857121-05f7-47d0-81aa-2fc41a37d1f7)
+      - [服务端开发工程师](https://careers.pinduoduo.com/campus/grad/detail?positionId=801718f8-7c7b-4b5d-9e42-42b4a63c3d72)
   - 面试
     - 蚂蚁集团 - 一面
     - 360 - 二面
