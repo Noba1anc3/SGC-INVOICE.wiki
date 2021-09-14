@@ -1,6 +1,3 @@
-# 常复习
-
-- [XGBoost参数](
 # Data Structure
 
 ## Heap
