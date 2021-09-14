@@ -12,6 +12,7 @@
 - 工行
 - 建行
 - [中国石油（貌似只能全日制）](https://zhaopin.cnpc.com.cn/web/recruitInfolist.html)
+- [中国人民保险（貌似只能全日制）](https://picc.zhiye.com/qa)
 - [sony - MLRE & AI Application Engineer](https://www.nowcoder.com/careers/SonyInfo/74376)
 - [Qualcomm - 嵌入式 & 机器学习](https://nowpick.nowcoder.com/w/company-project?dockSourceProjectId=73191&recruitType=1)
 
