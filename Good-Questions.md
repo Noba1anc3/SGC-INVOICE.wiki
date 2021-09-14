@@ -100,6 +100,12 @@
 
 # Deep Learning
 
+## Gradient Vanishing & Gradient Exploding
+
+![](https://www.zhihu.com/equation?tex=%5Cbegin%7Balign%7D%0A%26%5Cfrac%7B%5Cpartial+C%7D%7B%5Cpartial+b_1%7D%3D%5Cfrac%7B%5Cpartial+C%7D%7B%5Cpartial+y_4%7D%5Cfrac%7B%5Cpartial+y_4%7D%7B%5Cpartial+z_4%7D%5Cfrac%7B%5Cpartial+z_4%7D%7B%5Cpartial+x_4%7D%5Cfrac%7B%5Cpartial+x_4%7D%7B%5Cpartial+z_3%7D%5Cfrac%7B%5Cpartial+z_3%7D%7B%5Cpartial+x_3%7D%5Cfrac%7B%5Cpartial+x_3%7D%7B%5Cpartial+z_2%7D%5Cfrac%7B%5Cpartial+z_2%7D%7B%5Cpartial+x_2%7D%5Cfrac%7B%5Cpartial+x_2%7D%7B%5Cpartial+z_1%7D%5Cfrac%7B%5Cpartial+z_1%7D%7B%5Cpartial+b_1%7D%5C%5C%0A%26%3D%5Cfrac%7B%5Cpartial+C%7D%7B%5Cpartial+y_4%7D%5Csigma%27%5Cleft%28z_4%5Cright%29w_4%5Csigma%27%5Cleft%28z_3%5Cright%29w_3%5Csigma%27%5Cleft%28z_2%5Cright%29w_2%5Csigma%27%5Cleft%28z_1%5Cright%29%0A%5Cend%7Balign%7D)
+
+![](https://www.zhihu.com/equation?tex=%5Csigma%27%5Cleft%28x%5Cright%29)的最大值为1/4, 初始化的网络权值通常都小于1。因此，![](https://www.zhihu.com/equation?tex=%7C%5Csigma%27%5Cleft%28z%5Cright%29w%7C%5Cleq%5Cfrac%7B1%7D%7B4%7D)
+
 ## Un-balanced Pos-Neg Sample
 
 - 数据集
