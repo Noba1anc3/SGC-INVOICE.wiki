@@ -209,7 +209,7 @@
     - 阿里巴巴 - 面试
 - 08.23
   - 投递
-    - [360 - 推荐算法工程师 - 待二面](https://app.mokahr.com/campus_apply/360campus/26419#/job/841f11f1-35e2-4e62-be4c-24af38073f4a)
+    - [360 - 推荐算法工程师 - 二面完成](https://app.mokahr.com/campus_apply/360campus/26419#/job/841f11f1-35e2-4e62-be4c-24af38073f4a)
     - [招银网络科技 - 软件开发工程师 - 待性格测试](https://cmbnt.cmbchina.com/pages/recruit/position_detail.html?id=7857D761698648EC84B9577ACE4D1245)
     - [快手 - 推荐算法工程师 - 一面完成](https://campus.kuaishou.cn/#/campus/job-info/1938)
   - 面试
@@ -226,7 +226,10 @@
     - 网易 - 笔试
 - 08.20
   - 投递
-    - [CISCO - 机器学习软件工程师-苏州 & C/C++工程师-上海 - 待二面](https://2022.yingjiesheng.com/cisco/)
+    - [**CISCO**](https://2022.yingjiesheng.com/cisco/)
+      - iOS工程师 - 上海 - 待二面
+      - 机器学习软件工程师 - 苏州
+      - C/C++工程师 - 上海
     - [ARM - Software Engineer (AI) - 笔试完成](https://app.mokahr.com/campus_apply/armchina/884#/job/2f7a71ed-e1fe-45a8-b745-99671fde7532)
     - [**Amazon - Software Dev Engineer - 笔试完成**](https://www.amazon.jobs/zh/jobs/1645046/software-dev-engineer-2021-2022-campus-hire-beijing)
   - 面试
@@ -243,7 +246,6 @@
     - [**阿里巴巴 - 算法工程师 - 机器学习**](https://talent.alibaba.com/campus-position/12691)
       - [Done] 阿里妈妈 - 广告产品技术事业部 - 一面未通过
       - 蚂蚁集团 - 支付宝事业线 - 支付宝技术部 - 用户运营事业部 - 一面完成
-
   - 面试
     - 中科院空天院苏州 - 电话面
     - 明略科技 - 笔试
@@ -299,7 +301,7 @@
   - 投递
     - [虎牙 - 机器学习算法工程师 - 待HR面](https://app.mokahr.com/campus_apply/huya/4112#/job/9ad9fec8-eb56-4c90-91db-1be6df6dbdfb)
     - Bigo
-      - [[Done] 推荐算法工程师](https://campus.bigo.sg/campus_apply/bigo/1018/#/job/dd70750b-4462-4a28-b561-2eaf27b427dd)
+      - [推荐算法工程师 - 评估中](https://campus.bigo.sg/campus_apply/bigo/1018/#/job/dd70750b-4462-4a28-b561-2eaf27b427dd)
       - C++研发工程师 - 待笔试
     - [[Done] 猿辅导 - 深度学习算法工程师 - 咕咕咕](https://app.mokahr.com/recommendation-apply/fenbi/1636?sharePageId=64524&recommenderId=279308#/job/c492da4e-7376-46f9-8652-7eafaa5e0fbb)
     - 网易游戏 - 互娱 - 笔试完成
