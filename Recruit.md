@@ -260,7 +260,10 @@
     - [搜狐 - 推荐算法工程师 - 筛选中](https://app.mokahr.com/campus_apply/sohu/5682#/job/f20c2027-1c0e-4bc3-92e0-790872eb69f6)
     - 知乎 - 算法工程师 & 算法架构工程师 - 用人部门筛选中
     - 完美世界 - 机器学习算法工程师 - 一面完成
-    - [**intel - IT Flex-Software Engineer-SH & Algorithm Engineer & Machine Learning Engineer - 笔试完成**](https://chinacampus.jobs.intel.cn/intel/user/delivery)
+    - [**Intel - 笔试完成**](https://chinacampus.jobs.intel.cn/intel/user/delivery)
+      - IT Flex-Software Engineer-SH
+      - Algorithm Engineer
+      - Machine Learning Engineer
 - 08.14
   - 面试
     - 大疆提前批 - 笔试
@@ -297,7 +300,7 @@
     - [虎牙 - 机器学习算法工程师 - 待HR面](https://app.mokahr.com/campus_apply/huya/4112#/job/9ad9fec8-eb56-4c90-91db-1be6df6dbdfb)
     - Bigo
       - [[Done] 推荐算法工程师](https://campus.bigo.sg/campus_apply/bigo/1018/#/job/dd70750b-4462-4a28-b561-2eaf27b427dd)
-      - [C++研发工程师 - 待笔试]
+      - C++研发工程师 - 待笔试
     - [[Done] 猿辅导 - 深度学习算法工程师 - 咕咕咕](https://app.mokahr.com/recommendation-apply/fenbi/1636?sharePageId=64524&recommenderId=279308#/job/c492da4e-7376-46f9-8652-7eafaa5e0fbb)
     - 网易游戏 - 互娱 - 笔试完成
       - [AI算法工程师](https://game.campus.163.com/position-detail/406)
