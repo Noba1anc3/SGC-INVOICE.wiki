@@ -40,6 +40,7 @@
 
 ## Half-Search
 
+- [**Alibaba - 笔试** - 最小的K个数](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/Alibaba---%E8%9A%82%E8%9A%81---%E6%94%AF%E4%BB%98%E5%AE%9D%EF%BC%88%E4%B8%80%E9%9D%A2%E5%AE%8C%E6%88%90%EF%BC%89)
 - [**360 - 二面** - LC.4 - 求两个有序数组的中位数](https://github.com/Noba1anc3/Leetcode/blob/master/004%20Median%20of%20Two%20Sorted%20Arrays.md)
 - [**爱奇艺 - 一面** - LC.4 - 求两个有序数组的中位数](https://github.com/Noba1anc3/Leetcode/blob/master/004%20Median%20of%20Two%20Sorted%20Arrays.md)
 - [**网易互娱 - 笔试** - 求两个有序数组第K小的数](https://github.com/Noba1anc3/Leetcode/blob/master/Find%20Kth%20Min%20Num%20in%20Two%20Asending%20Num%20Lists.md)
