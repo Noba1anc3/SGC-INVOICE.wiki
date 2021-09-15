@@ -41,6 +41,10 @@
     - Garena - 笔试 (19:00 - 21:00) (二选一)
     - **tubi** - 宣讲 (21:00 - 22:00)
 - 09.15
+  - 投递
+    - 海康威视
+      - [AI算法工程师-研究院](https://campushr.hikvision.com/JobDetails.html?id=5951e3481b4148f7a9e18173079aedd9&type=2)
+      - [应用软件开发工程师-C\C++\C#](https://campushr.hikvision.com/JobDetails.html?id=4a8f92a763ba426faad291568deccc86&type=2)
   - 面试
     - Bole Games - 二面 (18:00)
     - Bigo - 笔试 (20:00 - 22:00)
