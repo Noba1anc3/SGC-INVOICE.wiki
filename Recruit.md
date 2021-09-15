@@ -25,10 +25,13 @@
 - 10.15
   - 面试
     - tubi - 开放日
+- 09.30
+  - 面试
+    - 浙江泰隆商业银行 - 测评 DDL
 - 09.22
   - 面试
     - 拼多多 - 笔试 (15:00 - 17:00)
-    -海康威视 - 测评 DDL
+    - 海康威视 - 测评 DDL
 - 09.20
   - 面试
     - 拼多多 - 测评 (DDL 12:00)
@@ -51,6 +54,8 @@
     - **tubi** - 宣讲 (21:00 - 22:00)
 - 09.15
   - 投递
+    - [浙江泰隆商业银行](https://mp.weixin.qq.com/s/k6jWA03orw2tVfmnM1Du5A)
+      - [IT"菁英"人才](https://zjtlcb.zhiye.com/zpdetail/230446500)
     - [趋势科技 - Python软件开发工程师](https://trendmicro.zhiye.com/zpdetail/190338140)
     - 海康威视
       - [AI算法工程师-研究院](https://campushr.hikvision.com/JobDetails.html?id=5951e3481b4148f7a9e18173079aedd9&type=2)
