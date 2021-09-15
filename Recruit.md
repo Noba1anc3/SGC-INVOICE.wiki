@@ -70,8 +70,8 @@
       - [AI算法工程师-研究院](https://campushr.hikvision.com/JobDetails.html?id=5951e3481b4148f7a9e18173079aedd9&type=2)
       - [应用软件开发工程师-C\C++\C#](https://campushr.hikvision.com/JobDetails.html?id=4a8f92a763ba426faad291568deccc86&type=2)
   - 面试
-    - Bole Games - 二面 (18:00)
-    - Bigo - 笔试 (20:00 - 22:00)
+    - Bole Games - 二面
+    - Bigo - 笔试
   - 意向函
     - **中国科学院空天信息创新研究院 - 苏州 - 地理空间信息系统研究室 - 人工智能技术研究**
 - 09.14
