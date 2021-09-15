@@ -42,15 +42,16 @@
   - 面试
     - 招银网络科技 - 测评 (DDL 16:30)
     - 顺丰 - 二面 (14:00 - 14:30)
-    - **CISCO - 二三四面** (15:00 - 17:30) wdnmd？？？
-    - **Zoom** - 笔试 (17:00 - 18:20) (可延后)
+    - **CISCO - 二三四面 (15:00 - 17:30)** wdnmd？？？
+    - **Zoom - 笔试 (17:00 - 18:20)** (可延后)
     - VMWare - 宣讲会 (18:00)
     - CISCO - 笔试 (19:00 - 21:00) (可不参加)
-    - **TME** - 笔试 (19:00 - 20:40) (二选一)
-    - Garena - 笔试 (19:00 - 21:00) (二选一)
+    - TME - 笔试 (19:00 - 20:40) (放弃)
+    - **Garena - 笔试 (19:00 - 21:00)** (二选一)
     - **tubi** - 宣讲 (21:00 - 22:00)
 - 09.15
   - 投递
+    - [趋势科技 - Python软件开发工程师](https://trendmicro.zhiye.com/zpdetail/190338140)
     - 海康威视
       - [AI算法工程师-研究院](https://campushr.hikvision.com/JobDetails.html?id=5951e3481b4148f7a9e18173079aedd9&type=2)
       - [应用软件开发工程师-C\C++\C#](https://campushr.hikvision.com/JobDetails.html?id=4a8f92a763ba426faad291568deccc86&type=2)
