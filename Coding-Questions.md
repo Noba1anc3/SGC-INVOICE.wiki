@@ -4,6 +4,8 @@ amazon笔试
 
 bole二面
 
+bigo二次笔试
+
 # Data Structure
 
 ## Hash
