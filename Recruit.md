@@ -237,7 +237,7 @@
 - 08.25
   - 投递
     - [**腾讯 - WXG - 微信搜索团队 - 算法研究 - 机器学习 - 待笔试**](https://join.qq.com/post_detail.html?pid=1&id=176&tid=2)
-    - [度小满金融 - 机器学习算法工程师 - 技术体系 - 一面完成](https://campus.duxiaoman.com/campus_apply/duxiaoman/1482#/job/b38eb656-ec8b-4930-8dbd-11f0fdbcca97)
+    - [[Done] 度小满金融 - 机器学习算法工程师 - 技术体系 - 一面未通过](https://campus.duxiaoman.com/campus_apply/duxiaoman/1482#/job/b38eb656-ec8b-4930-8dbd-11f0fdbcca97)
 - 08.24
   - 投递
     - [**[Done] Shopee - 新加坡 - 软件工程师：技术平台开发 - 笔试未通过**](https://app.mokahr.com/campus_apply/shopee/2962#/job/fbc10848-979c-4471-8f04-ddc1d309332f)
