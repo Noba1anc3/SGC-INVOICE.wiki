@@ -54,6 +54,10 @@
     - **tubi** - 宣讲 (21:00 - 22:00)
 - 09.15
   - 投递
+    - 上海航天技术研究院（航天八院）
+      - [作战系统总体设计师](https://sast.zhiye.com/zpdetail/510540712?r=&p=1%5E14&c=&d=&k=)
+      - [指挥控制系统设计师](https://sast.zhiye.com/zpdetail/510540714?r=&p=1%5E14&c=&d=&k=)
+      - [嵌入式软件开发工程师](https://sast.zhiye.com/zpdetail/510540708)
     - [Schlumberger](https://mp.weixin.qq.com/s/jSkFfLjnRNVOHVCPcArWVQ)
       - [Software Engineer](http://campus.51job.com/Schlumberger/fuli.html)
       - Data Scientist
