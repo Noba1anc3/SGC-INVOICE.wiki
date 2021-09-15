@@ -72,7 +72,7 @@
     - 蚂蚁集团 - 一面
     - 360 - 二面
   - 意向函
-    - **百度 - 提前批 - [搜索架构部 - 搜索架构工程师]**
+    - **百度 - 提前批 - 搜索架构部 - 搜索架构工程师**
 - 09.13
   - 投递
     - **北京市基础设施投资有限公司 - 信息类管培生**
@@ -107,7 +107,9 @@
     - 莉莉丝游戏
       - [游戏服务器开发工程师](https://app.mokahr.com/campus_apply/lilith/7803?sourceToken=a85826aa436380141d6859d51c6ae903#/job/e6091410-fd89-4012-a3a9-7461780477a2)
       - [算法工程师（平台）](https://app.mokahr.com/campus_apply/lilith/7803?sourceToken=a85826aa436380141d6859d51c6ae903#/job/e2d0f63e-6e76-489f-a931-6ee187bee6a8)
-    - [得物 - 算法策略 & 算法工程师](https://campus.dewu.com/campus_apply/thedu/37483/#/job/92c07066-298a-4be4-a198-9094476757c5)
+    - 得物
+      - [算法策略](https://campus.dewu.com/campus_apply/thedu/37483/#/job/92c07066-298a-4be4-a198-9094476757c5)
+      - 算法工程师
     - [中国船舶七〇二所](https://mp.weixin.qq.com/s/PG2m0cq1UwhuQqqptFHDHA)
     - [中国商飞](http://zhaopin.comac.cc/)
       - 上海飞机设计研究院 - 飞机设计支持工程技术所 - 电控工程师（机载软件方向）
@@ -161,7 +163,6 @@
     - 腾讯 - 笔试 (放弃)
 - 09.04
   - 面试
-    - 度小满金融 - 面试 (拒绝)
     - 小红书 - 笔试 (放弃)
 - 09.03
   - 面试
@@ -182,7 +183,6 @@
     - 虎牙直播 - 二面
     - 华为 - 宣讲会
     - Bilibili - 二面
-    - ARM - 笔试 (Rescheduling)
     - Shopee - 笔试
 - 08.31
   - 投递
@@ -205,7 +205,7 @@
     - 旷视 - 笔试
 - 08.29
   - 投递
-    - [TME - 软件开发 - 后台开发](https://join.tencentmusic.com/campus/post-details?id=11707)
+    - [[Done] TME - 软件开发 - 后台开发 - 放弃笔试](https://join.tencentmusic.com/campus/post-details?id=11707)
     - [Garena - 游戏服务器开发工程师 - 待笔试](https://app.mokahr.com/campus_apply/garena/38200#/job/ec769904-6034-4230-b392-9583a5097433)
   - 面试
     - 360 - 笔试
@@ -219,10 +219,10 @@
     - Amazon - 笔试
 - 08.27
   - 投递
-    - [**百度 - 提前批 - 搜索架构工程师 - HR面完成**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
+    - [**[Done] 百度 - 提前批 - 搜索架构工程师 - Offer**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
     - [**美团 - 北斗 - 到家事业群 - 外卖推荐机器学习算法工程师 - 一面完成**](https://campus.meituan.com/beidou?jobId=3933)
     - [FreeWheel - Software Engineer/Machine Learning Engineer - 笔试完成](http://jobs.freewheel.ourats.com/schoolreq)
-    - [博乐科技 - 游戏开发工程师 - 一面完成](https://www.nowcoder.com/careers/bolegame/68408?source=F19A11A3E868A702E234FB4630C042FA90C3E23802041A11FE43516F724EC477&type=neitui&ncsr=)
+    - [博乐科技 - 游戏开发工程师 - 二面完成](https://www.nowcoder.com/careers/bolegame/68408?source=F19A11A3E868A702E234FB4630C042FA90C3E23802041A11FE43516F724EC477&type=neitui&ncsr=)
     - [FunPlus - 服务器开发工程师](https://app.mokahr.com/recommendation-apply/funplus01/24502?sharePageId=197695&recommenderId=787404#/job/889871f4-6142-400b-b28e-1405e7379b2f)
     - [小红书 - 算法工程师 & 引擎开发工程师 - 放弃笔试](https://job.xiaohongshu.com/jobs/3954/campus)
     - [携程 - 提前批 - 算法工程师 - 搜索推荐方向 - 笔试完成](https://campus.ctrip.com/#/job/dac2bbed-f001-4735-82b7-9e84507fc852)
@@ -262,8 +262,8 @@
     - 网易 - 笔试
 - 08.20
   - 投递
-    - [**CISCO**](https://2022.yingjiesheng.com/cisco/)
-      - iOS工程师 - 上海 - 待二面
+    - [**CISCO - 待二三四面**](https://2022.yingjiesheng.com/cisco/)
+      - iOS工程师 - 上海 - 待二三四面
       - 机器学习软件工程师 - 苏州
       - C/C++工程师 - 上海
     - [ARM - Software Engineer (AI) - 笔试完成](https://app.mokahr.com/campus_apply/armchina/884#/job/2f7a71ed-e1fe-45a8-b745-99671fde7532)
@@ -272,7 +272,7 @@
     - 阿里巴巴 - 测评
 - 08.19
   - 投递
-    - [顺丰科技 - 机器学习工程师 - 一面完成](https://campus.sf-express.com/#/postDetail/629)
+    - [顺丰科技 - 机器学习工程师 - 待二面](https://campus.sf-express.com/#/postDetail/629)
     - [tubi - 机器学习工程师 - reviewing](https://mp.weixin.qq.com/s/eHHwgnGcKG36C_q7ZBj-sA)
     - [**[Done] hulu - Research Software Developer - Machine Learning - 笔试未通过**](https://careers.hulu.com/job/beijing/research-software-developer-machine-learning-2022-campus-graduate/27593/12062912000)
   - 面试
