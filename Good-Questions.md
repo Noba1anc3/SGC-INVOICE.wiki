@@ -8,6 +8,16 @@
 
 360二面
 
+# Mathematics
+
+n对括号有多少种合法的组合方式: C(n, 2n) - C(n+1, 2n)
+
+整数A左移1位得到的结果为A*2，右移1位为A/2取整
+
+n && n-1 == 0: n为2的倍数
+
+极大似然估计可能并不存在，存在也可能不唯一
+
 # Computer Composition Principle
 
 ## I/O Multiplexing in Linux
@@ -79,45 +89,26 @@
 ## Similarity Calculation
 
 - 欧几里得距离 Euclidean Distance 
-
   - 需要各维度指标在相同的刻度级别
-
 - 曼哈顿距离  Manhattan Distance
-
 - 明可夫斯基距离  Minkowski Distance
-
   ![](https://img-blog.csdn.net/20170411192555236)
-
   - p = 1时：曼哈顿距离
   - p = 2时：欧几里得距离
   - p = n时：切比雪夫距离  Chebyshev Distance
-
 - 余弦相似度  Cosine Similarity
-
-  ​	![](https://www.zhihu.com/equation?tex=cos%28%5Ctheta%29+%3D+%5Cfrac%7B%5Csum_%7Bk%3D1%7D%5E%7Bn%7D%7Bx_%7B1k%7D%7Dx_%7B2k%7D%7D%7B%5Csqrt%7B%5Csum_%7Bk%3D1%7D%5E%7Bn%7D%7Bx_%7B1k%7D%7D%5E2%7D%5Csqrt%7B%5Csum_%7Bk%3D1%7D%5E%7Bn%7D%7Bx_%7B2k%7D%7D%5E2%7D%7D)
-
+  ![](https://www.zhihu.com/equation?tex=cos%28%5Ctheta%29+%3D+%5Cfrac%7B%5Csum_%7Bk%3D1%7D%5E%7Bn%7D%7Bx_%7B1k%7D%7Dx_%7B2k%7D%7D%7B%5Csqrt%7B%5Csum_%7Bk%3D1%7D%5E%7Bn%7D%7Bx_%7B1k%7D%7D%5E2%7D%5Csqrt%7B%5Csum_%7Bk%3D1%7D%5E%7Bn%7D%7Bx_%7B2k%7D%7D%5E2%7D%7D)
   - 比起距离，更在意方向上的差异
-
 - Jaccard Similarity
-
   - 交 比 并
-
 - 皮尔森相关系数  Pearson  Correlation Coefficient
-
   - 衡量用户相似性
-
   - 找到共同评分过的项目集
-
     ![](https://www.zhihu.com/equation?tex=sim%28x_1%2Cx_2%29+%3D+%5Cfrac%7B%5Csum_%7Bk%3D1%7D%5E%7Bn%7D%7B%28x_%7B1k%7D+-+%5Cbar%7Bx_1%7D%29%7D%28x_%7B2k%7D+-+%5Cbar%7Bx_2%7D%29%7D%7B%5Csqrt%7B%5Csum_%7Bk%3D1%7D%5E%7Bn%7D%7B%28x_%7B1k%7D+-+%5Cbar%7Bx_1%7D%29%7D%5E2%7D%5Csqrt%7B%5Csum_%7Bk%3D1%7D%5E%7Bn%7D%7B%28x_%7B2k%7D+-+%5Cbar%7Bx_2%7D%29%7D%5E2%7D%7D)
-
   -  在计算夹角余弦之前将两个向量**减去各个样本的平均值**, 是**余弦相似度在维度缺失上面的一种改进方法**。 
-
 - KL散度  Kullback-Leibler Divergence
-
   - 又称相对熵，表示两个随机分布之间的相关性
-
 - 汉明距离  Hamming Distance
-
   - 编辑距离
 
 ## XGBoost
@@ -147,6 +138,18 @@
 - **scale_pos_weight**: 解决样本不均衡，加速算法收敛
 
 # Deep Learning
+
+## Focal Loss
+
+- 解决one-stage目标检测中正负样本比例严重失衡的问题，降低了大量简单负样本在训练中所占的权重
+- Focal loss是在交叉熵损失函数基础上进行的修改，首先回顾二分类交叉上损失：
+  ![](https://images2018.cnblogs.com/blog/1055519/201808/1055519-20180818162755861-24998254.png)
+  `y'`是经过激活函数的输出，所以在0-1之间。可见普通的交叉熵对于正样本而言，输出概率越大损失越小。对于负样本而言，输出概率越小则损失越小。此时的损失函数在大量简单样本的迭代过程中比较缓慢且可能无法优化至最优。那么Focal loss是怎么改进的呢？
+  ![](https://images2018.cnblogs.com/blog/1055519/201808/1055519-20180818174822290-765890427.png)
+  首先在原基础上加了一个因子，其中gamma>0减少易分类样本的损失，更关注于困难、错分的样本。
+  例如gamma为2，对于正类样本而言，预测结果为0.95肯定是简单样本，所以（1-0.95）的gamma次方就会很小，这时损失函数值就变得更小。而预测概率为0.3的样本其损失相对很大。对于负类样本而言同样，预测0.1的结果应当远比预测0.7的样本损失值要小得多。这样减少了简单样本的影响，大量预测概率很小的样本叠加起来后的效应才可能比较有效。
+  此外，加入平衡因子alpha，用来平衡正负样本本身的比例不均：alpha取0.25，即正样本要比负样本占比小 
+  ![](https://images2018.cnblogs.com/blog/1055519/201808/1055519-20180818174944824-933422059.png)
 
 ## Gradient Vanishing & Gradient Exploding
 
