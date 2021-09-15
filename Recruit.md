@@ -247,7 +247,7 @@
   - 投递
     - [360 - 推荐算法工程师 - 二面完成](https://app.mokahr.com/campus_apply/360campus/26419#/job/841f11f1-35e2-4e62-be4c-24af38073f4a)
     - [招银网络科技 - 软件开发工程师 - 待性格测试](https://cmbnt.cmbchina.com/pages/recruit/position_detail.html?id=7857D761698648EC84B9577ACE4D1245)
-    - [快手 - 推荐算法工程师 - 一面完成](https://campus.kuaishou.cn/#/campus/job-info/1938)
+    - [[Done] 快手 - 推荐算法工程师 - 一面未通过](https://campus.kuaishou.cn/#/campus/job-info/1938)
   - 面试
     - 阿里巴巴 - 笔试
 - 08.22
