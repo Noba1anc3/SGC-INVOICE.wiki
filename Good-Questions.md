@@ -46,6 +46,21 @@ n && n-1 == 0: n为2的倍数
     - select & poll:  老李去火车站买票，委托黄牛（内核中），然后每隔6小时**电话黄牛询问**，黄牛三天内买到票，然后老李去火车站交钱领票。 
     - epoll:  老李去火车站买票，委托黄牛，黄牛买到后**通知老李去领**，然后老李去火车站交钱领票。 
 
+# Computer Network
+
+## cookie & session
+
+- cookie数据存放在客户的浏览器上，session数据放在服务器上
+- session id是存放在client的cookie 
+- 客户端每次请求服务器的时候会发送当前会话的session_id，服务器根据当前session_id判断相应的用户数据标志
+- cookie不是很安全，别人可以分析存放在本地的COOKIE并进行COOKIE欺骗。考虑到安全应当使用session
+- 设置cookie时间可以使cookie过期。但是使用session-destory()，我们将销毁会话
+- session会在一定时间内保存在服务器上。当访问增多，会比较占用服务器的性能时，应当使用cookie
+
+## Ping
+
+跨过传输层，使用网络层的ICMP
+
 # Machine Learning
 
 ## LDA
