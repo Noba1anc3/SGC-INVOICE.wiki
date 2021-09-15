@@ -54,6 +54,7 @@
     - **tubi** - 宣讲 (21:00 - 22:00)
 - 09.15
   - 投递
+    - [Sony - AI Application Engineer](https://www.nowcoder.com/careers/SonyInfo/74376)
     - [浙江泰隆商业银行](https://mp.weixin.qq.com/s/k6jWA03orw2tVfmnM1Du5A)
       - [IT"菁英"人才](https://zjtlcb.zhiye.com/zpdetail/230446500)
     - [趋势科技 - Python软件开发工程师](https://trendmicro.zhiye.com/zpdetail/190338140)
