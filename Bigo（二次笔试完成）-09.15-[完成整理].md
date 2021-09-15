@@ -66,7 +66,7 @@ BIGO致力于连接美好世界，传递快乐生活，成为影响10亿人生�
 
 
 
-## 笔试
+### 笔试
 
 - 给出前序与后序的顺序，求中序
 
@@ -157,6 +157,101 @@ BIGO致力于连接美好世界，传递快乐生活，成为影响10亿人生�
 
     ![](https://img-blog.csdn.net/20170813154717429?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvbTBfMzc0NzcxNzU=/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
 
-    
+### 二次笔试
 
-  
+#### 选择填空
+
+- 假定p是具有int类型的指针变量，则给p赋值的正确语句为B
+
+  A. p=new int; B. p=new int*; C. p=new int**; D. p=new int[10]; 
+
+  - A 得到一个变量的地址。
+  - B 得到一个指针变量的地址 ，这正好是一个指向指针的变量。
+  - C 不知道是什么意思了。
+  - D 得到一个指向一个数组的指针；
+
+- 32位系统中 unsigned int a = 1, a*-2 = ? 4294967294
+
+  a*-2 = -2
+
+  -2的无符号数，即其补码为2在符号位设置1，取反码后+1
+
+  如5位即为：10010 => 11101 => 11110
+
+  那么32位系统即为2*32 - 2 = 4294967294
+
+- telnet协议是TCP/IP协议家族中的一员，是Internet远程登陆服务的标准协议和主要方式 
+- cookie & session
+  - cookie数据存放在客户的浏览器上，session数据放在服务器上
+  - session id是存放在client的cookie 
+  - 客户端每次请求服务器的时候会发送当前会话的session_id，服务器根据当前session_id判断相应的用户数据标志
+  - cookie不是很安全，别人可以分析存放在本地的COOKIE并进行COOKIE欺骗。考虑到安全应当使用session
+  - 设置cookie时间可以使cookie过期。但是使用session-destory()，我们将销毁会话
+  - session会在一定时间内保存在服务器上。当访问增多，会比较占用服务器的性能时，应当使用cookie
+
+- ping跨过传输层，使用网络层的ICMP
+  - ICMP用于在IP主机、路由器之间传递控制消息。
+  - 控制消息是指网络通不通、主机是否可达、路由是否可用等网络本身的消息。
+  - 这些控制消息虽然并不传输用户数据，但是对于用户数据的传递起着重要的作用 
+
+- 私有IP范围
+  - 10.0.0.0 - 10.255.255.255 
+  - 172.16.0.0 - 172.31.255.555
+  - 192.168.0.0 - 192.168.255.255 
+
+- 插入排序
+
+  - 将待排序的记录Ri，插入到已排好序的记录表R1, R2 ,…., Ri-1中，得到一个新的、记录数增加1的有序表。 直到所有的记录都插入完为止
+  - 现实生活中的排序
+
+- 冒泡排序
+
+  - 每一轮迭代都在进行前后元素比较，把大的放到后面。这样每经过一轮迭代，未排序数组中最大的数“冒泡”到最顶端。
+
+- char b[100] => sizeof(b) = 100
+
+- sizeof(int) = 4
+
+- IPv6有128位
+
+- 有28盏灯，拟公用一个电源，则至少需有4插头的接线板 9 个
+
+  - 4 + 3(n-1) = 28  => n = 9
+
+- 一个字长为6位的有符号二进制数能表示的十进制数值范围是多少
+
+  原码 & 反码：-31 ~ 31
+
+  补码：-32 ~ 31
+
+#### 编程题
+
+- [判断两棵树是否相同](https://github.com/Noba1anc3/Leetcode/blob/master/100%20Same%20Tree.md)
+
+- 一个数如果为偶数则除以2，若为奇数则加1或者减1，求到1为止需要的最少运算次数
+
+  ```c++
+  int recur_cal(int num){
+      if (num <= 1) return 0;
+      if (num % 2 == 0) return recur_cal(num / 2) + 1;
+      return min(recur_cal(num + 1), recur_cal(num - 1)) + 1;
+  }
+  ```
+
+  ```c++
+  int iter_cal(int num){
+      if (num <= 1) return 0;
+      int dp[n+1];
+      memset(dp, 0, sizeof(dp));
+      
+      for (int i = 2; i <= n; i++)
+  		if (i % 2 == 0){
+              dp[i] = dp[i/2] + 1;
+          else{
+              dp[i] = min(dp[(i+1)/2], dp[(i-1)/2]) + 2;
+              
+      return dp[n];
+  }
+  ```
+
+- [求数组左上角到右下角可以获得的最大收益](https://github.com/Noba1anc3/Leetcode/blob/master/%E5%89%91%E6%8C%87offer-47%20Maximum%20Value%20of%20Presents.md)
