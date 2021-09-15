@@ -1,8 +1,8 @@
+# Finished
+
+amazon笔试
+
 # Data Structure
-
-## Math
-
-- [**去哪网 - 笔试** - 求利用数组中数字能组成的最大的能被3整除的数](https://github.com/Noba1anc3/Leetcode/blob/master/Max%20Num%20Divide%20by%203.md)
 
 ## Hash
 
@@ -12,6 +12,7 @@
 
 - [**顺丰科技 - 笔试** - 旅游购物](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/%E9%A1%BA%E4%B8%B0%E7%A7%91%E6%8A%80%EF%BC%88%E4%B8%80%E9%9D%A2%E5%AE%8C%E6%88%90%EF%BC%89-09.13-%5B%E5%AE%8C%E6%88%90%E6%95%B4%E7%90%86%5D)
 - [**美团 - 一面** - LC.23 - 合并K个有序链表](https://github.com/Noba1anc3/Leetcode/blob/master/023%20Merge%20K%20Sorted%20Lists.md)
+- [**Amazon - 笔试** - 求A字符串中有多少个B字符串](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/Amazon)
 
 ## String
 - [**Bole Games - 一面** - 字符串的最大子序列](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/Bole-Games-%EF%BC%88%E4%B8%80%E9%9D%A2%E5%AE%8C%E6%88%90%EF%BC%89-09.13-%5B%E5%AE%8C%E6%88%90%E6%95%B4%E7%90%86%5D)
@@ -20,6 +21,10 @@
 ## Linked-List
 
 - [**美团 - 一面** - LC.23 - 合并K个有序链表](https://github.com/Noba1anc3/Leetcode/blob/master/023%20Merge%20K%20Sorted%20Lists.md)
+
+## Union-Find Set
+
+- [**Amazon - 笔试** - 小朋友组队](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/Amazon)
 
 ## Tree
 
@@ -32,6 +37,10 @@
 - [**Bole Games - 笔试** - Dijkstra](https://github.com/Noba1anc3/Leetcode/blob/master/Graph%20-%20Dijkstra.md)
 
 # Algorithm
+
+## Math
+
+- [**去哪网 - 笔试** - 求利用数组中数字能组成的最大的能被3整除的数](https://github.com/Noba1anc3/Leetcode/blob/master/Max%20Num%20Divide%20by%203.md)
 
 ## BFS
 
