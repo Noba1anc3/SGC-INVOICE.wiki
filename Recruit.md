@@ -54,6 +54,9 @@
     - **tubi** - 宣讲 (21:00 - 22:00)
 - 09.15
   - 投递
+    - [Schlumberger](https://mp.weixin.qq.com/s/jSkFfLjnRNVOHVCPcArWVQ)
+      - [Software Engineer](http://campus.51job.com/Schlumberger/fuli.html)
+      - Data Scientist
     - [Sony - AI Application Engineer](https://www.nowcoder.com/careers/SonyInfo/74376)
     - [浙江泰隆商业银行](https://mp.weixin.qq.com/s/k6jWA03orw2tVfmnM1Du5A)
       - [IT"菁英"人才](https://zjtlcb.zhiye.com/zpdetail/230446500)
