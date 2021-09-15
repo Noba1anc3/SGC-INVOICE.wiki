@@ -10,10 +10,10 @@
 
 # 意向书
 
-- **百度 - 提前批 - 搜索架构部 - 搜索架构工程师**
-- **京东 - 提前批 - 零售 - 广告 - 算法工程 - 算法工程师**
-- **字节跳动 - 提前批 - 搜索-推荐 - TikTok - 搜索算法工程师**
-- **中国科学院空天信息创新研究院 - 苏州 - 地理空间信息系统研究室 - 人工智能技术研究**
+- [**百度 - 提前批 - 搜索架构部 - 搜索架构工程师**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
+- [**京东 - 提前批 - 零售 - 广告 - 算法工程 - 算法工程师**](http://campus.jd.com/api/wx/position/index?type=present&emplErp=C4K9#/details?id=1629&type=present)
+- [**字节跳动 - 提前批 - 搜索-推荐 - TikTok - 搜索算法工程师**]()
+- [**中国科学院空天信息创新研究院 - 苏州 - 地理空间信息系统研究室 - 人工智能技术研究**](https://zhaopin.aircas.ac.cn/system/userInfo/myDeliveryDetail?id=syygw4)
 
 # 快 投 啊
 - 工行
