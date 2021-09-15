@@ -94,11 +94,13 @@ n && n-1 == 0: n为2的倍数
   - 需要各维度指标在相同的刻度级别
 - 曼哈顿距离  Manhattan Distance
 - 明可夫斯基距离  Minkowski Distance
+
   ![](https://img-blog.csdn.net/20170411192555236)
   - p = 1时：曼哈顿距离
   - p = 2时：欧几里得距离
   - p = n时：切比雪夫距离  Chebyshev Distance
 - 余弦相似度  Cosine Similarity
+
   ![](https://www.zhihu.com/equation?tex=cos%28%5Ctheta%29+%3D+%5Cfrac%7B%5Csum_%7Bk%3D1%7D%5E%7Bn%7D%7Bx_%7B1k%7D%7Dx_%7B2k%7D%7D%7B%5Csqrt%7B%5Csum_%7Bk%3D1%7D%5E%7Bn%7D%7Bx_%7B1k%7D%7D%5E2%7D%5Csqrt%7B%5Csum_%7Bk%3D1%7D%5E%7Bn%7D%7Bx_%7B2k%7D%7D%5E2%7D%7D)
   - 比起距离，更在意方向上的差异
 - Jaccard Similarity
@@ -106,6 +108,7 @@ n && n-1 == 0: n为2的倍数
 - 皮尔森相关系数  Pearson  Correlation Coefficient
   - 衡量用户相似性
   - 找到共同评分过的项目集
+
     ![](https://www.zhihu.com/equation?tex=sim%28x_1%2Cx_2%29+%3D+%5Cfrac%7B%5Csum_%7Bk%3D1%7D%5E%7Bn%7D%7B%28x_%7B1k%7D+-+%5Cbar%7Bx_1%7D%29%7D%28x_%7B2k%7D+-+%5Cbar%7Bx_2%7D%29%7D%7B%5Csqrt%7B%5Csum_%7Bk%3D1%7D%5E%7Bn%7D%7B%28x_%7B1k%7D+-+%5Cbar%7Bx_1%7D%29%7D%5E2%7D%5Csqrt%7B%5Csum_%7Bk%3D1%7D%5E%7Bn%7D%7B%28x_%7B2k%7D+-+%5Cbar%7Bx_2%7D%29%7D%5E2%7D%7D)
   -  在计算夹角余弦之前将两个向量**减去各个样本的平均值**, 是**余弦相似度在维度缺失上面的一种改进方法**。 
 - KL散度  Kullback-Leibler Divergence
