@@ -262,3 +262,35 @@ public:
   - 以后去学引擎，修改引擎，
   - 学习sdk的接入去，了解平台相关 android & ios（java，oc）  coco2dx，unity3d跨平台
 
+### 二面
+
+#### 代码能力
+
+一次遍历实现以下功能
+
+```python
+def func(str)
+    str = str.replace("\r\n","\n")
+    return str.split("\n")
+```
+
+```python
+def func(str):
+    rsp = list()
+    while str.find("\n") >= 0:
+        split_str = str[:str.find("\n")]
+        if split_str[-1] == "\r":
+            split_str = split_str[:-1]
+        rsp.append(split_str)
+        str = str[str.find("\n") + 1:]
+    rsp.append(str)
+    return rsp
+```
+
+
+
+技术成长  学习时间，学习方式
+
+技术栈 lua c++
+
+新人培养计划
