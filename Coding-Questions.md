@@ -40,6 +40,7 @@ amazon笔试
 
 ## Math
 
+- [**Amazon - 笔试** - 拔草](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/Amazon)
 - [**去哪网 - 笔试** - 求利用数组中数字能组成的最大的能被3整除的数](https://github.com/Noba1anc3/Leetcode/blob/master/Max%20Num%20Divide%20by%203.md)
 
 ## BFS
