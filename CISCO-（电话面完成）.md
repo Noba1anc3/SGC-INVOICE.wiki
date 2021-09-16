@@ -63,10 +63,29 @@
 
 #### 代码能力
 
-- 给出一个字符串，怎样找到第一个只出现一次的字符
-  - 字符 到 出现次数与第一次出现位置的pair的映射
-- 一次能上一个台阶或两个台阶，如何计算上n阶台阶的方法数
-  - DP
+- [给出一个字符串，怎样找到第一个只出现一次的字符](https://github.com/Noba1anc3/Leetcode/blob/master/Find%20First%20One%20Occurence%20Char%20in%20String.md)
+
+  ```c++
+  int get_minIdx(string s){
+      unordered_map<char, pair<int, bool>> M;
+      for (int i = 0; i < s.size(); i++)
+          if (M.count(s[i]))
+              M[s[i]].second = false;
+          else
+              M[s[i]] = make_pair(i, true);
+  
+      int minIdx = INT_MAX;
+      unordered_map<char, pair<int, bool>>::iterator it;
+      
+      for (it = M.begin(); it != M.end(); it++)
+          if ((*it).second.second)
+              minIdx = min(minIdx, (*it).second.first);
+      
+      return minIdx;
+  }
+  ```
+
+- [一次能上一个台阶或两个台阶，如何计算上n阶台阶的方法数](https://github.com/Noba1anc3/Leetcode/blob/master/070%20Climbing%20Stairs.md)
 
 #### 智力题
 
@@ -80,4 +99,130 @@
 - 已知一圈蚊香能烧1个小时，用2圈蚊香如何判断烧了15分钟
   - 第一圈蚊香两头同时点燃，第二圈蚊香也同时点燃一头。
   - 第一圈蚊香烧完后，马上点燃第二圈蚊香的另一头，同时计时。
-  - 当第二圈蚊香烧完时，就是15分钟。　　
+  - 当第二圈蚊香烧完时，就是15分钟。
+
+### 二面
+
+#### 代码能力
+
+- [字符串中两字符之间的最短距离](https://github.com/Noba1anc3/Leetcode/blob/master/Min%20DIst%20of%20Chars%20in%20String.md)
+- [LC 212](https://leetcode-cn.com/problems/word-search-ii/)
+
+#### 提问环节
+
+- 产品
+  - WebEx音视频会议（1-1，多人会议）
+  - 加入一些新功能：投票，聊天，控制
+  - 目前有150-200人的团队
+- 工作
+  - iOS & mac端开发
+  - 偏向UI
+  - 平台层（UI层）：视图及用户交互
+    - iOS : Swift
+    - Android : KT
+  - 业务层：common_head, service 用c++
+- 学习方法
+  - 由于苹果闭源的原因，iOS开发不太容易（API，SDK）
+  - 可以看stanford的公开课，iOS开发的书
+  - 工作中学习的速度是最快的，修复UI的Bug，比如button不对，能看出生命周期
+  - 先去学习UI Bug，再来学习业务逻辑
+  - 平时会有demo分享，知识分享
+
+### 三面
+
+#### 计算机网络
+
+- TCP和UDP的区别
+- TCP为什么要四次握手断开
+- DHCP是什么
+- VLAN是什么
+- 域名解析的过程
+
+#### 操作系统
+
+- 栈和堆的区别
+- malloc和new的区别
+- 进程和线程的区别
+- 线程地址空间
+- 线程通信的方法
+- 怎样保证数据一致性
+- 有哪两种锁
+
+#### 语言特性
+
+- 虚函数是什么
+- 多态是什么
+- 纯虚函数是什么
+- 指针和引用的区别是什么
+- 结构和类的区别是什么
+- 左值 & 右值
+- vector动态变化发生在什么时候
+- 增删元素时vector和list谁的效率更高
+- 重载是什么
+- 了解设计模式吗
+  - 单例模式
+  - 工厂模式
+- 内联函数是什么
+
+#### 代码能力
+
+- 链表中数字出现的个数
+
+  ```c++
+  int get_num_occurence(ListNode* LN, int num){
+      int occurence = 0;
+      while (LN != nullptr){
+          if (LN->val == num)
+              occurence++;
+          LN = LN->next;
+      }
+      return occurence;
+  }
+  ```
+
+  
+
+### 四面
+
+#### 语言特性
+
+- 实现一个拷贝构造函数
+- 智能指针是什么
+- 有一个父类和一个派生类，父类生成一个对象，派生类生成一个对象，把派生类的对象赋值给父类对象，执行的是父类还是子类的虚函数
+
+#### 代码能力
+
+- [合并两个链表](https://github.com/Noba1anc3/Leetcode/blob/master/021%20Merge%20Two%20Sorted%20Lists.md)
+
+- [求二叉树所有的最右边结点]()
+
+  ```c++
+  vector<char> getRightSequence(TreeNode* T){
+      queue<pair<TreeNode*, int>> Q;
+      int level = 0;
+      vector<char> right_seq;
+      Q.push(make_pair(T, level));
+  
+      while (!Q.empty()){
+          TreeNode* TN = Q.front().first;
+          level = Q.front().second;
+          Q.pop();
+          
+          if (TN->left) Q.push(make_pair(TN->left, level+1));
+          if (TN->right) Q.push(make_pair(TN->right, level+1));
+          
+          if (Q.empty() || (!Q.empty() && Q.top().second > level))
+              right_seq.push_back(TN->val);
+      }
+  
+      return right_seq;
+  }
+  ```
+
+#### 提问环节
+
+- 前两年主要做UI，不涉及底层逻辑
+- 后面会涉及底层更多，业务和协议相关
+- 用Swift写UI
+- 用C++写底层
+- 苹果：UI Kit
