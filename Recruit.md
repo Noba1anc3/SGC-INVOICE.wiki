@@ -69,12 +69,12 @@ docbank
     - 拼多多 - 测评
     - 海康威视 - 测评
     - 顺丰 - 二面 (14:00 - 14:30)
-    - **CISCO - 二三四面 (15:00 - 17:30)** wdnmd？？？
-    - [**Zoom - 笔试 (17:00 - 18:20)** (可延后)](https://exam.nowcoder.com/cts/17157519/summary?id=6BDC5E54583598CB)
+    - **CISCO - 二三四面 (15:00 - 17:30)**
+    - **Zoom - 笔试 (17:00 - 18:20)** (延后)
     - VMWare - 宣讲会 (18:00)
-    - CISCO - 笔试 (19:00 - 21:00) (可不参加)
+    - CISCO - 笔试 (19:00 - 21:00) (无需参加)
     - TME - 笔试 (19:00 - 20:40) (放弃)
-    - **Garena - 笔试 (19:00 - 21:00)** (二选一)
+    - **Garena - 笔试 (19:00 - 21:00)**
     - **tubi** - 宣讲 (21:00 - 22:00)
 - 09.15
   - 投递
@@ -89,8 +89,8 @@ docbank
     - [Sony - AI Application Engineer](https://www.nowcoder.com/careers/SonyInfo/74376)
     - [浙江泰隆商业银行](https://mp.weixin.qq.com/s/k6jWA03orw2tVfmnM1Du5A)
       - [IT"菁英"人才](https://zjtlcb.zhiye.com/zpdetail/230446500)
-    - [趋势科技 - Python软件开发工程师](https://trendmicro.zhiye.com/zpdetail/190338140)
-    - 海康威视
+    - [趋势科技 - Python软件开发工程师 - 待笔试](https://trendmicro.zhiye.com/zpdetail/190338140)
+    - 海康威视 - 测评完成
       - [AI算法工程师-研究院](https://campushr.hikvision.com/JobDetails.html?id=5951e3481b4148f7a9e18173079aedd9&type=2)
       - [应用软件开发工程师-C\C++\C#](https://campushr.hikvision.com/JobDetails.html?id=4a8f92a763ba426faad291568deccc86&type=2)
   - 面试
@@ -100,7 +100,7 @@ docbank
     - **中国科学院空天信息创新研究院 - 苏州 - 地理空间信息系统研究室 - 人工智能技术研究**
 - 09.14
   - 投递
-    - [拼多多](https://mp.weixin.qq.com/s/AasZ8Qe0fGGVuJzSH-M_vA)
+    - [拼多多 - 待笔试](https://mp.weixin.qq.com/s/AasZ8Qe0fGGVuJzSH-M_vA)
       - [算法工程师](https://careers.pinduoduo.com/campus/grad/detail?positionId=5b857121-05f7-47d0-81aa-2fc41a37d1f7)
       - [服务端开发工程师](https://careers.pinduoduo.com/campus/grad/detail?positionId=801718f8-7c7b-4b5d-9e42-42b4a63c3d72)
   - 面试
