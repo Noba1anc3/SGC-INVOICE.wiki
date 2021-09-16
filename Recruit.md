@@ -66,14 +66,14 @@ docbank
     - 招银网络科技 - 测评
     - 拼多多 - 测评
     - 海康威视 - 测评
-    - 顺丰 - 二面 (14:00 - 14:30)
+    - 顺丰 - 二面
     - CISCO - 二三四面
     - Zoom - 笔试 (延后)
-    - VMWare - 宣讲会 (18:00)
+    - VMWare - 宣讲会
     - CISCO - 笔试 (无需参加)
     - TME - 笔试 (放弃)
     - Garena - 笔试
-    - tubi - 宣讲 (21:00 - 22:00)
+    - tubi - 宣讲
 - 09.15
   - 投递
     - [上海船舶研究设计院](https://mp.weixin.qq.com/s/7pNofwqyEXDGYSwaUj2xLw)
@@ -239,7 +239,7 @@ docbank
 - 08.29
   - 投递
     - [[Done] TME - 软件开发 - 后台开发 - 放弃笔试](https://join.tencentmusic.com/campus/post-details?id=11707)
-    - [Garena - 游戏服务器开发工程师 - 待笔试](https://app.mokahr.com/campus_apply/garena/38200#/job/ec769904-6034-4230-b392-9583a5097433)
+    - [Garena - 游戏服务器开发工程师 - 笔试完成](https://app.mokahr.com/campus_apply/garena/38200#/job/ec769904-6034-4230-b392-9583a5097433)
   - 面试
     - 360 - 笔试
 - 08.28
@@ -295,7 +295,7 @@ docbank
     - 网易 - 笔试
 - 08.20
   - 投递
-    - [**CISCO - 待二三四面**](https://2022.yingjiesheng.com/cisco/)
+    - [**CISCO - 二轮技术面完成**](https://2022.yingjiesheng.com/cisco/)
       - iOS工程师 - 上海 - 待二三四面
       - 机器学习软件工程师 - 苏州
       - C/C++工程师 - 上海
