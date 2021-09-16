@@ -54,6 +54,9 @@ bigo二次笔试
 - [**Amazon - 笔试** - 拔草](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/Amazon)
 - [**去哪网 - 笔试** - 求利用数组中数字能组成的最大的能被3整除的数](https://github.com/Noba1anc3/Leetcode/blob/master/Max%20Num%20Divide%20by%203.md)
 
+## Sort
+
+- [**Garena - 笔试** - LC.56 - 合并区间](https://github.com/Noba1anc3/Leetcode/blob/master/056%20Merge%20Intervals.md)
 ## BFS
 
 - [**Bole Games - 笔试** - 求出矩阵中离每个1最近的0有多远](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/Bole-Games#%E7%AC%94%E8%AF%95)
