@@ -51,16 +51,18 @@ docbank
 - 09.22
   - 面试
     - 拼多多 - 笔试 (15:00 - 17:00)
-    - 趋势科技 - 笔试
+    - 趋势科技 - 笔试 (19:00 - 20:40)
 - 09.19
   - 面试
     - 微软 - 笔试
 - 09.18
   - 面试
+    - Bole Games - 三面 (11:00)
+    - 网易雷火 - 笔试 (14:00 - 16:00)
     - VMWare - 笔试 (19:00 - 21:30)
 - 09.17
   - 面试
-    - 虎牙直播 - HR面 (11:30)
+    - 虎牙直播 - HR面
 - 09.16
   - 面试
     - 招银网络科技 - 测评
@@ -253,7 +255,7 @@ docbank
 - 08.27
   - 投递
     - [**[Done] 百度 - 提前批 - 搜索架构工程师 - Offer**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
-    - [**美团 - 北斗 - 到家事业群 - 外卖推荐机器学习算法工程师 - 一面完成**](https://campus.meituan.com/beidou?jobId=3933)
+    - [[Done] 美团 - 北斗 - 到家事业群 - 外卖推荐机器学习算法工程师 - 一面未通过](https://campus.meituan.com/beidou?jobId=3933)
     - [FreeWheel - Software Engineer/Machine Learning Engineer - 笔试完成](http://jobs.freewheel.ourats.com/schoolreq)
     - [博乐科技 - 游戏开发工程师 - 二面完成](https://www.nowcoder.com/careers/bolegame/68408?source=F19A11A3E868A702E234FB4630C042FA90C3E23802041A11FE43516F724EC477&type=neitui&ncsr=)
     - [FunPlus - 服务器开发工程师](https://app.mokahr.com/recommendation-apply/funplus01/24502?sharePageId=197695&recommenderId=787404#/job/889871f4-6142-400b-b28e-1405e7379b2f)
@@ -273,7 +275,7 @@ docbank
     - [[Done] 度小满金融 - 机器学习算法工程师 - 技术体系 - 一面未通过](https://campus.duxiaoman.com/campus_apply/duxiaoman/1482#/job/b38eb656-ec8b-4930-8dbd-11f0fdbcca97)
 - 08.24
   - 投递
-    - [**[Done] Shopee - 新加坡 - 软件工程师：技术平台开发 - 笔试未通过**](https://app.mokahr.com/campus_apply/shopee/2962#/job/fbc10848-979c-4471-8f04-ddc1d309332f)
+    - [[Done] Shopee - 新加坡 - 软件工程师：技术平台开发 - 笔试未通过](https://app.mokahr.com/campus_apply/shopee/2962#/job/fbc10848-979c-4471-8f04-ddc1d309332f)
   - 面试
     - 阿里巴巴 - 面试
 - 08.23
@@ -296,7 +298,7 @@ docbank
 - 08.20
   - 投递
     - [**CISCO - 二轮技术面完成**](https://2022.yingjiesheng.com/cisco/)
-      - iOS工程师 - 上海 - 待二三四面
+      - iOS工程师 - 上海 - 二轮技术面完成
       - 机器学习软件工程师 - 苏州
       - C/C++工程师 - 上海
     - [ARM - Software Engineer (AI) - 笔试完成](https://app.mokahr.com/campus_apply/armchina/884#/job/2f7a71ed-e1fe-45a8-b745-99671fde7532)
@@ -305,7 +307,7 @@ docbank
     - 阿里巴巴 - 测评
 - 08.19
   - 投递
-    - [顺丰科技 - 机器学习工程师 - 待二面](https://campus.sf-express.com/#/postDetail/629)
+    - [顺丰科技 - 机器学习工程师 - 二面完成](https://campus.sf-express.com/#/postDetail/629)
     - [tubi - 机器学习工程师 - reviewing](https://mp.weixin.qq.com/s/eHHwgnGcKG36C_q7ZBj-sA)
     - [**[Done] hulu - Research Software Developer - Machine Learning - 笔试未通过**](https://careers.hulu.com/job/beijing/research-software-developer-machine-learning-2022-campus-graduate/27593/12062912000)
   - 面试
@@ -369,7 +371,7 @@ docbank
     - 猿辅导 - 笔试
 - 07.30
   - 投递
-    - [虎牙 - 机器学习算法工程师 - 待HR面](https://app.mokahr.com/campus_apply/huya/4112#/job/9ad9fec8-eb56-4c90-91db-1be6df6dbdfb)
+    - [虎牙 - 机器学习算法工程师 - 待通知](https://app.mokahr.com/campus_apply/huya/4112#/job/9ad9fec8-eb56-4c90-91db-1be6df6dbdfb)
     - Bigo
       - [推荐算法工程师 - 评估中](https://campus.bigo.sg/campus_apply/bigo/1018/#/job/dd70750b-4462-4a28-b561-2eaf27b427dd)
       - C++研发工程师 - 待笔试
