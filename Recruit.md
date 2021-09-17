@@ -61,6 +61,8 @@ docbank
     - 网易雷火 - 笔试 (14:00 - 16:00)
     - VMWare - 笔试 (19:00 - 21:30)
 - 09.17
+  - 投递
+    - [中国船舶715所 - 智能系统开发 & 软件开发](https://mp.weixin.qq.com/s/5L-X5ocGFTwHHRXq_bHM1Q)
   - 面试
     - 虎牙直播 - HR面
 - 09.16
