@@ -73,7 +73,7 @@ docbank
     - 小红书 - 笔试 (10:00) (放弃)
     - Bole Games - 三面
     - 网易雷火 - 笔试
-    - **VMWare - 笔试 (19:00 - 21:30)**
+    - VMWare - 笔试
 - 09.17
   - 投递
     - [中国船舶715所 - 智能系统开发 & 软件开发](https://mp.weixin.qq.com/s/5L-X5ocGFTwHHRXq_bHM1Q)
@@ -305,7 +305,7 @@ docbank
 - 08.22
   - 投递
     - [花旗银行 - 花旗企业投资银行技术部 - 软件开发 - 放弃笔试](https://m.nowcoder.com/careers/CSTC2021/68204/job/detail?headNav=www&jobId=62099)
-    - [VMWare - Software Developer - Under Review](https://vmware.wd1.myworkdayjobs.com/en-US/VMware/job/XMLNAME-2022-New-Grads---Software-Developer---beijing_R2117185)
+    - [VMWare - Software Developer - 笔试完成](https://vmware.wd1.myworkdayjobs.com/en-US/VMware/job/XMLNAME-2022-New-Grads---Software-Developer---beijing_R2117185)
 - 08.21
   - 投递
     - [**PayPal - Data Scientist & Software Engineer**](https://www.nowcoder.com/careers/paypal/68590)
