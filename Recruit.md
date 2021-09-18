@@ -115,7 +115,7 @@ docbank
       - [Software Engineer](http://campus.51job.com/Schlumberger/fuli.html)
       - Data Scientist
     - [Sony - AI Application Engineer](https://www.nowcoder.com/careers/SonyInfo/74376)
-    - [浙江泰隆商业银行](https://mp.weixin.qq.com/s/k6jWA03orw2tVfmnM1Du5A)
+    - [**浙江泰隆商业银行**](https://mp.weixin.qq.com/s/k6jWA03orw2tVfmnM1Du5A)
       - [IT"菁英"人才](https://zjtlcb.zhiye.com/zpdetail/230446500)
     - [趋势科技 - Python软件开发工程师 - 待笔试](https://trendmicro.zhiye.com/zpdetail/190338140)
     - 海康威视 - 测评完成
@@ -158,10 +158,12 @@ docbank
       - 算法与系统建模工程师
       - 人工智能工程师
     - [**中国联通**](https://mp.weixin.qq.com/s/FwgX_V1WO8aEygN36IKgeA)
-      - [中国联通北京市分公司 - 管理培训生](https://xiaoyuan.zhaopin.com/job/CC000822795J00101207443)
-      - [中国联通上海市分公司 - 人工智能研发工程师](https://xiaoyuan.zhaopin.com/job/CC000822795J00101207413)
-      - [中国联通北京市分公司 - AI研发运营](https://xiaoyuan.zhaopin.com/job/CC000822795J00101207429)
-      - [中国联通上海市分公司 - 研发工程师](https://xiaoyuan.zhaopin.com/job/CC000822795J00101207417)
+      - 中国联通北京市分公司
+        - [管理培训生](https://xiaoyuan.zhaopin.com/job/CC000822795J00101207443)
+        - [AI研发运营](https://xiaoyuan.zhaopin.com/job/CC000822795J00101207429)
+      - 中国联通上海市分公司 - 待一面 
+        - [ - 人工智能研发工程师](https://xiaoyuan.zhaopin.com/job/CC000822795J00101207413)
+        - [中国联通上海市分公司 - 研发工程师](https://xiaoyuan.zhaopin.com/job/CC000822795J00101207417)
   - 面试
     - 爱奇艺 - 二面
     - 网易互娱 - 笔试
