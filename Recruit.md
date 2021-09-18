@@ -318,7 +318,7 @@ docbank
       - 机器学习软件工程师 - 苏州
       - C/C++工程师 - 上海
     - [ARM - Software Engineer (AI) - 笔试完成](https://app.mokahr.com/campus_apply/armchina/884#/job/2f7a71ed-e1fe-45a8-b745-99671fde7532)
-    - [**Amazon - Software Dev Engineer - 笔试完成**](https://www.amazon.jobs/zh/jobs/1645046/software-dev-engineer-2021-2022-campus-hire-beijing)
+    - [[Done] Amazon - Software Dev Engineer - 笔试未通过](https://www.amazon.jobs/zh/jobs/1645046/software-dev-engineer-2021-2022-campus-hire-beijing)
   - 面试
     - 阿里巴巴 - 测评
 - 08.19
