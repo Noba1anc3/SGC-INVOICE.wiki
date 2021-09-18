@@ -54,8 +54,10 @@ docbank
 - 09.24
   - 面试
     - 顺丰 - 三面 (17:30)
+    - 华为 - 中央软件院 (09.22 - 09.24)
 - 09.22
   - 面试
+    - Bole Games - HR面 ()
     - 拼多多 - 笔试 (15:00 - 17:00)
     - 趋势科技 - 笔试 (19:00 - 20:40)
     - EA - 笔试 (19:00 - 21:00)
@@ -242,7 +244,7 @@ docbank
     - Citigroup Services and Technology - 笔试
 - 08.30
   - 投递
-    - [EA - 游戏开发工程师 - 上海](https://nowpick.nowcoder.com/w/company-project?projectId=19&recruitType=1)
+    - [EA - 游戏开发工程师 - 上海 - 待笔试](https://nowpick.nowcoder.com/w/company-project?projectId=19&recruitType=1)
     - **小米**
       - [**未来星 - 推荐算法研究员 - 互联网业务 - 笔试完成**](https://app.mokahr.com/campus_apply/xiaomi/286#/job/4a776fe9-9ff5-4a2f-ba36-cef3ecbdf688)
       - [**提前批 - 搜索与推荐算法工程师 & 多模态算法工程师 - 笔试完成**](https://app.mokahr.com/campus_apply/xiaomi/286#/job/a6835e13-87a2-4c79-9996-7858cdd48214)
@@ -268,7 +270,7 @@ docbank
     - [**[Done] 百度 - 提前批 - 搜索架构工程师 - Offer**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
     - [[Done] 美团 - 北斗 - 到家事业群 - 外卖推荐机器学习算法工程师 - 一面未通过](https://campus.meituan.com/beidou?jobId=3933)
     - [FreeWheel - Software Engineer/Machine Learning Engineer - 笔试完成](http://jobs.freewheel.ourats.com/schoolreq)
-    - [博乐科技 - 游戏开发工程师 - 二面完成](https://www.nowcoder.com/careers/bolegame/68408?source=F19A11A3E868A702E234FB4630C042FA90C3E23802041A11FE43516F724EC477&type=neitui&ncsr=)
+    - [Bole Games - 游戏开发工程师 - 待HR面](https://www.nowcoder.com/careers/bolegame/68408?source=F19A11A3E868A702E234FB4630C042FA90C3E23802041A11FE43516F724EC477&type=neitui&ncsr=)
     - [FunPlus - 服务器开发工程师](https://app.mokahr.com/recommendation-apply/funplus01/24502?sharePageId=197695&recommenderId=787404#/job/889871f4-6142-400b-b28e-1405e7379b2f)
     - [小红书 - 算法工程师 & 引擎开发工程师 - 放弃笔试](https://job.xiaohongshu.com/jobs/3954/campus)
     - [携程 - 提前批 - 算法工程师 - 搜索推荐方向 - 笔试完成](https://campus.ctrip.com/#/job/dac2bbed-f001-4735-82b7-9e84507fc852)
@@ -291,7 +293,7 @@ docbank
     - 阿里巴巴 - 面试
 - 08.23
   - 投递
-    - [360 - 推荐算法工程师 - 二面完成](https://app.mokahr.com/campus_apply/360campus/26419#/job/841f11f1-35e2-4e62-be4c-24af38073f4a)
+    - [360 - 推荐算法工程师 - 待三面](https://app.mokahr.com/campus_apply/360campus/26419#/job/841f11f1-35e2-4e62-be4c-24af38073f4a)
     - [招银网络科技 - 软件开发工程师 - 待性格测试](https://cmbnt.cmbchina.com/pages/recruit/position_detail.html?id=7857D761698648EC84B9577ACE4D1245)
     - [[Done] 快手 - 推荐算法工程师 - 一面未通过](https://campus.kuaishou.cn/#/campus/job-info/1938)
   - 面试
@@ -390,7 +392,7 @@ docbank
     - 网易游戏 - 互娱 - 笔试完成
       - [AI算法工程师](https://game.campus.163.com/position-detail/406)
       - 游戏研发工程师
-    - [网易游戏 - 雷火 - 人工智能算法工程师（用户画像） - 待筛选](https://campus.163.com/app/detail/index?id=1363&projectId=38)
+    - [网易游戏 - 雷火 - 人工智能算法工程师（用户画像） - 笔试完成](https://campus.163.com/app/detail/index?id=1363&projectId=38)
     - [[Done] Shopee - 提前批 - 算法工程师 - 笔试未通过](https://app.mokahr.com/recommendation-apply/fenbi/1636?sharePageId=64524&recommenderId=279308#/job/c492da4e-7376-46f9-8652-7eafaa5e0fbb)
 - 07.27
   - 面试
