@@ -172,8 +172,8 @@ docbank
         - [管理培训生](https://xiaoyuan.zhaopin.com/job/CC000822795J00101207443)
         - [AI研发运营](https://xiaoyuan.zhaopin.com/job/CC000822795J00101207429)
       - 中国联通上海市分公司 - 待一面 
-        - [ - 人工智能研发工程师](https://xiaoyuan.zhaopin.com/job/CC000822795J00101207413)
-        - [中国联通上海市分公司 - 研发工程师](https://xiaoyuan.zhaopin.com/job/CC000822795J00101207417)
+        - [人工智能研发工程师](https://xiaoyuan.zhaopin.com/job/CC000822795J00101207413)
+        - [研发工程师](https://xiaoyuan.zhaopin.com/job/CC000822795J00101207417)
   - 面试
     - 爱奇艺 - 二面
     - 网易互娱 - 笔试
