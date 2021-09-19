@@ -69,7 +69,7 @@ docbank
     - **微软 - 笔试**
 - 09.19
   - 投递
-    - **招商证券**
+    - [**招商证券**](http://www.hotjob.cn/wt/cms/web/index?brandCode=1#/pc)
       - [招商证券国际有限公司 - 量化分析及交易岗](http://www.hotjob.cn/wt/cms/web/index?brandCode=1#/pd/eyJQb3N0SWQiOjE0NzcyOSwiUmVjcnVpdFR5cGUiOjEsIlJlY3J1aXRUeXBlTmFtZSI6IuW6lOWxiuavleS4mueUnyJ9)
       - [投资银行委员会 - 项目承做岗（ABS方向）](http://www.hotjob.cn/wt/cms/web/index?brandCode=1#/pd/eyJQb3N0SWQiOjE0NzcwMiwiUmVjcnVpdFR5cGUiOjEsIlJlY3J1aXRUeXBlTmFtZSI6IuW6lOWxiuavleS4mueUnyJ9)
       - [投资银行委员会 - 项目承做岗（股权方向）](http://www.hotjob.cn/wt/cms/web/index?brandCode=1#/pd/eyJQb3N0SWQiOjE0NzcwMSwiUmVjcnVpdFR5cGUiOjEsIlJlY3J1aXRUeXBlTmFtZSI6IuW6lOWxiuavleS4mueUnyJ9)
