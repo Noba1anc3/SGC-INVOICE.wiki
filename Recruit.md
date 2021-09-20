@@ -65,6 +65,8 @@ docbank
     - 趋势科技 - 笔试 (19:00 - 20:40)
     - EA - 笔试 (19:00 - 21:00)
 - 09.21
+  - 投递
+    - [**中国建设银行**](http://job1.ccb.com/cn/job/resume.html?planType=XY&orgId=1007477&planId=2021083019240728&planPost=20210831093120926144&secondOrgId=1007477)
   - 面试
     - **微软 - 笔试**
 - 09.20
