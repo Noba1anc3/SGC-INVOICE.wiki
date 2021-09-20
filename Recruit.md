@@ -18,8 +18,6 @@ docbank
 
 百度笔试题（优先队列，LC801）
 
-![](http://r.photo.store.qq.com/psc?/fef49446-40e0-48c4-adcc-654c5015022c/TmEUgtj9EK6.7V8ajmQrEJqsw41KM4K.FyBShrOhikG2rhmal0SE2TQd1rXocwu81SD0HES2Yi3m2IqwWAYAsyUTHwYE8P9waWmu.fKBo04!/r)
-
 # 投递情况
 
 [国企 研究所 银行](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/%E6%8A%95%E9%80%92%E6%83%85%E5%86%B5---%E5%9B%BD%E4%BC%81-%E7%A0%94%E7%A9%B6%E6%89%80-%E9%93%B6%E8%A1%8C)
@@ -43,6 +41,9 @@ docbank
 - 银河证券
 
 # Timeline
+
+![](http://r.photo.store.qq.com/psc?/fef49446-40e0-48c4-adcc-654c5015022c/TmEUgtj9EK6.7V8ajmQrEJqsw41KM4K.FyBShrOhikG2rhmal0SE2TQd1rXocwu81SD0HES2Yi3m2IqwWAYAsyUTHwYE8P9waWmu.fKBo04!/r)
+
 - 10.15
   - 面试
     - tubi - 开放日
