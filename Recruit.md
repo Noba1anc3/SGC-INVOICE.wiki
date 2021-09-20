@@ -18,6 +18,8 @@ docbank
 
 百度笔试题（优先队列，LC801）
 
+![](http://r.photo.store.qq.com/psc?/fef49446-40e0-48c4-adcc-654c5015022c/TmEUgtj9EK6.7V8ajmQrEJqsw41KM4K.FyBShrOhikG2rhmal0SE2TQd1rXocwu81SD0HES2Yi3m2IqwWAYAsyUTHwYE8P9waWmu.fKBo04!/r)
+
 # 投递情况
 
 [国企 研究所 银行](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/%E6%8A%95%E9%80%92%E6%83%85%E5%86%B5---%E5%9B%BD%E4%BC%81-%E7%A0%94%E7%A9%B6%E6%89%80-%E9%93%B6%E8%A1%8C)
@@ -36,10 +38,8 @@ docbank
 - [**中国科学院空天信息创新研究院 - 苏州 - 地理空间信息系统研究室 - 人工智能技术研究**](https://zhaopin.aircas.ac.cn/system/userInfo/myDeliveryDetail?id=syygw4)
 
 # 快 投 啊
-- 工行
 - 建行
 - [中国农业发展银行](http://xyz.51job.com/external/Others/JobsSelect2.aspx?JobID=f1aea636-b580-44de-81d4-1b950cff0a51&CtmID=bc396cdf-b5f4-405a-b3b9-996782248fc1&JobSelectType=1&prd=campus.51job.com&prp=&cd=xyz.51job.com&cp=&ruid=&backurl=)
-- 招商证券
 - 银河证券
 
 # Timeline
