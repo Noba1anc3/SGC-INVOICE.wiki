@@ -64,6 +64,9 @@ docbank
     - 拼多多 - 笔试 (15:00 - 17:00)
     - 趋势科技 - 笔试 (19:00 - 20:40)
     - EA - 笔试 (19:00 - 21:00)
+- 09.21
+  - 面试
+    - **微软 - 笔试**
 - 09.20
   - 投递
     - [航天九院-772所](https://mp.weixin.qq.com/s/2B53uplhdp1gd6wtUtINGg)
@@ -81,7 +84,7 @@ docbank
         - 科技菁英
   - 面试
     - 上海联通 - AI测试
-    - **微软 - 笔试**
+    - 中国商飞 - AI测试
 - 09.19
   - 投递
     - [**招商证券**](http://www.hotjob.cn/wt/cms/web/index?brandCode=1#/pc)
