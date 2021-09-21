@@ -22,6 +22,7 @@ bigo二次笔试
 
 - [**Cisco - 一面** - 字符串中第一个只出现了一次的字符的位置](https://github.com/Noba1anc3/Leetcode/blob/master/Min%20DIst%20of%20Chars%20in%20String.md)
 - [**Cisco - 二面** - 字符串中两字符最短距离](https://github.com/Noba1anc3/Leetcode/blob/master/Min%20DIst%20of%20Chars%20in%20String.md)
+- [**Microsoft - 笔试** - 给定配额将三位数字加到最大](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/Microsoft%EF%BC%88%E4%B8%80%E9%9D%A2%E5%AE%8C%E6%88%90%EF%BC%89-09.21-%5B%E5%AE%8C%E6%88%90%E6%95%B4%E7%90%86%5D)
 - [**Bole Games - 一面** - 字符串的最大子序列](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/Bole-Games-%EF%BC%88%E4%B8%80%E9%9D%A2%E5%AE%8C%E6%88%90%EF%BC%89-09.13-%5B%E5%AE%8C%E6%88%90%E6%95%B4%E7%90%86%5D)
 - [**Bole Games - 二面** - 一次遍历实现两次遍历](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/Bole-Games-%EF%BC%88%E4%BA%8C%E9%9D%A2%E5%AE%8C%E6%88%90%EF%BC%89-09.13-%5B%E5%AE%8C%E6%88%90%E6%95%B4%E7%90%86%5D)
 - [**爱奇艺 - 二面** - 数字转为字符串](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/%E7%88%B1%E5%A5%87%E8%89%BA-%EF%BC%88%E4%BA%8C%E9%9D%A2%E5%AE%8C%E6%88%90%EF%BC%89)
@@ -71,6 +72,7 @@ bigo二次笔试
 
 ## Half-Search
 
+- [**Microsoft - 笔试** - 给出两根木棍，求可以组成最大正方形的边长](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/Microsoft%EF%BC%88%E4%B8%80%E9%9D%A2%E5%AE%8C%E6%88%90%EF%BC%89-09.21-%5B%E5%AE%8C%E6%88%90%E6%95%B4%E7%90%86%5D)
 - [**Alibaba - 笔试** - 最小的K个数](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/Alibaba---%E8%9A%82%E8%9A%81---%E6%94%AF%E4%BB%98%E5%AE%9D%EF%BC%88%E4%B8%80%E9%9D%A2%E5%AE%8C%E6%88%90%EF%BC%89)
 - [**360 - 二面** - LC.4 - 求两个有序数组的中位数](https://github.com/Noba1anc3/Leetcode/blob/master/004%20Median%20of%20Two%20Sorted%20Arrays.md)
 - [**爱奇艺 - 一面** - LC.4 - 求两个有序数组的中位数](https://github.com/Noba1anc3/Leetcode/blob/master/004%20Median%20of%20Two%20Sorted%20Arrays.md)
@@ -95,6 +97,7 @@ bigo二次笔试
 
 ## Greedy
 
+- [**Microsoft - 笔试** - 翻转或置零将和调整到非正的最小代价](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/Microsoft%EF%BC%88%E4%B8%80%E9%9D%A2%E5%AE%8C%E6%88%90%EF%BC%89-09.21-%5B%E5%AE%8C%E6%88%90%E6%95%B4%E7%90%86%5D)
 - [**360 - 笔试** - 老师捞我](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/360-(%E4%BA%8C%E9%9D%A2%E5%AE%8C%E6%88%90)--09.14-%5B%E9%99%A4%E7%AC%94%E8%AF%95%E4%BA%8C%E9%A2%98%E6%95%B4%E7%90%86%E5%AE%8C%E6%88%90%5D)
 - [**爱奇艺 - 一面** - LC.14 - 字符串数组中的最长公共前缀](https://github.com/Noba1anc3/Leetcode/blob/master/014%20Longest%20Common%20Prefix.md)
 
