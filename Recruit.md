@@ -57,7 +57,7 @@ docbank
     - 360 - 三面 (11:10)
 - 09.25
   - 面试
-    - Schulumberger - 电话面 (9:00 - 9:15)
+    - Schlumberger - 电话面 (9:00 - 9:15)
     - intel - 面试 (10:30 Onsite BJ)
 - 09.24
   - 面试
