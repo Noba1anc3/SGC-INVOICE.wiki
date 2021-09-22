@@ -8,11 +8,18 @@ bigo二次笔试
 
 microsoft笔试
 
+拼多多笔试
+
 # Data Structure
 
 ## Hash
 
+- [**拼多多 - 笔试** - 书架找书](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/%E6%8B%BC%E5%A4%9A%E5%A4%9A%EF%BC%88%E7%AC%94%E8%AF%95%E5%AE%8C%E6%88%90%EF%BC%89-09.22-%5B%E5%AE%8C%E6%88%90%E6%95%B4%E7%90%86%5D)
 - [**虎牙直播 - 一面** - LC.706 - 实现一个哈希表](https://github.com/Noba1anc3/Leetcode/blob/master/706%20Design%20HashMap.md)
+
+## Stack
+
+- [**拼多多笔试** - 身高排序](https://github.com/Noba1anc3/Leetcode/blob/master/getRanking.md)
 
 ## Heap
 
@@ -69,6 +76,7 @@ microsoft笔试
 
 ## Backtrack
 
+- [**拼多多 - 笔试** - 从左上角到右下角有几种不重复颜色的走法](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/%E6%8B%BC%E5%A4%9A%E5%A4%9A%EF%BC%88%E7%AC%94%E8%AF%95%E5%AE%8C%E6%88%90%EF%BC%89-09.22-%5B%E5%AE%8C%E6%88%90%E6%95%B4%E7%90%86%5D)
 - [**Bole Games - 笔试** - LC.51 - N皇后](https://github.com/Noba1anc3/Leetcode/blob/master/051%20N-Queens.md)
 - [**网易互娱 - 笔试** - 飞机隔位选座](https://github.com/Noba1anc3/Leetcode/blob/master/Choose%20Seat%20on%20Plane.md)
 
