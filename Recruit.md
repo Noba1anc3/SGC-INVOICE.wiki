@@ -37,6 +37,8 @@ docbank
 
 # 快 投 啊
 - [中国农业发展银行](http://xyz.51job.com/external/Others/JobsSelect2.aspx?JobID=f1aea636-b580-44de-81d4-1b950cff0a51&CtmID=bc396cdf-b5f4-405a-b3b9-996782248fc1&JobSelectType=1&prd=campus.51job.com&prp=&cd=xyz.51job.com&cp=&ruid=&backurl=)
+- 中国银行
+- 中国农业银行简历修改
 - 银河证券
 - 中国石化
 
@@ -53,6 +55,9 @@ docbank
 - 09.27
   - 面试
     - 360 - 三面 (11:10)
+- 09.25
+  - 面试
+    - intel - 面试 (Onsite BJ)
 - 09.24
   - 面试
     - 上海联通 - 一面 (13:00)
