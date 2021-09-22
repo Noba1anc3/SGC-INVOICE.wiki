@@ -19,7 +19,7 @@ microsoft笔试
 
 ## Stack
 
-- [**拼多多笔试** - 身高排序](https://github.com/Noba1anc3/Leetcode/blob/master/getRanking.md)
+- [**拼多多 - 笔试** - 身高排序](https://github.com/Noba1anc3/Leetcode/blob/master/getRanking.md)
 
 ## Heap
 
