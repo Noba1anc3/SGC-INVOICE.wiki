@@ -74,6 +74,7 @@ microsoft笔试
 
 ## Half-Search
 
+- [**忘了什么公司zzz** - LC.300 - 最长上升子序列](https://github.com/Noba1anc3/Leetcode/blob/master/300%20Longest%20Increasing%20Subsequence.md)
 - [**Microsoft - 笔试** - 给出两根木棍，求可以组成最大正方形的边长](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/Microsoft%EF%BC%88%E4%B8%80%E9%9D%A2%E5%AE%8C%E6%88%90%EF%BC%89-09.21-%5B%E5%AE%8C%E6%88%90%E6%95%B4%E7%90%86%5D)
 - [**Alibaba - 笔试** - 最小的K个数](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/Alibaba---%E8%9A%82%E8%9A%81---%E6%94%AF%E4%BB%98%E5%AE%9D%EF%BC%88%E4%B8%80%E9%9D%A2%E5%AE%8C%E6%88%90%EF%BC%89)
 - [**360 - 二面** - LC.4 - 求两个有序数组的中位数](https://github.com/Noba1anc3/Leetcode/blob/master/004%20Median%20of%20Two%20Sorted%20Arrays.md)
