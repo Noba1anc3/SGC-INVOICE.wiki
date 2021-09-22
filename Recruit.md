@@ -57,6 +57,7 @@ docbank
     - 360 - 三面 (11:10)
 - 09.25
   - 面试
+    - Schulumberger - 电话面 (9:00 - 9:15)
     - intel - 面试 (10:30 Onsite BJ)
 - 09.24
   - 面试
@@ -68,7 +69,7 @@ docbank
     - Bole Games - HR面
     - 拼多多 - 笔试
     - 趋势科技 - 笔试 (放弃)
-    - EA - 笔试 (19:00 - 21:00)
+    - EA - 笔试 (无法登陆系统)
 - 09.21
   - 投递
     - [**中国建设银行**](http://job1.ccb.com/cn/job/mycenter/apply.html?planType=XY&orgId=1007477)
