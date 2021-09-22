@@ -60,7 +60,7 @@ docbank
     - 华为 - 中央软件院 (09.22 - 09.24)
 - 09.22
   - 面试
-    - Bole Games - HR面 ()
+    - Bole Games - HR面
     - 拼多多 - 笔试 (15:00 - 17:00)
     - 趋势科技 - 笔试 (19:00 - 20:40)
     - EA - 笔试 (19:00 - 21:00)
@@ -326,7 +326,7 @@ docbank
     - [**[Done] 百度 - 提前批 - 搜索架构工程师 - Offer**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
     - [[Done] 美团 - 北斗 - 到家事业群 - 外卖推荐机器学习算法工程师 - 一面未通过](https://campus.meituan.com/beidou?jobId=3933)
     - [FreeWheel - Software Engineer/Machine Learning Engineer - 笔试完成](http://jobs.freewheel.ourats.com/schoolreq)
-    - [Bole Games - 游戏开发工程师 - 待HR面](https://www.nowcoder.com/careers/bolegame/68408?source=F19A11A3E868A702E234FB4630C042FA90C3E23802041A11FE43516F724EC477&type=neitui&ncsr=)
+    - [Bole Games - 游戏开发工程师 - HR面完成](https://www.nowcoder.com/careers/bolegame/68408?source=F19A11A3E868A702E234FB4630C042FA90C3E23802041A11FE43516F724EC477&type=neitui&ncsr=)
     - [FunPlus - 服务器开发工程师](https://app.mokahr.com/recommendation-apply/funplus01/24502?sharePageId=197695&recommenderId=787404#/job/889871f4-6142-400b-b28e-1405e7379b2f)
     - [小红书 - 算法工程师 & 引擎开发工程师 - 放弃笔试](https://job.xiaohongshu.com/jobs/3954/campus)
     - [携程 - 提前批 - 算法工程师 - 搜索推荐方向 - 笔试完成](https://campus.ctrip.com/#/job/dac2bbed-f001-4735-82b7-9e84507fc852)
