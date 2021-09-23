@@ -64,10 +64,10 @@ docbank
     - intel - 面试 (10:30 Onsite BJ)
 - 09.24
   - 面试
-    - Schlumberger - 电话面 (9:00 - 9:15)
+    - Schlumberger - 电话面 (09:00 - 09:15)
+    - 华为 - 一面 (09:30)
     - 上海联通 - 一面 (13:00)
     - 顺丰 - 三面 (17:30)
-    - 华为 - 中央软件院 (09.22 - 09.24)
 - 09.23
   - 投递
     - [佳期投资](https://mp.weixin.qq.com/s/o-XVGSU0E5jBIGuZAv2M4g)
