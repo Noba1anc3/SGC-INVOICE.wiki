@@ -36,6 +36,7 @@ docbank
 - [**中国科学院空天信息创新研究院 - 苏州 - 地理空间信息系统研究室 - 人工智能技术研究**](https://zhaopin.aircas.ac.cn/system/userInfo/myDeliveryDetail?id=syygw4)
 
 # 快 投 啊
+- 移动
 - 中国银行
 - 中国农业银行简历修改
 - 银河证券
