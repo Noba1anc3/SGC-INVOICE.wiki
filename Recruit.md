@@ -36,7 +36,6 @@ docbank
 - [**中国科学院空天信息创新研究院 - 苏州 - 地理空间信息系统研究室 - 人工智能技术研究**](https://zhaopin.aircas.ac.cn/system/userInfo/myDeliveryDetail?id=syygw4)
 
 # 快 投 啊
-- [中国农业发展银行](http://xyz.51job.com/external/Others/JobsSelect2.aspx?JobID=f1aea636-b580-44de-81d4-1b950cff0a51&CtmID=bc396cdf-b5f4-405a-b3b9-996782248fc1&JobSelectType=1&prd=campus.51job.com&prp=&cd=xyz.51job.com&cp=&ruid=&backurl=)
 - 中国银行
 - 中国农业银行简历修改
 - 银河证券
@@ -69,6 +68,18 @@ docbank
     - 上海联通 - 一面 (13:00)
     - 顺丰 - 三面 (17:30)
     - 华为 - 中央软件院 (09.22 - 09.24)
+- 09.23
+  - 投递
+    - [佳期投资](https://mp.weixin.qq.com/s/o-XVGSU0E5jBIGuZAv2M4g)
+      - 投研与交易团队
+        - 量化策略研究员
+        - 量化策略研究员
+      - 技术团队
+        - 核心系统工程师
+        - 算法开发工程师
+  - 面试
+    - 北京应用物理与计算数学研究所 - 高性能计算中心（晚）
+    - 北京应用物理与计算数学研究所 - 网信中心
 - 09.22
   - 面试
     - Bole Games - HR面
