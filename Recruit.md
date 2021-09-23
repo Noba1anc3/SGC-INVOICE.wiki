@@ -1,22 +1,17 @@
 # reminder
 
-attention
-
-transformer
-
-lstm
-
-怎么打散
-
-term weight
-
-倒排召回
-
-layoutlm
-
-docbank
-
-百度笔试题（优先队列，LC801）
+- attention
+- transformer
+- lstm
+- 怎么打散
+- term weight
+- 倒排召回
+- layoutlm
+- docbank
+- 百度笔试题（优先队列，LC801）
+- arcface
+- vmware笔试题
+- intel笔试题
 
 # 投递情况
 
