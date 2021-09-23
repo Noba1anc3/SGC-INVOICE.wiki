@@ -1,5 +1,6 @@
 # reminder
-
+- language model
+- n-gram
 - attention
 - transformer
 - lstm
