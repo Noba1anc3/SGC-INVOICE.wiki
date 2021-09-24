@@ -70,10 +70,10 @@
     - 浙江泰隆商业银行 - 测评 DDL
 - 09.27
   - 面试
-    - intel - NPG-Visual Cloud Software Engineer (09:00)
-    - intel - Flex-BJ-Software Engineer (10:30)
+    - intel - NPG - Visual Cloud Software Engineer (09:00)
+    - intel - Flex - BJ-Software Engineer (10:30)
     - 360 - 三面 (11:10)
-    - MLP/2-Machine Learning Engineer (13:00)
+    - intel - MLP/2 - Machine Learning Engineer (13:00)
     - Disney+ Hotstar - 一面 (15:30)
 - 09.26
   - 面试
