@@ -39,6 +39,10 @@
 
 面经攻略虽常常拖更，但会保持持续更新，欢迎浏览。
 
+# Offer
+
+- [**Bole Games - Phoenix - 游戏后端开发工程师**](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/Bole-Games-%EF%BC%88%E8%B0%88%E8%96%AA%E5%AE%8C%E6%88%90%EF%BC%89-09.24-%5B%E5%AE%8C%E6%88%90%E6%95%B4%E7%90%86%5D)
+
 # 意向书
 
 - [**百度 - 提前批 - 搜索架构部 - 搜索架构工程师**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
@@ -100,7 +104,7 @@
     - Schlumberger - 电话面
     - 上海联通 - 一面
     - Bole Games - 谈薪
-    - 顺丰 - 三面 (17:30)
+    - 顺丰 - 三面
 - 09.23
   - 投递
     - [佳期投资](https://mp.weixin.qq.com/s/o-XVGSU0E5jBIGuZAv2M4g)
