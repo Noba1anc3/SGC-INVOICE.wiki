@@ -78,6 +78,8 @@
     - 360 - 三面 (11:10)
     - intel - MLP/2 - Machine Learning Engineer (13:00)
     - Disney+ Hotstar - 一面 (15:30)
+    - Schlumberger - 一面 (16:40 - 17:20)
+    - Schlumberger - 二面 (17:20 - 18:00)
 - 09.26
   - 面试
     - Bigo - C++ - 一面 (11:30)
@@ -96,8 +98,8 @@
     - 爱奇艺 - 测评
     - 华为 - 测评
     - Schlumberger - 电话面
-    - 上海联通 - 一面 (13:00)
-    - Bole Games - 谈薪 (16:00)
+    - 上海联通 - 一面
+    - Bole Games - 谈薪
     - 顺丰 - 三面 (17:30)
 - 09.23
   - 投递
