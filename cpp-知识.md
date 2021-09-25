@@ -12,8 +12,19 @@
   c. 不能建立数组的引用 
 
 - new，delete，malloc，free
-  - new调用**构造函数**，delete调用**析构函数**
-  - malloc与free是 C++/C 的**标准库函数**，new/delete是 C++ 的**运算符**
+  - ```
+    void *malloc(unsigned int size)
+    void free (void* ptr)
+    ```
+  - 类型：malloc/free是标准库函数，new/delete是C++运算符
+  - 失败：malloc失败返回null，new失败抛异常
+  - 返回值：malloc返回void指针, new返回有类型的指针
+  - 构造析构函数：new/delete会调用构造、析构函数，malloc/free不会
+  - 分配位置：malloc在堆上，new在自由存储区上
+  - 分配大小：malloc需显示指定，new由编译器根据类型计算
+  - 处理数组：malloc需要提前算好，new有专门的new []
+  - 扩容：malloc使用realloc，new无法直观处理
+  - 重载：malloc不允许重载，new允许重载
 
 - c++性质
   - **封装，继承和多态**
