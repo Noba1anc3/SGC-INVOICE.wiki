@@ -70,6 +70,8 @@
   - 面试
     - 华为 - 主管面
 - 09.30
+  - 投递
+    - [**余杭区事业单位**](http://www.yuhang.gov.cn/art/2021/9/24/art_1229176178_3937731.html)
   - 面试
     - 浙江泰隆商业银行 - 测评 DDL
 - 09.29
@@ -209,13 +211,13 @@
       - [作战系统总体设计师](https://sast.zhiye.com/zpdetail/510540712?r=&p=1%5E14&c=&d=&k=)
       - [指挥控制系统设计师](https://sast.zhiye.com/zpdetail/510540714?r=&p=1%5E14&c=&d=&k=)
       - [嵌入式软件开发工程师](https://sast.zhiye.com/zpdetail/510540708)
-    - [Schlumberger - 电话面完成](https://mp.weixin.qq.com/s/jSkFfLjnRNVOHVCPcArWVQ)
+    - [Schlumberger - 待一面](https://mp.weixin.qq.com/s/jSkFfLjnRNVOHVCPcArWVQ)
       - [Software Engineer](http://campus.51job.com/Schlumberger/fuli.html)
       - Data Scientist
     - [Sony - AI Application Engineer](https://www.nowcoder.com/careers/SonyInfo/74376)
     - [**浙江泰隆商业银行**](https://mp.weixin.qq.com/s/k6jWA03orw2tVfmnM1Du5A)
       - [IT"菁英"人才](https://zjtlcb.zhiye.com/zpdetail/230446500)
-    - [趋势科技 - Python软件开发工程师 - 放弃笔试](https://trendmicro.zhiye.com/zpdetail/190338140)
+    - [[Done] 趋势科技 - Python软件开发工程师 - 放弃笔试](https://trendmicro.zhiye.com/zpdetail/190338140)
     - 海康威视 - 一面完成
       - [AI算法工程师-研究院](https://campushr.hikvision.com/JobDetails.html?id=5951e3481b4148f7a9e18173079aedd9&type=2)
       - [应用软件开发工程师-C\C++\C#](https://campushr.hikvision.com/JobDetails.html?id=4a8f92a763ba426faad291568deccc86&type=2)
@@ -270,7 +272,7 @@
     - 莉莉丝游戏
       - [游戏服务器开发工程师](https://app.mokahr.com/campus_apply/lilith/7803?sourceToken=a85826aa436380141d6859d51c6ae903#/job/e6091410-fd89-4012-a3a9-7461780477a2)
       - [算法工程师（平台）](https://app.mokahr.com/campus_apply/lilith/7803?sourceToken=a85826aa436380141d6859d51c6ae903#/job/e2d0f63e-6e76-489f-a931-6ee187bee6a8)
-    - 得物
+    - [Done] 得物 - 放弃笔试
       - [算法策略](https://campus.dewu.com/campus_apply/thedu/37483/#/job/92c07066-298a-4be4-a198-9094476757c5)
       - 算法工程师
     - [中国船舶七〇二所](https://mp.weixin.qq.com/s/PG2m0cq1UwhuQqqptFHDHA)
@@ -384,11 +386,11 @@
   - 投递
     - [**[Done] 百度 - 提前批 - 搜索架构工程师 - Offer**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
     - [[Done] 美团 - 北斗 - 到家事业群 - 外卖推荐机器学习算法工程师 - 一面未通过](https://campus.meituan.com/beidou?jobId=3933)
-    - [FreeWheel - Software Engineer/Machine Learning Engineer - 笔试完成](http://jobs.freewheel.ourats.com/schoolreq)
+    - [[Done] FreeWheel - Software Engineer/Machine Learning Engineer - 笔试完成](http://jobs.freewheel.ourats.com/schoolreq)
     - [**[Done] Bole Games - 游戏开发工程师 - Offer**](https://www.nowcoder.com/careers/bolegame/68408?source=F19A11A3E868A702E234FB4630C042FA90C3E23802041A11FE43516F724EC477&type=neitui&ncsr=)
-    - [FunPlus - 服务器开发工程师](https://app.mokahr.com/recommendation-apply/funplus01/24502?sharePageId=197695&recommenderId=787404#/job/889871f4-6142-400b-b28e-1405e7379b2f)
+    - [[Done] FunPlus - 服务器开发工程师](https://app.mokahr.com/recommendation-apply/funplus01/24502?sharePageId=197695&recommenderId=787404#/job/889871f4-6142-400b-b28e-1405e7379b2f)
     - [小红书 - 算法工程师 & 引擎开发工程师 - 放弃笔试](https://job.xiaohongshu.com/jobs/3954/campus)
-    - [携程 - 提前批 - 算法工程师 - 搜索推荐方向 - 笔试完成](https://campus.ctrip.com/#/job/dac2bbed-f001-4735-82b7-9e84507fc852)
+    - [[Done] 携程 - 提前批 - 算法工程师 - 搜索推荐方向 - 笔试完成](https://campus.ctrip.com/#/job/dac2bbed-f001-4735-82b7-9e84507fc852)
   - 面试
     - 中科院空天院苏州 - HR面
 - 08.26
@@ -409,7 +411,7 @@
 - 08.23
   - 投递
     - [360 - 推荐算法工程师 - 待三面](https://app.mokahr.com/campus_apply/360campus/26419#/job/841f11f1-35e2-4e62-be4c-24af38073f4a)
-    - [招银网络科技 - 软件开发工程师 - 性格测试完成](https://cmbnt.cmbchina.com/pages/recruit/position_detail.html?id=7857D761698648EC84B9577ACE4D1245)
+    - [[Done] 招银网络科技 - 软件开发工程师 - 放弃笔试](https://cmbnt.cmbchina.com/pages/recruit/position_detail.html?id=7857D761698648EC84B9577ACE4D1245)
     - [[Done] 快手 - 推荐算法工程师 - 一面未通过](https://campus.kuaishou.cn/#/campus/job-info/1938)
   - 面试
     - 阿里巴巴 - 笔试
@@ -435,7 +437,7 @@
     - 阿里巴巴 - 测评
 - 08.19
   - 投递
-    - [顺丰科技 - 机器学习工程师 - 待三面](https://campus.sf-express.com/#/postDetail/629)
+    - [顺丰科技 - 机器学习工程师 - HR面完成](https://campus.sf-express.com/#/postDetail/629)
     - [tubi - 机器学习工程师 - reviewing](https://mp.weixin.qq.com/s/eHHwgnGcKG36C_q7ZBj-sA)
     - [**[Done] hulu - Research Software Developer - Machine Learning - 笔试未通过**](https://careers.hulu.com/job/beijing/research-software-developer-machine-learning-2022-campus-graduate/27593/12062912000)
   - 面试
@@ -444,9 +446,9 @@
   - 投递
     - [**阿里巴巴 - 算法工程师 - 机器学习**](https://talent.alibaba.com/campus-position/12691)
       - [Done] 阿里妈妈 - 广告产品技术事业部 - 一面未通过
-      - 蚂蚁集团 - 支付宝事业线 - 支付宝技术部 - 商家开放与行业技术部 - HC Full
-      - 蚂蚁集团 - 大安全 - HC Full
-      - 达摩院 - 智能计算实验室 - HC Full
+      - [Done] 蚂蚁集团 - 支付宝事业线 - 支付宝技术部 - 商家开放与行业技术部 - HC Full
+      - [Done] 蚂蚁集团 - 大安全 - HC Full
+      - [Done] 达摩院 - 智能计算实验室 - HC Full
       - 蚂蚁集团 - 数字金融线 - 简历投递
   - 面试
     - 中科院空天院苏州 - 电话面
@@ -455,15 +457,15 @@
 - 08.17
   - 投递
     - [[Done] 网易 - 网易云音乐 - 推荐算法工程师 - 一面未通过](https://campus.163.com/app/detail/index?id=1478&projectId=39)
-    - [微博 - 算法工程师 - 筛选中 linkedin登录](https://career.sina.com.cn/portal/myapply?gql=glluemeuser%3D%7B%7Bglluemeuser.id%7D%7D%26record_type__ns%3DInternal%20Transfer)
+    - [[Done] 微博 - 算法工程师 - 筛选中 linkedin登录](https://career.sina.com.cn/portal/myapply?gql=glluemeuser%3D%7B%7Bglluemeuser.id%7D%7D%26record_type__ns%3DInternal%20Transfer)
     - [米哈游 - 图像算法工程师 - 未参加笔试](https://join.mihoyo.com/campus_apply/mihoyo/7525/#/job/768a7729-6771-44b9-a289-1380b633ed10)
   - 面试
     - Bigo提前批 - 笔试
 - 08.16
   - 投递
-    - [搜狐 - 推荐算法工程师 - 筛选中](https://app.mokahr.com/campus_apply/sohu/5682#/job/f20c2027-1c0e-4bc3-92e0-790872eb69f6)
-    - 知乎 - 算法工程师 & 算法架构工程师 - 用人部门筛选中
-    - 完美世界 - 机器学习算法工程师 - 一面完成
+    - [[Done] 搜狐 - 推荐算法工程师 - 筛选中](https://app.mokahr.com/campus_apply/sohu/5682#/job/f20c2027-1c0e-4bc3-92e0-790872eb69f6)
+    - [Done] 知乎 - 算法架构工程师 - 筛选中
+    - [Done] 完美世界 - 机器学习算法工程师 - 一面完成
     - [**Intel - 待一面**](https://chinacampus.jobs.intel.cn/intel/user/delivery)
       - 投递
         - IT Flex-Software Engineer-SH
@@ -478,16 +480,16 @@
     - 大疆提前批 - 笔试
 - 08.13
   - 投递
-    - [明略科技 - 算法工程师（搜索方向） - 笔试完成](https://mininglamp.zhiye.com/zpdetail/310482530)
+    - [[Done] 明略科技 - 算法工程师 (搜索方向) - 笔试完成](https://mininglamp.zhiye.com/zpdetail/310482530)
     - [[Done] 旷视科技 - 研发工程师 - 笔试未通过](https://app.mokahr.com/campus_apply/megviihr/38642#/job/f308ebb9-274c-4052-bb13-8ac14ca5456e)
     - 航天四院四部
     - 中国航天科技集团
-    - 航天五院通信玉导航卫星总体部
+    - 航天五院通信与导航卫星总体部
   - 面试
     - 大疆提前批 - 在线测评
 - 08.12
   - 投递
-    - DJI - 机器学习算法工程师 - 笔试完成
+    - [Done] DJI - 机器学习算法工程师 - 笔试完成
   - 意向函
     - **京东 - 提前批 - [零售 - 广告 - 算法工程]**
     - **字节跳动 - 提前批 - [搜索推荐 - TikTok]**
