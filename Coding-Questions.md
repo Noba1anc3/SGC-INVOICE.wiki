@@ -28,7 +28,7 @@ microsoft笔试
 - [**Amazon - 笔试** - 求A字符串中有多少个B字符串](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/Amazon)
 
 ## String
-
+- [**Shopee - 笔试** - 提取XML的值](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/Shopee-%E6%8F%90%E5%89%8D%E6%89%B9%EF%BC%88%E7%AC%94%E8%AF%95%E5%AE%8C%E6%88%90%EF%BC%89-09.25-%5B%E5%AE%8C%E6%88%90%E6%95%B4%E7%90%86%5D)
 - [**Cisco - 一面** - 字符串中第一个只出现了一次的字符的位置](https://github.com/Noba1anc3/Leetcode/blob/master/Min%20DIst%20of%20Chars%20in%20String.md)
 - [**Cisco - 二面** - 字符串中两字符最短距离](https://github.com/Noba1anc3/Leetcode/blob/master/Min%20DIst%20of%20Chars%20in%20String.md)
 - [**Microsoft - 笔试** - 给定配额将三位数字加到最大](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/Microsoft%EF%BC%88%E4%B8%80%E9%9D%A2%E5%AE%8C%E6%88%90%EF%BC%89-09.21-%5B%E5%AE%8C%E6%88%90%E6%95%B4%E7%90%86%5D)
@@ -113,7 +113,7 @@ microsoft笔试
 - [**爱奇艺 - 一面** - LC.14 - 字符串数组中的最长公共前缀](https://github.com/Noba1anc3/Leetcode/blob/master/014%20Longest%20Common%20Prefix.md)
 
 ## Dynamic Programming
-
+- [**Shopee - 笔试** - 数的划分](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/Shopee-%E6%8F%90%E5%89%8D%E6%89%B9%EF%BC%88%E7%AC%94%E8%AF%95%E5%AE%8C%E6%88%90%EF%BC%89-09.25-%5B%E5%AE%8C%E6%88%90%E6%95%B4%E7%90%86%5D)
 - [**Cisco - 一面** - LC.70 - 爬楼梯](https://github.com/Noba1anc3/Leetcode/blob/master/070%20Climbing%20Stairs.md)
 - [**Bigo - 笔试** - LC.剑指Offer-47 - 礼物的最大价值](https://github.com/Noba1anc3/Leetcode/blob/master/%E5%89%91%E6%8C%87offer-47%20Maximum%20Value%20of%20Presents.md)
 - [**Bigo - 笔试** - 奇数±1,偶数÷2,求变为1的最少次数](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/Bigo%EF%BC%88%E4%BA%8C%E6%AC%A1%E7%AC%94%E8%AF%95%E5%AE%8C%E6%88%90%EF%BC%89-09.15-%5B%E5%AE%8C%E6%88%90%E6%95%B4%E7%90%86%5D#%E4%BA%8C%E6%AC%A1%E7%AC%94%E8%AF%95)
