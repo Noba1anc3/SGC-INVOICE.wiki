@@ -77,19 +77,19 @@
     - eBay - 笔试 (19:00 - 21:00)
 - 09.27
   - 面试
-    - intel - NPG - Visual Cloud Software Engineer (09:00)
-    - intel - Flex - BJ-Software Engineer (10:30)
-    - 360 - 三面 (11:10)
-    - intel - MLP/2 - Machine Learning Engineer (13:00)
-    - Disney+ Hotstar - 一面 (15:30)
-    - Schlumberger - 一面 (16:40 - 17:20)
-    - Schlumberger - 二面 (17:20 - 18:00)
+    - intel - Network Platforms Group - Visual Cloud Software Engineer - 一面 (09:00)
+    - intel - IT Flex Beijing - Software Engineer - 一面 (10:30)
+    - 360 - 三面 (11:10) (调整中)
+    - intel - Machine Learning Performance / 2 - Machine Learning Engineer - 一面 (13:00)
+    - Disney+ Hotstar - Research Engineer in Recommendation - 一面 (15:30)
+    - Schlumberger - Beijing Geoscience Center - Software Engineer - 一面 (16:40 - 17:20)
+    - Schlumberger - Beijing Geoscience Center - Software Engineer - 二面 (17:20 - 18:00)
 - 09.26
   - 面试
     - Bigo - C++ - 一面 (11:30)
     - 华为 - 一面 (14:00)
-    - 招银网络科技 - 笔试 (15:00 - 16:30)
-    - 得物 - 笔试 (19:00 - 20:00)
+    - 招银网络科技 - 笔试 (15:00 - 16:30) (放弃)
+    - 得物 - 笔试 (19:00 - 20:00) (放弃)
     - 腾讯 - 笔试 (20:00 - 22:00)
 - 09.24
   - 投递
