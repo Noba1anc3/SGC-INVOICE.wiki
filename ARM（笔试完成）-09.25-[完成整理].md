@@ -25,9 +25,18 @@ The Software Engineer will be part of a software development team that develops 
 #### 选择填空
 
 - const char* node = "ABC"
-  - 修改node
-  - *node[2] = "d"
-- 引用是否必须初始化
-- 引用和指针是否可以直接赋值为NULL
-- int *ptr[10]
-- 取反运算符，移位运算符和算数运算符的优先级
+  - 修改node的指向可以: node = new char('p')
+  - 修改node指向的字符串不行：*node[2] = "d"
+- 引用必须初始化
+- 引用不可赋值为NULL，指针可以直接赋值为NULL
+- int *a[10] ：指针数组。数组a里存放的是10个int型指针
+- int (*a)[10] ：数组指针。a是指针，指向一个数组。此数组有10个int型元素
+- 运算符优先级
+  1. 数组下标，圆括号，对象成员，指针成员
+  2. 自增，自减，强制类型转换，取反，取值，取地址，取非
+  3. 乘除，取余
+  4. 加减
+  5. 移位
+  6. 大小关系
+  7. 与
+  8. 或
