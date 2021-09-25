@@ -178,6 +178,24 @@ n && n-1 == 0: n为2的倍数
 
 # Computer Network
 
+## DHCP
+
+- 动态主机配置协议，是一个应用层协议。当我们将客户主机ip地址设置为动态获取方式时，DHCP服务器就会给客户端分配IP，使得客户机能够利用这个IP上网。 
+- 第一步：Client端在局域网内发起一个**DHCP Discover**包，目的是发现能够给它提供IP的DHCP Server
+- 第二步：可用的DHCP Server接收到Discover包之后，通过发送**DHCP Offer**包给予Client端应答
+- 第三步：Client端接收到Offer包之后，发送**DHCP Request**包请求分配IP
+- 第四步：DHCP Server发送**ACK**数据包，确认信息
+
+## VLAN
+
+- VLAN是为解决以太网的**广播问题**和**安全性**而提出的，一个VLAN内部的广播和单播流量都不会转发到其他VLAN中。即使是处在同一网段的两台计算机，如果不在同一VLAN中，它们各自的广播流也不会相互转发。
+- 划分VLAN有助于**控制流量、减少设备投资、简化网络管理、提高网络的安全性**。由于VLAN隔离了广播风暴，也隔离了不同VLAN之间的通讯，因此，不同VLAN之间的通讯必须依靠**路由器或者三层交换机**来实现。
+
+## Domain Name Resolution
+
+- 浏览器缓存 - 操作系统缓存 - 路由缓存 - ISP的DNS服务器 - 根域名服务器	
+- DNS协议运行在UDP协议之上 
+
 ## ARP
 
 - 地址解析协议，即ARP（Address Resolution Protocol），是**根据IP地址获取物理地址**的一个TCP/IP协议。
