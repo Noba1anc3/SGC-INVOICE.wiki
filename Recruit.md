@@ -4,7 +4,6 @@
 - attention
 - transformer
 - lstm
-- 怎么打散
 - term weight
 - 倒排召回
 - layoutlm
@@ -17,7 +16,6 @@
 - 膨胀卷积
 - 模型泛化性差
 - 动态链接 & 静态链接
-- 进程和线程的区别
 - RISC和CISC的区别
 - 代码优化
 - 乱序指令
