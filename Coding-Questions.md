@@ -1,14 +1,11 @@
 # Finished
 
-amazon笔试
-
-bole二面
-
-bigo二次笔试
-
-microsoft笔试
-
-拼多多笔试
+- amazon笔试
+- bole二面
+- bigo二次笔试
+- bilibili三面
+- microsoft笔试
+- 拼多多笔试
 
 # Data Structure
 
