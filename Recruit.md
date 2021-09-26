@@ -47,6 +47,7 @@
 - [**京东 - 提前批 - 零售 - 广告 - 算法工程 - 算法工程师**](http://campus.jd.com/api/wx/position/index?type=present&emplErp=C4K9#/details?id=1629&type=present)
 - [**字节跳动 - 提前批 - 搜索-推荐 - TikTok - 搜索算法工程师**]()
 - [**Bole Games - 秋招 - Phoenix - 游戏后端开发工程师**]()
+- [**虎牙科技 - 机器学习算法工程师**]()
 - [**中国科学院空天信息创新研究院 - 苏州 - 地理空间信息系统研究室 - 人工智能技术研究**](https://zhaopin.aircas.ac.cn/system/userInfo/myDeliveryDetail?id=syygw4)
 
 # 快 投 啊
@@ -86,6 +87,8 @@
     - Schlumberger - Beijing Geoscience Center - Software Engineer - 一面 (16:40 - 17:20)
     - Schlumberger - Beijing Geoscience Center - Software Engineer - 二面 (17:20 - 18:00)
 - 09.26
+  - 意向函
+    - **虎牙科技 - 机器学习算法工程师**
   - 面试
     - Bigo - C++ - 一面
     - 华为 - 一面
@@ -507,7 +510,7 @@
     - 猿辅导 - 笔试
 - 07.30
   - 投递
-    - [虎牙 - 机器学习算法工程师 - 待通知](https://app.mokahr.com/campus_apply/huya/4112#/job/9ad9fec8-eb56-4c90-91db-1be6df6dbdfb)
+    - [**[Done] 虎牙科技 - 机器学习算法工程师 - Offer**](https://app.mokahr.com/campus_apply/huya/4112#/job/9ad9fec8-eb56-4c90-91db-1be6df6dbdfb)
     - Bigo
       - [推荐算法工程师 - 评估中](https://campus.bigo.sg/campus_apply/bigo/1018/#/job/dd70750b-4462-4a28-b561-2eaf27b427dd)
       - C++研发工程师 - 待一面
