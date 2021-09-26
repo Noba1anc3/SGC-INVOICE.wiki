@@ -81,6 +81,7 @@
     - intel - IT Flex Beijing - Software Engineer - 一面 (10:30)
     - 360 - 三面 (11:10) (调整中)
     - intel - Machine Learning Performance / 2 - Machine Learning Engineer - 一面 (13:00)
+    - Huawei - 2012 Lab - Central Software Institute - Software Development Engineer - 二面 (14:00)
     - Disney+ Hotstar - Research Engineer in Recommendation - 一面 (15:30)
     - Schlumberger - Beijing Geoscience Center - Software Engineer - 一面 (16:40 - 17:20)
     - Schlumberger - Beijing Geoscience Center - Software Engineer - 二面 (17:20 - 18:00)
