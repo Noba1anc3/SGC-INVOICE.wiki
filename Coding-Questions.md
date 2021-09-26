@@ -4,6 +4,7 @@
 - bole二面
 - bigo二次笔试
 - bilibili三面
+- 度小满一面
 - microsoft笔试
 - 拼多多笔试
 
