@@ -7,6 +7,7 @@
 - 度小满一面
 - microsoft笔试
 - 拼多多笔试
+- 华为一面
 
 # Data Structure
 
@@ -36,6 +37,7 @@
 
 ## Linked-List
 
+- [**华为 - 一面** - LC.148 - 链表排序](https://github.com/Noba1anc3/Leetcode/blob/master/148%20Sort%20List.md)
 - [**Cisco - 三面** - 链表中数字出现的个数](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/CISCO-%EF%BC%88%E7%94%B5%E8%AF%9D%E9%9D%A2%E5%AE%8C%E6%88%90%EF%BC%89)
 - [**Cisco - 四面** - LC.21 - 合并两个链表](https://github.com/Noba1anc3/Leetcode/blob/master/021%20Merge%20Two%20Sorted%20Lists.md)
 - [**Garena - 笔试** - LC.21 - 合并两个链表](https://github.com/Noba1anc3/Leetcode/blob/master/021%20Merge%20Two%20Sorted%20Lists.md)
