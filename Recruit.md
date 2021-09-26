@@ -26,6 +26,7 @@
 - c++ vector添加元素的复杂度
 - arcface
 - c++各种特性
+- python垃圾回收
 
 # 投递情况
 
