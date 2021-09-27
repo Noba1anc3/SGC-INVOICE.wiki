@@ -79,12 +79,12 @@
     - eBay - 笔试 (19:00 - 21:00)
 - 09.27
   - 面试
-    - intel - Network Platforms Group - Visual Cloud Software Engineer - 一面 (09:00 - 09:40)
-    - intel - Network Platforms Group - Visual Cloud Software Engineer - 二面 (09:50 - 10:20)
-    - intel - IT Flex Beijing - Software Engineer - 一面 (10:50 - 11:10)
-    - intel - IT Flex Beijing - Software Engineer - 二面 (11:40 - 12:10)
+    - Intel - Network Platforms Group - Visual Cloud Software Engineer - 一面 (09:00 - 09:40)
+    - Intel - Network Platforms Group - Visual Cloud Software Engineer - 二面 (09:50 - 10:20)
+    - Intel - IT Flex Beijing - Software Engineer - 一面 (10:50 - 11:10)
     - 360 - Information Feed Stream - Recommendation Engineer - HR面 (11:10 - 11:40)
-    - intel - Machine Learning Performance / 2 - Machine Learning Engineer - 一面 (13:00)
+    - Intel - IT Flex Beijing - Software Engineer - 二面 (11:40 - 12:10)
+    - Intel - Machine Learning Performance / 2 - Machine Learning Engineer - 一面 (13:00)
     - Huawei - 2012 Lab - Central Software Institute - Software Development Engineer - 二面 (14:00)
     - Disney+ Hotstar - Research Engineer in Recommendation - 一面 (15:30)
     - Schlumberger - Beijing Geoscience Center - Software Engineer - 一面 (16:40 - 17:20)
