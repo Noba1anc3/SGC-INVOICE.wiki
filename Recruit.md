@@ -87,10 +87,10 @@
     - Intel - Machine Learning Performance / 2 - Machine Learning Engineer - 一面 (13:00 - 13:30)
     - Intel - Machine Learning Performance / 2 - Machine Learning Engineer - 二面 (13:30 - 14:00)
     - Intel - Machine Learning Performance / 2 - Machine Learning Engineer - 三面 (14:00 - 14:30)
-    - Disney+ Hotstar - Research Engineer in Recommendation - 一面 (15:30)
-    - Schlumberger - Beijing Geoscience Center - Software Engineer - 一面 (16:40 - 17:20)
-    - Schlumberger - Beijing Geoscience Center - Software Engineer - 二面 (17:20 - 18:00)
-    - Huawei - 2012 实验室 - 中央软件院 - 软件开发工程师 - 二面 (19:00)
+    - Disney+ Hotstar - Research Engineer in Recommendation - 一面 (15:30 - 16:35)
+    - Schlumberger - Beijing Geoscience Center - Software Engineer - 一面 (16:40 - 17:15)
+    - Schlumberger - Beijing Geoscience Center - Software Engineer - 二面 (17:20 - 18:10)
+    - Huawei - 2012 实验室 - 中央软件院 - 软件开发工程师 - 二面 (19:00 - 20:00)
 - 09.26
   - 意向函
     - **虎牙科技 - 机器学习算法工程师**
