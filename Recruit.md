@@ -81,7 +81,8 @@
   - 面试
     - intel - Network Platforms Group - Visual Cloud Software Engineer - 一面 (09:00 - 09:40)
     - intel - Network Platforms Group - Visual Cloud Software Engineer - 二面 (09:50 - 10:20)
-    - intel - IT Flex Beijing - Software Engineer - 一面 (10:30)
+    - intel - IT Flex Beijing - Software Engineer - 一面 (10:50 - 11:10)
+    - intel - IT Flex Beijing - Software Engineer - 二面 (11:40 - 12:10)
     - 360 - 三面 (11:10) (调整中)
     - intel - Machine Learning Performance / 2 - Machine Learning Engineer - 一面 (13:00)
     - Huawei - 2012 Lab - Central Software Institute - Software Development Engineer - 二面 (14:00)
