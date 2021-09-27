@@ -80,6 +80,7 @@
 - 09.27
   - 面试
     - intel - Network Platforms Group - Visual Cloud Software Engineer - 一面 (09:00 - 09:40)
+    - intel - Network Platforms Group - Visual Cloud Software Engineer - 二面 (09:50 - 10:20)
     - intel - IT Flex Beijing - Software Engineer - 一面 (10:30)
     - 360 - 三面 (11:10) (调整中)
     - intel - Machine Learning Performance / 2 - Machine Learning Engineer - 一面 (13:00)
