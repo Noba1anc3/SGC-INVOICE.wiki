@@ -82,13 +82,14 @@
     - Intel - Network Platforms Group - Visual Cloud Software Engineer - 一面 (09:00 - 09:40)
     - Intel - Network Platforms Group - Visual Cloud Software Engineer - 二面 (09:50 - 10:20)
     - Intel - IT Flex Beijing - Software Engineer - 一面 (10:50 - 11:10)
-    - 360 - Information Feed Stream - Recommendation Engineer - HR面 (11:10 - 11:40)
+    - 360 - 信息Feed流 - 推荐算法工程师 - HR面 (11:10 - 11:40)
     - Intel - IT Flex Beijing - Software Engineer - 二面 (11:40 - 12:10)
     - Intel - Machine Learning Performance / 2 - Machine Learning Engineer - 一面 (13:00)
-    - Huawei - 2012 Lab - Central Software Institute - Software Development Engineer - 二面 (14:00)
+    - Intel - Machine Learning Performance / 2 - Machine Learning Engineer - 二面 (13:00)
     - Disney+ Hotstar - Research Engineer in Recommendation - 一面 (15:30)
     - Schlumberger - Beijing Geoscience Center - Software Engineer - 一面 (16:40 - 17:20)
     - Schlumberger - Beijing Geoscience Center - Software Engineer - 二面 (17:20 - 18:00)
+    - Huawei - 2012 实验室 - 中央软件院 - 软件开发工程师 - 二面 (19:00)
 - 09.26
   - 意向函
     - **虎牙科技 - 机器学习算法工程师**
