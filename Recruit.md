@@ -74,23 +74,29 @@
     - [**余杭区事业单位**](http://www.yuhang.gov.cn/art/2021/9/24/art_1229176178_3937731.html)
   - 面试
     - 浙江泰隆商业银行 - 测评 DDL
+    - 英特尔 - ML - 四面 (09:00)
 - 09.29
   - 面试
-    - eBay - 笔试 (19:00 - 21:00)
+    - 海康威视 - 二面 (放弃)
+    - 网易雷火 - 二面 (放弃)
+    - eBay - 笔试 (19:00 - 21:00)(放弃)
+- 09.28
+  - 面试
+    - 网易雷火 - 一面 (放弃)
 - 09.27
   - 面试
-    - Intel - Network Platforms Group - Visual Cloud Software Engineer - 一面 (09:00 - 09:40)
-    - Intel - Network Platforms Group - Visual Cloud Software Engineer - 二面 (09:50 - 10:20)
-    - Intel - IT Flex Beijing - Software Engineer - 一面 (10:50 - 11:10)
-    - 360 - 信息Feed流 - 推荐算法工程师 - HR面 (11:10 - 11:40)
-    - Intel - IT Flex Beijing - Software Engineer - 二面 (11:40 - 12:10)
-    - Intel - Machine Learning Performance / 2 - Machine Learning Engineer - 一面 (13:00 - 13:30)
-    - Intel - Machine Learning Performance / 2 - Machine Learning Engineer - 二面 (13:30 - 14:00)
-    - Intel - Machine Learning Performance / 2 - Machine Learning Engineer - 三面 (14:00 - 14:30)
-    - Disney+ Hotstar - Research Engineer in Recommendation - 一面 (15:30 - 16:35)
-    - Schlumberger - Beijing Geoscience Center - Software Engineer - 一面 (16:40 - 17:15)
-    - Schlumberger - Beijing Geoscience Center - Software Engineer - 二面 (17:20 - 18:10)
-    - Huawei - 2012 实验室 - 中央软件院 - 软件开发工程师 - 二面 (19:00 - 20:00)
+    - Intel - Network Platforms Group - Visual Cloud Software Engineer - 一面
+    - Intel - Network Platforms Group - Visual Cloud Software Engineer - 二面
+    - Intel - IT Flex Beijing - Software Engineer - 一面
+    - 360 - 信息Feed流 - 推荐算法工程师 - HR面
+    - Intel - IT Flex Beijing - Software Engineer - 二面
+    - Intel - Machine Learning Performance / 2 - Machine Learning Engineer - 一面
+    - Intel - Machine Learning Performance / 2 - Machine Learning Engineer - 二面
+    - Intel - Machine Learning Performance / 2 - Machine Learning Engineer - 三面
+    - Disney+ Hotstar - Research Engineer in Recommendation - 一面
+    - Schlumberger - Beijing Geoscience Center - Software Engineer - 一面
+    - Schlumberger - Beijing Geoscience Center - Software Engineer - 二面
+    - Huawei - 2012 实验室 - 中央软件院 - 软件开发工程师 - 二面
 - 09.26
   - 意向函
     - **虎牙科技 - 机器学习算法工程师**
