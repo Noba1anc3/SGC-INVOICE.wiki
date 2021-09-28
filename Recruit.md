@@ -1,3 +1,5 @@
+09.29 - 10.07 Vacation Mode
+
 # reminder
 - language model
 - n-gram
