@@ -73,13 +73,12 @@
 - 10.09
   - 投递
     - LinkedIn
-    - Rakuten Japan
     - [**余杭区事业单位**](http://www.yuhang.gov.cn/art/2021/9/24/art_1229176178_3937731.html)
 - 10.08
   - 投递
-    - Rakuten Japan Group
-      - Rakuten Securities Inc - IT Division - Application Engineer
+    - [Rakuten Japan Group](https://www.wjx.cn/vj/tUR377B.aspx)
       - Rakuten Group Inc - Data Platform Department - Data Engineer
+      - Rakuten Securities Inc - IT Division - Application Engineer
       - Rakuten Group Inc - Cloud Platform Department - Container Platform Engineer
   - 面试
     - Bigo - 二面 (15:30)
