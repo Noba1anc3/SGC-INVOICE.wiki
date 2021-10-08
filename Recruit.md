@@ -46,20 +46,18 @@
 
 # 意向书
 
-- [**百度 - 提前批 - 搜索架构部 - 搜索架构工程师**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
-- [**京东 - 提前批 - 零售 - 广告 - 算法工程 - 算法工程师**](http://campus.jd.com/api/wx/position/index?type=present&emplErp=C4K9#/details?id=1629&type=present)
-- [**字节跳动 - 提前批 - 搜索-推荐 - TikTok - 搜索算法工程师**]()
-- [**Bole Games - 秋招 - Phoenix - 游戏后端开发工程师**]()
-- [**虎牙科技 - 机器学习算法工程师**]()
+- [**百度 - 北京 - 搜索架构部 - 搜索架构工程师**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
+- [**京东 - 北京 - 零售 - 广告 - 算法工程 - 算法工程师**](http://campus.jd.com/api/wx/position/index?type=present&emplErp=C4K9#/details?id=1629&type=present)
+- [**字节跳动 - 北京 - 搜索-推荐 - TikTok - 搜索算法工程师**]()
+- [**Bole Games - 北京 - Phoenix - 游戏后端开发工程师**]()
+- [**虎牙科技 - 广州 - 机器学习算法工程师**]()
+- [**顺丰科技 - 深圳 - 机器学习工程师**]()
 - [**中国科学院空天信息创新研究院 - 苏州 - 地理空间信息系统研究室 - 人工智能技术研究**](https://zhaopin.aircas.ac.cn/system/userInfo/myDeliveryDetail?id=syygw4)
 
 # 快 投 啊
 - 移动
-- 中国银行
-- 中国农业银行简历修改
 - 银河证券
 - 中国石化
-- 招行卡中心
 
 # Timeline
 
@@ -71,6 +69,9 @@
 - 10.11 - 10.15
   - 面试
     - 华为 - 主管面
+- 10.10
+  - 面试
+    - 滴滴 - 笔试
 - 09.30
   - 投递
     - [**余杭区事业单位**](http://www.yuhang.gov.cn/art/2021/9/24/art_1229176178_3937731.html)
@@ -80,11 +81,7 @@
 - 09.29
   - 面试
     - 海康威视 - 二面 (放弃)
-    - 网易雷火 - 二面 (放弃)
     - eBay - 笔试 (19:00 - 21:00)(放弃)
-- 09.28
-  - 面试
-    - 网易雷火 - 一面 (放弃)
 - 09.27
   - 面试
     - Intel - Network Platforms Group - Visual Cloud Software Engineer - 一面
