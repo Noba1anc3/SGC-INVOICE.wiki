@@ -65,12 +65,9 @@
 - 10.15
   - 面试
     - tubi - 开放日
-- 10.11 - 10.15
-  - 面试
-    - 华为 - 主管面
 - 10.10
   - 面试
-    - 滴滴 - 笔试 (19:00 - 20:40)
+    - 滴滴 - 笔试 (放弃)
 - 10.09
   - 投递
     - [**余杭区事业单位**](http://www.yuhang.gov.cn/art/2021/9/24/art_1229176178_3937731.html)
@@ -85,8 +82,8 @@
       - Rakuten Securities Inc - IT Division - Application Engineer
       - Rakuten Group Inc - Cloud Platform Department - Container Platform Engineer
   - 面试
-    - Bigo - 二面 (15:30)
-    - EA Games - 笔试 (19:00 - 21:00)
+    - Bigo - 二面
+    - EA Games - 笔试
 - 09.30
   - 意向函
     - **顺丰科技 - 机器学习工程师**
