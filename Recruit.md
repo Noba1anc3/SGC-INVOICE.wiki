@@ -84,6 +84,8 @@
     - Bigo - 二面 (15:30)
     - EA Games - 笔试 (19:00 - 21:00)
 - 09.30
+  - 意向函
+    - **顺丰科技 - 机器学习工程师**
   - 面试
     - 浙江泰隆商业银行 - 测评 DDL (放弃)
 - 09.29
@@ -235,10 +237,10 @@
       - [Software Engineer](http://campus.51job.com/Schlumberger/fuli.html)
       - Data Scientist
     - [Sony - AI Application Engineer](https://www.nowcoder.com/careers/SonyInfo/74376)
-    - [**浙江泰隆商业银行**](https://mp.weixin.qq.com/s/k6jWA03orw2tVfmnM1Du5A)
+    - [[Done] 浙江泰隆商业银行 - 放弃测评](https://mp.weixin.qq.com/s/k6jWA03orw2tVfmnM1Du5A)
       - [IT"菁英"人才](https://zjtlcb.zhiye.com/zpdetail/230446500)
     - [[Done] 趋势科技 - Python软件开发工程师 - 放弃笔试](https://trendmicro.zhiye.com/zpdetail/190338140)
-    - 海康威视 - 待二面
+    - 海康威视 - 放弃二面
       - [AI算法工程师-研究院](https://campushr.hikvision.com/JobDetails.html?id=5951e3481b4148f7a9e18173079aedd9&type=2)
       - [应用软件开发工程师-C\C++\C#](https://campushr.hikvision.com/JobDetails.html?id=4a8f92a763ba426faad291568deccc86&type=2)
   - 面试
@@ -248,7 +250,7 @@
     - **中国科学院空天信息创新研究院 - 苏州 - 地理空间信息系统研究室 - 人工智能技术研究**
 - 09.14
   - 投递
-    - [拼多多 - 笔试完成](https://mp.weixin.qq.com/s/AasZ8Qe0fGGVuJzSH-M_vA)
+    - [[Done] 拼多多 - 笔试未通过](https://mp.weixin.qq.com/s/AasZ8Qe0fGGVuJzSH-M_vA)
       - [算法工程师](https://careers.pinduoduo.com/campus/grad/detail?positionId=5b857121-05f7-47d0-81aa-2fc41a37d1f7)
       - [服务端开发工程师](https://careers.pinduoduo.com/campus/grad/detail?positionId=801718f8-7c7b-4b5d-9e42-42b4a63c3d72)
   - 面试
@@ -281,7 +283,7 @@
       - 中国联通北京市分公司
         - [管理培训生](https://xiaoyuan.zhaopin.com/job/CC000822795J00101207443)
         - [AI研发运营](https://xiaoyuan.zhaopin.com/job/CC000822795J00101207429)
-      - 中国联通上海市分公司 - 一面完成
+      - 中国联通上海市分公司 - 放弃笔试
         - [人工智能研发工程师](https://xiaoyuan.zhaopin.com/job/CC000822795J00101207413)
         - [研发工程师](https://xiaoyuan.zhaopin.com/job/CC000822795J00101207417)
   - 面试
@@ -289,7 +291,7 @@
     - 网易互娱 - 笔试
 - 09.09
   - 投递
-    - 莉莉丝游戏
+    - [Done] 莉莉丝游戏
       - [游戏服务器开发工程师](https://app.mokahr.com/campus_apply/lilith/7803?sourceToken=a85826aa436380141d6859d51c6ae903#/job/e6091410-fd89-4012-a3a9-7461780477a2)
       - [算法工程师（平台）](https://app.mokahr.com/campus_apply/lilith/7803?sourceToken=a85826aa436380141d6859d51c6ae903#/job/e2d0f63e-6e76-489f-a931-6ee187bee6a8)
     - [Done] 得物 - 放弃笔试
@@ -301,7 +303,7 @@
       - 上海飞机制造有限公司 - 5G工业创新中心 - 科研技术岗
       - 上海飞机制造有限公司 - 5G工业创新中心 - 研发岗
       - 北京民用飞机技术研究中心 - 人工智能中心 - 人工智能工程师
-    - 斗鱼直播
+    - [Done] 斗鱼直播
       - [C++后台开发工程师](https://app.mokahr.com/campus_apply/douyu/7623?sourceToken=3f3ae1f161411cab4bf8523e7a631ebb#/job/ca0ea202-60f5-4d3c-9f0b-a385ac8bac63)
       - [算法工程师 (推荐/搜索/NLP)](https://app.mokahr.com/campus_apply/douyu/7623?sourceToken=3f3ae1f161411cab4bf8523e7a631ebb#/job/1068af6e-8920-4974-a2de-b0779d289b2a)
     - [中国航空无线电电子研究所 - 算法软件开发工程师 (上海)](http://campus.51job.com/sds2022/index3.html)
@@ -331,8 +333,10 @@
 - 09.07
   - 投递
     - **中物院北京九所 - 电话面完成**
-    - **华为 - 二面完成**
-      - [通用软件开发工程师 - 中央软件院 & 云BU](https://career.huawei.com/reccampportal/portal5/campus-recruitment-detail.html?jobId=176044)
+    - **华为**
+      - [通用软件开发工程师](https://career.huawei.com/reccampportal/portal5/campus-recruitment-detail.html?jobId=176044)
+        - [Done] 中央软件院 - 二面未通过 
+        - 云BU
       - 推荐搜索AI工程师 - 消费者云服务部 & 消费者软件部
   - 面试
     - 完美世界 - 一面
@@ -391,13 +395,13 @@
 - 08.29
   - 投递
     - [[Done] TME - 软件开发 - 后台开发 - 放弃笔试](https://join.tencentmusic.com/campus/post-details?id=11707)
-    - [Garena - 游戏服务器开发工程师 - 笔试完成](https://app.mokahr.com/campus_apply/garena/38200#/job/ec769904-6034-4230-b392-9583a5097433)
+    - [[Done] Garena - 游戏服务器开发工程师 - 笔试完成](https://app.mokahr.com/campus_apply/garena/38200#/job/ec769904-6034-4230-b392-9583a5097433)
   - 面试
     - 360 - 笔试
 - 08.28
   - 投递
-    - Bilibili
-      - [[Done] 搜索推荐算法工程师 - 三面未通过](https://jobs.bilibili.com/campus/positions/4555)
+    - [Done] Bilibili
+      - [搜索推荐算法工程师 - 三面未通过](https://jobs.bilibili.com/campus/positions/4555)
       - 主站技术算法开发工程师
     - [Zoom - C++服务端开发工程师 - 杭州 - 调整笔试](https://www.nowcoder.com/careers/zoom/66520)
   - 面试
@@ -457,7 +461,7 @@
     - 阿里巴巴 - 测评
 - 08.19
   - 投递
-    - [顺丰科技 - 机器学习工程师 - HR面完成](https://campus.sf-express.com/#/postDetail/629)
+    - [**[Done] 顺丰科技 - 机器学习工程师 - Offer**](https://campus.sf-express.com/#/postDetail/629)
     - [tubi - 机器学习工程师 - reviewing](https://mp.weixin.qq.com/s/eHHwgnGcKG36C_q7ZBj-sA)
     - [[Done] hulu - Research Software Developer - Machine Learning - 笔试未通过](https://careers.hulu.com/job/beijing/research-software-developer-machine-learning-2022-campus-graduate/27593/12062912000)
   - 面试
@@ -469,7 +473,8 @@
       - [Done] 蚂蚁集团 - 支付宝事业线 - 支付宝技术部 - 商家开放与行业技术部 - HC Full
       - [Done] 蚂蚁集团 - 大安全 - HC Full
       - [Done] 达摩院 - 智能计算实验室 - HC Full
-      - 蚂蚁集团 - 数字金融线 - 简历投递
+      - [Done] 蚂蚁集团 - 数字金融线 - HC Full
+      - 蚂蚁集团 - 智能科技事业群 - 简历投递
   - 面试
     - 中科院空天院苏州 - 电话面
     - 明略科技 - 笔试
@@ -490,7 +495,7 @@
       - 投递
         - IT Flex-Software Engineer-SH - 二面完成
         - Algorithm Engineer - 二面完成
-        - Machine Learning Engineer - 待四面
+        - Machine Learning Engineer - 三面完成
       - 面试
         - NPG - Visual Cloud Software Engineer
         - Flex - IT Software Engineer - BJ
@@ -531,7 +536,7 @@
     - [**[Done] 虎牙科技 - 机器学习算法工程师 - Offer**](https://app.mokahr.com/campus_apply/huya/4112#/job/9ad9fec8-eb56-4c90-91db-1be6df6dbdfb)
     - Bigo
       - [推荐算法工程师 - 评估中](https://campus.bigo.sg/campus_apply/bigo/1018/#/job/dd70750b-4462-4a28-b561-2eaf27b427dd)
-      - C++研发工程师 - 一面完成
+      - C++研发工程师 - 二面完成
     - [[Done] 猿辅导 - 深度学习算法工程师 - 咕咕咕](https://app.mokahr.com/recommendation-apply/fenbi/1636?sharePageId=64524&recommenderId=279308#/job/c492da4e-7376-46f9-8652-7eafaa5e0fbb)
     - 网易游戏 - 互娱 - 笔试完成
       - [AI算法工程师](https://game.campus.163.com/position-detail/406)
