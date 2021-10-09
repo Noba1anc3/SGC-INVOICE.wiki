@@ -1,32 +1,30 @@
 # reminder
 - language model
 - n-gram
-- attention
-- transformer
+- **attention**
+- **transformer**
 - lstm
 - term weight
 - 倒排召回
-- layoutlm
-- docbank
+- **layoutlm**
+- **docbank**
 - 百度笔试题（优先队列，LC801）
-- arcface
 - vmware笔试题
-- intel笔试题
-- 全卷积网络
+- **intel笔试题**
+- **全卷积网络**
 - 膨胀卷积
 - 模型泛化性差
-- 动态链接 & 静态链接
+- **动态链接 & 静态链接**
 - RISC和CISC的区别
 - 代码优化
 - 乱序指令
-- 消息队列的原理是什么
-- kafka为什么快，优点
-- redis
-- c++强制类型转换
-- c++ move关键字
-- c++ vector添加元素的复杂度
+- **消息队列的原理是什么**
+- **kafka为什么快，优点**
+- **redis**
+- **c++强制类型转换**
+- **c++ move关键字**
+- **c++ vector添加元素的复杂度**
 - arcface
-- c++各种特性
 - python垃圾回收
 
 # 投递情况
@@ -36,8 +34,6 @@
 [民营企业](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/%E6%8A%95%E9%80%92%E6%83%85%E5%86%B5---%E6%B0%91%E8%90%A5%E4%BC%81%E4%B8%9A)
 
 [外资企业](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/%E6%8A%95%E9%80%92%E6%83%85%E5%86%B5---%E5%A4%96%E8%B5%84%E4%BC%81%E4%B8%9A)
-
-面经攻略虽常常拖更，但会保持持续更新，欢迎浏览。
 
 # Offer
 
