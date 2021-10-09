@@ -45,8 +45,8 @@
 - [**京东 - 北京 - 零售 - 广告 - 算法工程 - 算法工程师**](http://campus.jd.com/api/wx/position/index?type=present&emplErp=C4K9#/details?id=1629&type=present)
 - [**字节跳动 - 北京 - 搜索-推荐 - TikTok - 搜索算法工程师**]()
 - [**Bole Games - 北京 - Phoenix - 游戏后端开发工程师**]()
-- [**虎牙科技 - 广州 - 机器学习算法工程师**]()
-- [**顺丰科技 - 深圳 - 机器学习工程师**]()
+- [**虎牙科技 - 广州 - 机器学习算法工程师**](https://app.mokahr.com/campus_apply/huya/4112#/job/9ad9fec8-eb56-4c90-91db-1be6df6dbdfb)
+- [**顺丰科技 - 深圳 - 机器学习工程师**](https://campus.sf-express.com/#/postDetail/629)
 - [**中国科学院空天信息创新研究院 - 苏州 - 地理空间信息系统研究室 - 人工智能技术研究**](https://zhaopin.aircas.ac.cn/system/userInfo/myDeliveryDetail?id=syygw4)
 
 # 快 投 啊
