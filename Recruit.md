@@ -1,5 +1,6 @@
 # reminder
 - 冷启动
+- 测试集上Nan分数
 - language model
 - n-gram
 - **attention**
