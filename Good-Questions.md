@@ -577,3 +577,26 @@ Hinton为了解决梯度的问题，提出采取无监督逐层训练方法，�
     - 衰减easy example的loss
     - OHEM只取3:1的负样本去计算loss，之外的负样本权重置零
     - focal loss取了所有负样本，根据难度给了不同的权重
+
+## Loss为NaN
+
+- 梯度爆炸
+  - 降低学习率
+  - 设置学习率衰减
+  - 加入BN
+  - 加入Regularization
+  - Gradient Clipping
+- 检查数据
+- 损失函数不正确
+  - 无法backward
+  - 对tensor类型转化，计算中保持同一类型
+  - 除数中加入微小常数
+- batchnorm
+  - 是否bn后变成了nan，如果是则running_mean和running_var也可能是nan或者说这两个值没有代表真实的数据分布
+  - 训练集和验证集是两个截然不同的分布 或 一个网络中存在两种结构不同的阵营（UNet的编码和解码网络）
+  - BN和dropout在训练和预测阶段的表现不同，在预测时将BN和dropout的模式调整为train，或设置bn的track_running_stats = false
+- 采用了stride大于kernel size的池化层
+- shuffle设置
+  - 一般在训练阶段开启shuffle，预测阶段关闭shuffle
+  - 如果数据分布及不规律，那么训练阶段训练好的模型在预测时可能导致bn层出现nan
+- gpu和cpu的表现不同
