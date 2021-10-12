@@ -3,9 +3,6 @@
 - 测试集上Nan分数
 - language model
 - n-gram
-- **attention**
-- **transformer**
-- lstm
 - term weight
 - 倒排召回
 - **layoutlm**
