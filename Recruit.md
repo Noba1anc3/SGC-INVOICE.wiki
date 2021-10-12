@@ -1,4 +1,5 @@
 # reminder
+- 冷启动
 - language model
 - n-gram
 - **attention**
