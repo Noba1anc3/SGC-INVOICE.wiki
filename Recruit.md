@@ -45,10 +45,21 @@
 - [**顺丰科技 - 深圳 - 机器学习工程师**](https://campus.sf-express.com/#/postDetail/629)
 - [**中国科学院空天信息创新研究院 - 苏州 - 地理空间信息系统研究室 - 人工智能技术研究**](https://zhaopin.aircas.ac.cn/system/userInfo/myDeliveryDetail?id=syygw4)
 
+# 准意向书
+
+- [**360 - 北京 - 推荐算法工程师 - 加面中**]()
+- [**爱奇艺 - 北京 - NLP算法工程师 - 待HR面**]()
+- [**BIGO - 广州 - 推荐平台 - C++研发工程师 - HR面完成**]()
+- [**Intel - 北京 - IT Flex - IT Software Engineer - HR面完成**]()
+- [**Intel - 北京 - Network Platforms Group - Visual Cloud Software Engineer - HR面完成**]()
+
 # Timeline
 
 ![](http://r.photo.store.qq.com/psc?/fef49446-40e0-48c4-adcc-654c5015022c/TmEUgtj9EK6.7V8ajmQrEMqpSNMTp0qbKpBmOC4Q*H4KfIcBTIbO5XW0FDJIZ9p0SEQp9Y0bUSK5WOEbxFYS9FnuwvEkzdNtfpV6KI57hMQ!/r)
 
+- 10.19
+  - 面试
+    - Garena - 一面 (11:00)
 - 10.18
   - 面试
     - Disney+ Hotstar - 四面 (18:30 - 19:00)
