@@ -54,8 +54,9 @@
     - tubi - 开放日
 - 10.13
   - 面试
-    - Disney+ Hotstar - 三面 (11:00 - 12:00)
-    - tubi - 一面 (14:00 - 15:00)
+    - Disney+ Hotstar - 三面
+    - tubi - 一面
+    - Bigo - HR面 (16:30)
     - bilibili - 笔试 (放弃)
 - 10.12
   - 面试
