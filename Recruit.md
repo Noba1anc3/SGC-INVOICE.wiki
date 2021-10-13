@@ -45,14 +45,9 @@
 - [**顺丰科技 - 深圳 - 机器学习工程师**](https://campus.sf-express.com/#/postDetail/629)
 - [**中国科学院空天信息创新研究院 - 苏州 - 地理空间信息系统研究室 - 人工智能技术研究**](https://zhaopin.aircas.ac.cn/system/userInfo/myDeliveryDetail?id=syygw4)
 
-# 快 投 啊
-- 移动
-- 银河证券
-- 中国石化
-
 # Timeline
 
-![](http://r.photo.store.qq.com/psc?/fef49446-40e0-48c4-adcc-654c5015022c/TmEUgtj9EK6.7V8ajmQrEE7*Vff0k28j1MzoYjTpfCf8qs.86BwJz1MYyJDKc2CPPlfFGgX0jpM2.4IZa9HeAxvGOzSWNS6oCtI0K21J3Tk!/r)
+![](http://r.photo.store.qq.com/psc?/fef49446-40e0-48c4-adcc-654c5015022c/TmEUgtj9EK6.7V8ajmQrEMqpSNMTp0qbKpBmOC4Q*H4KfIcBTIbO5XW0FDJIZ9p0SEQp9Y0bUSK5WOEbxFYS9FnuwvEkzdNtfpV6KI57hMQ!/r)
 
 - 10.15
   - 面试
