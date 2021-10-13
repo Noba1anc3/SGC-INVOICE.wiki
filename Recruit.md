@@ -49,6 +49,9 @@
 
 ![](http://r.photo.store.qq.com/psc?/fef49446-40e0-48c4-adcc-654c5015022c/TmEUgtj9EK6.7V8ajmQrEMqpSNMTp0qbKpBmOC4Q*H4KfIcBTIbO5XW0FDJIZ9p0SEQp9Y0bUSK5WOEbxFYS9FnuwvEkzdNtfpV6KI57hMQ!/r)
 
+- 10.18
+  - 面试
+    - Disney+ Hotstar - 四面 (18:30 - 19:00)
 - 10.15
   - 面试
     - tubi - 开放日
