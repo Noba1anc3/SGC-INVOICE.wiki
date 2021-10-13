@@ -4,7 +4,6 @@
 - n-gram
 - term weight
 - 倒排召回
-- **layoutlm**
 - **docbank**
 - 百度笔试题（优先队列，LC801）
 - vmware笔试题
