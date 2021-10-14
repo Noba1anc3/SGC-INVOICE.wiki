@@ -48,7 +48,7 @@
 
 - [**360 - 北京 - 推荐算法工程师 - SP加面中**](https://app.mokahr.com/campus_apply/360campus/26419#/job/841f11f1-35e2-4e62-be4c-24af38073f4a)
 - [**爱奇艺 - 北京 - NLP算法工程师 - 待HR面**]()
-- [**BIGO - 广州 - 推荐平台 - C++研发工程师 - HR面完成**]()
+- [**BIGO - 广州 - 推荐系统&实验平台 - C++研发工程师 - HR面完成**](https://campus.bigo.sg/campus_apply/bigo/1018/#/job/8b8989bc-7bba-4996-b15e-5195204f05c5)
 - [**Intel - 北京 - IT Flex - IT Software Engineer - HR面完成**]()
 - [**Intel - 北京 - Network Platforms Group - Visual Cloud Software Engineer - HR面完成**]()
 
