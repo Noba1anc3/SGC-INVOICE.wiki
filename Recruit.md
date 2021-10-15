@@ -36,13 +36,13 @@
 
 # 意向书
 
+- [**360 - 北京 - 互联网产品事业群 - 推荐算法工程师**](https://app.mokahr.com/campus_apply/360campus/26419#/job/841f11f1-35e2-4e62-be4c-24af38073f4a)
 - [**百度 - 北京 - 搜索架构部 - 搜索架构工程师**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
 - [**京东 - 北京 - 零售 - 广告 - 算法工程 - 算法工程师**](http://campus.jd.com/api/wx/position/index?type=present&emplErp=C4K9#/details?id=1629&type=present)
 - [**字节跳动 - 北京 - 搜索-推荐 - TikTok - 搜索算法工程师**]()
 - [**Bole Games - 北京 - Phoenix - 游戏后端开发工程师**]()
 - [**虎牙科技 - 广州 - 机器学习算法工程师**](https://app.mokahr.com/campus_apply/huya/4112#/job/9ad9fec8-eb56-4c90-91db-1be6df6dbdfb)
 - [**顺丰科技 - 深圳 - 机器学习工程师**](https://campus.sf-express.com/#/postDetail/629)
-- [**360 - 北京 - 互联网产品事业群 - 推荐算法工程师**](https://app.mokahr.com/campus_apply/360campus/26419#/job/841f11f1-35e2-4e62-be4c-24af38073f4a)
 - [**中国科学院空天信息创新研究院 - 苏州 - 地理空间信息系统研究室 - 人工智能技术研究**](https://zhaopin.aircas.ac.cn/system/userInfo/myDeliveryDetail?id=syygw4)
 
 # 准意向书
