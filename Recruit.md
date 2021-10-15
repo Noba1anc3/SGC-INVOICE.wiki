@@ -42,11 +42,11 @@
 - [**Bole Games - 北京 - Phoenix - 游戏后端开发工程师**]()
 - [**虎牙科技 - 广州 - 机器学习算法工程师**](https://app.mokahr.com/campus_apply/huya/4112#/job/9ad9fec8-eb56-4c90-91db-1be6df6dbdfb)
 - [**顺丰科技 - 深圳 - 机器学习工程师**](https://campus.sf-express.com/#/postDetail/629)
+- [**360 - 北京 - 互联网产品事业群 - 推荐算法工程师**](https://app.mokahr.com/campus_apply/360campus/26419#/job/841f11f1-35e2-4e62-be4c-24af38073f4a)
 - [**中国科学院空天信息创新研究院 - 苏州 - 地理空间信息系统研究室 - 人工智能技术研究**](https://zhaopin.aircas.ac.cn/system/userInfo/myDeliveryDetail?id=syygw4)
 
 # 准意向书
 
-- [**360 - 北京 - 推荐算法工程师 - SP加面中**](https://app.mokahr.com/campus_apply/360campus/26419#/job/841f11f1-35e2-4e62-be4c-24af38073f4a)
 - [**爱奇艺 - 北京 - NLP算法工程师 - 待HR面**]()
 - [**BIGO - 广州 - 推荐系统&实验平台 - C++研发工程师 - HR面完成**](https://campus.bigo.sg/campus_apply/bigo/1018/#/job/8b8989bc-7bba-4996-b15e-5195204f05c5)
 - [**Intel - 北京 - IT Flex - IT Software Engineer - HR面完成**]()
