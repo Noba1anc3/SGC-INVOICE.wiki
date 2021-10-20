@@ -44,6 +44,7 @@
 - [**京东 - 北京 - 零售 - 广告 - 算法工程 - 算法工程师**](http://campus.jd.com/api/wx/position/index?type=present&emplErp=C4K9#/details?id=1629&type=present)
 - [**字节跳动 - 北京 - 搜索-推荐 - TikTok - 搜索算法工程师**]()
 - [**Bole Games - 北京 - Phoenix - 游戏后端开发工程师**]()
+- [**BIGO - 广州 - 推荐系统&实验平台 - C++研发工程师**](https://campus.bigo.sg/campus_apply/bigo/1018/#/job/8b8989bc-7bba-4996-b15e-5195204f05c5)
 - [**虎牙科技 - 广州 - 机器学习算法工程师**](https://app.mokahr.com/campus_apply/huya/4112#/job/9ad9fec8-eb56-4c90-91db-1be6df6dbdfb)
 - [**顺丰科技 - 深圳 - 机器学习工程师**](https://campus.sf-express.com/#/postDetail/629)
 - [**中国科学院空天信息创新研究院 - 苏州 - 地理空间信息系统研究室 - 人工智能技术研究**](https://zhaopin.aircas.ac.cn/system/userInfo/myDeliveryDetail?id=syygw4)
@@ -51,7 +52,7 @@
 # 准意向书
 
 - [**爱奇艺 - 北京 - NLP算法工程师 - 待HR面**]()
-- [**BIGO - 广州 - 推荐系统&实验平台 - C++研发工程师 - HR面完成**](https://campus.bigo.sg/campus_apply/bigo/1018/#/job/8b8989bc-7bba-4996-b15e-5195204f05c5)
+
 - [**Intel - 北京 - IT Flex - IT Software Engineer - HR面完成**]()
 - [**Intel - 北京 - Network Platforms Group - Visual Cloud Software Engineer - HR面完成**]()
 
@@ -77,6 +78,8 @@
 - 10.20
   - 面试
     - 北京应用物理与计算数学研究所 - 网信中心 - 面试 (15:00)
+  - 意向函
+    - **Bigo - 广州 - 推荐系统&实验平台 - C++研发工程师**
 - 10.19
   - 面试
     - Garena - 一面 (11:00) (放弃)
@@ -574,9 +577,9 @@
 - 07.30
   - 投递
     - [**[Done] 虎牙科技 - 机器学习算法工程师 - Offer**](https://app.mokahr.com/campus_apply/huya/4112#/job/9ad9fec8-eb56-4c90-91db-1be6df6dbdfb)
-    - Bigo
+    - **[Done] Bigo - C++研发工程师 - Offer**
       - [推荐算法工程师 - 杳无音讯](https://campus.bigo.sg/campus_apply/bigo/1018/#/job/dd70750b-4462-4a28-b561-2eaf27b427dd)
-      - C++研发工程师 - HR面完成
+      - C++研发工程师 - Offer
     - [[Done] 猿辅导 - 深度学习算法工程师 - 咕咕咕](https://app.mokahr.com/recommendation-apply/fenbi/1636?sharePageId=64524&recommenderId=279308#/job/c492da4e-7376-46f9-8652-7eafaa5e0fbb)
     - [Done] 网易游戏 - 互娱 - 笔试完成
       - [AI算法工程师](https://game.campus.163.com/position-detail/406)
