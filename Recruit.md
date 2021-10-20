@@ -59,6 +59,18 @@
 
 ![](http://r.photo.store.qq.com/psc?/fef49446-40e0-48c4-adcc-654c5015022c/TmEUgtj9EK6.7V8ajmQrEMqpSNMTp0qbKpBmOC4Q*H4KfIcBTIbO5XW0FDJIZ9p0SEQp9Y0bUSK5WOEbxFYS9FnuwvEkzdNtfpV6KI57hMQ!/r)
 
+- 10.25
+  - 面试
+    - Disney - 四面
+- 10.24
+  - 面试
+    - 建行浙江 & 建行总行 - 笔试 (09:00 - 12:00)
+- 10.23
+  - 面试
+    - 工行浙江分行 - 笔试 (09:00 - 12:00)
+- 10.22
+  - 面试
+    - 美团 - 一面 (11:00)
 - 10.21
   - 面试
     - Garena - 一面 (14:00)
