@@ -34,7 +34,7 @@
 [外资企业](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/%E6%8A%95%E9%80%92%E6%83%85%E5%86%B5---%E5%A4%96%E8%B5%84%E4%BC%81%E4%B8%9A)
 
 # Offer
-
+- [**顺丰科技 - 深圳 - 机器学习工程师**](https://campus.sf-express.com/#/postDetail/629)
 - [**Bole Games - Phoenix - 游戏后端开发工程师**](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/Bole-Games-%EF%BC%88%E8%B0%88%E8%96%AA%E5%AE%8C%E6%88%90%EF%BC%89-09.24-%5B%E5%AE%8C%E6%88%90%E6%95%B4%E7%90%86%5D)
 
 # 意向书
@@ -52,7 +52,6 @@
 # 准意向书
 
 - [**爱奇艺 - 北京 - NLP算法工程师 - 待HR面**]()
-
 - [**Intel - 北京 - IT Flex - IT Software Engineer - HR面完成**]()
 - [**Intel - 北京 - Network Platforms Group - Visual Cloud Software Engineer - HR面完成**]()
 
@@ -71,23 +70,25 @@
     - 工行浙江分行 - 笔试 (09:00 - 12:00)
 - 10.22
   - 面试
-    - 美团 - 一面 (11:00)
+    - 美团 - 一面 (放弃)
 - 10.21
   - 面试
-    - Garena - 一面 (14:00)
+    - Garena - 一面 (放弃)
+  - Offer
+    - 顺丰
 - 10.20
   - 面试
-    - 北京应用物理与计算数学研究所 - 网信中心 - 面试 (15:00)
+    - 北京应用物理与计算数学研究所 - 网信中心 - 面试
   - 意向函
     - **Bigo - 广州 - 推荐系统&实验平台 - C++研发工程师**
 - 10.19
   - 面试
-    - Garena - 一面 (11:00) (放弃)
-    - eBay - 笔试 (19:00 - 21:00) (放弃)
+    - Garena - 一面 (放弃)
+    - eBay - 笔试 (放弃)
 - 10.18
   - 面试
-    - tubi - 二面 (14:00)
-    - Disney+ Hotstar - 四面 (18:30 - 19:00)
+    - tubi - 二面
+    - Disney+ Hotstar - 四面
 - 10.16
   - 面试
     - 招商证券 - 笔试 (放弃)
