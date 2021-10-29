@@ -59,6 +59,11 @@
 
 ![](http://r.photo.store.qq.com/psc?/fef49446-40e0-48c4-adcc-654c5015022c/TmEUgtj9EK6.7V8ajmQrEMqpSNMTp0qbKpBmOC4Q*H4KfIcBTIbO5XW0FDJIZ9p0SEQp9Y0bUSK5WOEbxFYS9FnuwvEkzdNtfpV6KI57hMQ!/r)
 
+- 11.03
+  - 面试
+    - Schlumberger - 三面 (14:30 - 16:00)
+      - 0.5 + 1
+      - 正装
 - 11.02
   - 沟通
     - 虎牙Offer沟通 14:00 - 16:00
