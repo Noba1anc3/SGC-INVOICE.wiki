@@ -59,13 +59,16 @@
 
 ![](http://r.photo.store.qq.com/psc?/fef49446-40e0-48c4-adcc-654c5015022c/TmEUgtj9EK6.7V8ajmQrEMqpSNMTp0qbKpBmOC4Q*H4KfIcBTIbO5XW0FDJIZ9p0SEQp9Y0bUSK5WOEbxFYS9FnuwvEkzdNtfpV6KI57hMQ!/r)
 
+- 10.30
+  - 面试
+    - 中物院北京九所 - 测评
 - 10.29
   - 面试
     - 建行 - 浙江分行 - AI面试
 - 10.28
   - 面试
-    - 上海联通 - 二面 15:00
-    - Rakuten Japan - 笔试
+    - 上海联通 - 二面
+    - Rakuten Japan - 笔试 (放弃)
 - 10.27
   - 面试
     - Disney - 四面
