@@ -59,6 +59,9 @@
 
 ![](http://r.photo.store.qq.com/psc?/fef49446-40e0-48c4-adcc-654c5015022c/TmEUgtj9EK6.7V8ajmQrEMqpSNMTp0qbKpBmOC4Q*H4KfIcBTIbO5XW0FDJIZ9p0SEQp9Y0bUSK5WOEbxFYS9FnuwvEkzdNtfpV6KI57hMQ!/r)
 
+- 11.02
+  - 沟通
+    - 虎牙Offer沟通 14:00 - 16:00
 - 10.30
   - 面试
     - 中物院北京九所 - 测评
