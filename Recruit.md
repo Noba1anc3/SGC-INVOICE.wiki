@@ -34,7 +34,8 @@
 [外资企业](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/%E6%8A%95%E9%80%92%E6%83%85%E5%86%B5---%E5%A4%96%E8%B5%84%E4%BC%81%E4%B8%9A)
 
 # Offer
-- [**顺丰科技 - 深圳 - 机器学习工程师 (28+2)*(12+3)**](https://campus.sf-express.com/#/postDetail/629)
+- [**京东 - 零售 - 商业提升事业部 - 广告质量部 - 算法工程师-算法工程 (22+5.5)*(12+3)**]()
+- [**顺丰科技 - 深圳 - 机器学习工程师 (28.5+2)*(12+3)**](https://campus.sf-express.com/#/postDetail/629)
 - [**Bole Games - Phoenix - 游戏后端开发工程师 (18+1.5)*(13+6)**](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/Bole-Games-%EF%BC%88%E8%B0%88%E8%96%AA%E5%AE%8C%E6%88%90%EF%BC%89-09.24-%5B%E5%AE%8C%E6%88%90%E6%95%B4%E7%90%86%5D)
 
 # 意向书
