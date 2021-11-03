@@ -36,6 +36,7 @@
 # Offer
 - [**京东 - 零售 - 商业提升事业部 - 广告质量部 - 算法工程师-算法工程 (22+5.5)*(12+3)**]()
 - [**顺丰科技 - 深圳 - 机器学习工程师 (28.5+2)*(12+3)**](https://campus.sf-express.com/#/postDetail/629)
+- [**Bigo - C++工程师 30 * 16]()
 - [**Bole Games - Phoenix - 游戏后端开发工程师 (18+1.5)*(13+6)**](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/Bole-Games-%EF%BC%88%E8%B0%88%E8%96%AA%E5%AE%8C%E6%88%90%EF%BC%89-09.24-%5B%E5%AE%8C%E6%88%90%E6%95%B4%E7%90%86%5D)
 
 # 意向书
@@ -52,7 +53,6 @@
 
 # 准意向书
 
-- [**爱奇艺 - 北京 - NLP算法工程师 - 待HR面**]()
 - [**Intel - 北京 - IT Flex - IT Software Engineer - HR面完成**]()
 - [**Intel - 北京 - Network Platforms Group - Visual Cloud Software Engineer - HR面完成**]()
 
