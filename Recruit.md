@@ -60,6 +60,9 @@
 
 ![](http://r.photo.store.qq.com/psc?/fef49446-40e0-48c4-adcc-654c5015022c/TmEUgtj9EK6.7V8ajmQrEMqpSNMTp0qbKpBmOC4Q*H4KfIcBTIbO5XW0FDJIZ9p0SEQp9Y0bUSK5WOEbxFYS9FnuwvEkzdNtfpV6KI57hMQ!/r)
 
+- 11.04
+  - 面试
+    - 上海联通 - 笔试
 - 11.03
   - 面试
     - 上海联通 - 测评
