@@ -41,6 +41,10 @@
 
 # 意向书
 
+- [**Disney+ Hotstar - Research Engineer in Recommendation**]()
+- [**Schlumberger - BGC - Data Scientist**]()
+- [**北京应用物理与计算数学研究所 - 北京 - 网信中心**]()
+- [**联通 - 上海 - 人工智能研发工程师**]()
 - [**360 - 北京 - 互联网产品事业群 - 推荐算法工程师**](https://app.mokahr.com/campus_apply/360campus/26419#/job/841f11f1-35e2-4e62-be4c-24af38073f4a)
 - [**百度 - 北京 - 搜索架构部 - 搜索架构工程师**](https://talent.baidu.com/external/baidu/campus.html#/jobDetail/all/1/192926)
 - [**京东 - 北京 - 零售 - 广告 - 算法工程 - 算法工程师**](http://campus.jd.com/api/wx/position/index?type=present&emplErp=C4K9#/details?id=1629&type=present)
