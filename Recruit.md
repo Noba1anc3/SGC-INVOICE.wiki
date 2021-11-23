@@ -1,3 +1,4 @@
+
 # reminder
 - 冷启动
 - language model
@@ -34,6 +35,7 @@
 [外资企业](https://github.com/Noba1anc3/LayoutLM_SG_Customs/wiki/%E6%8A%95%E9%80%92%E6%83%85%E5%86%B5---%E5%A4%96%E8%B5%84%E4%BC%81%E4%B8%9A)
 
 # Offer
+- [**字节 33*15 + 10 + 3**]()
 - [**京东 - 零售 - 商业提升事业部 - 广告质量部 - 算法工程师-算法工程 (22+5.5)*(12+3)**]()
 - [**顺丰科技 - 深圳 - 机器学习工程师 (28.5+2)*(12+3)**](https://campus.sf-express.com/#/postDetail/629)
 - [**Bigo - C++工程师 30 * 16]()
